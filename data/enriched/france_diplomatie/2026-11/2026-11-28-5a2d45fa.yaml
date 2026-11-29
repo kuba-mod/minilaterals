@@ -1,0 +1,25 @@
+actors:
+- FR
+issue_areas:
+- iran
+weimar_relevant: false
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants: []
+  topics:
+  - iran
+  location: null
+  position: France strongly condemns Iranian attacks on Bahrain and Kuwait and calls
+    for restraint and a diplomatic solution to the conflict.
+  positions:
+    iran: France condemns Iranian attacks on Bahrain and Kuwait as unacceptable and
+      unjustifiable, calling for an end to the attacks and a diplomatic resolution.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

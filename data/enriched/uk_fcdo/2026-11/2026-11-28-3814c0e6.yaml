@@ -1,0 +1,23 @@
+actors:
+- UK
+issue_areas: []
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: joint_statement
+  participants:
+  - Ed Miliband
+  - Ellie Reeves
+  topics: []
+  location: null
+  position: The Foreign Secretary and Attorney General issued a joint statement regarding
+    the ITLOS decision on provisional measures relating to the Falkland Islands.
+  positions: {}
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

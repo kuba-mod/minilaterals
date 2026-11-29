@@ -1,0 +1,33 @@
+actors:
+- FR
+- PL
+- UK
+- AU
+issue_areas: []
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: joint_statement
+  participants:
+  - Ministers of Foreign affairs of Australia
+  - Ministers of Foreign affairs of Belgium
+  - Ministers of Foreign affairs of Canada
+  - Ministers of Foreign affairs of France
+  - Ministers of Foreign affairs of Luxembourg
+  - Ministers of Foreign affairs of Norway
+  - Ministers of Foreign affairs of Poland
+  - Ministers of Foreign affairs of the United Kingdom
+  topics: []
+  location: null
+  position: France, alongside other partners, calls on the Palestinian Authority to
+    organize legislative and presidential elections in the first quarter of 2027 to
+    ensure democratic renewal and support a two-state solution.
+  positions: {}
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions
