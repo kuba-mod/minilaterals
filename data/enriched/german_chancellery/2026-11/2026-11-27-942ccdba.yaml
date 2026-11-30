@@ -1,0 +1,66 @@
+actors:
+- DE
+- FR
+issue_areas:
+- ukraine
+- defence
+- hybrid
+- iran
+- migration
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Friedrich Merz
+  - Georgia Meloni
+  - Pope Leo XIV
+  - Ursula von der Leyen
+  - SRS Meyer
+  topics:
+  - ukraine
+  - defence
+  - hybrid
+  - iran
+  - migration
+  location: Berlin, Germany
+  position: Germany is coordinating bilateral meetings in Rome and EU-level financial
+    negotiations while strengthening its security posture and international migration
+    partnerships.
+  positions:
+    ukraine: Germany continues to support Ukraine's right to self-defense under the
+      UN Charter while seeking a negotiated solution to end the conflict.
+    defence: Germany is establishing the 'Brigade Litauen' to strengthen deterrence
+      and defense capabilities in the Baltics.
+    hybrid: Germany has implemented structural adjustments to security agencies, including
+      the creation of the Joint Hybrid Defense Center, to counter hybrid threats.
+    iran: Germany is monitoring Iranian groups and has conducted arrests of suspected
+      terrorists to protect infrastructure and Jewish institutions.
+    migration: Germany is negotiating the establishment of 'Return Hubs' with Rwanda
+      as part of its broader international migration cooperation.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: wir unterstützen die Ukraine selbstredend darin, sich in diesem
+          Angriffskrieg Russlands gegen die Ukraine selbst zu verteidigen
+      defence:
+        score: 2
+        evidence: Wir haben einen Letter of Intent unterzeichnet, bei dem es um die
+          Infrastruktur geht, die dort von litauischer Seite zur Verfügung gestellt
+          wird
+      hybrid:
+        score: 2
+        evidence: Gemeinsame Abwehrzentrum Hybrid, das neu aufgesetzt wurde
+    e3:
+      iran:
+        score: 0
+        evidence: Diese gestrigen Festnahmen durch das BKA im Auftrag des GBA stehen
+          in Zusammenhang mit dieser Gruppierung.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions
