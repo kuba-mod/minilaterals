@@ -1,0 +1,49 @@
+actors:
+- DE
+issue_areas:
+- ukraine
+- defence
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Friedrich Merz
+  - Pope Leo XIV
+  - Giorgia Meloni
+  topics:
+  - ukraine
+  - defence
+  location: Rome, Italy
+  position: Germany reaffirms its commitment to ending the war in Ukraine and strengthening
+    strategic and economic cooperation with Italy, particularly regarding European
+    competitiveness and defense.
+  positions:
+    ukraine: Germany maintains its support for Ukraine with the goal of achieving
+      the earliest possible end to the war.
+    defence: Germany is working with Italy to develop a more capable European defense
+      industry.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: Auch bei der anhaltenden Unterstützung der Ukraine sei man sich
+          einig
+      defence:
+        score: 1
+        evidence: würden auch in Europa an einem Strang ziehen – etwa bei Anstrengungen
+          für mehr Wettbewerbsfähigkeit oder für eine leistungsfähige europäische
+          Rüstungsindustrie
+    e3:
+      defence:
+        score: 0
+        evidence: würden auch in Europa an einem Strang ziehen – etwa bei Anstrengungen
+          für mehr Wettbewerbsfähigkeit oder für eine leistungsfähige europäische
+          Rüstungsindustrie
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

@@ -1,0 +1,48 @@
+actors:
+- PL
+issue_areas:
+- ukraine
+- defence
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: true
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Donald Tusk
+  - Karol Nawrocki
+  - Joanna Knapińska
+  topics:
+  - ukraine
+  - defence
+  location: null
+  position: Poland is maintaining high military readiness to counter Russian aggression
+    in Ukraine and is reviewing requests for additional equipment to help Ukraine
+    combat aerial threats.
+  positions:
+    ukraine: Poland is analyzing requests from Ukrainian authorities to provide equipment
+      for combating Russian aerial objects following massive missile attacks.
+    defence: The Polish government has instructed the military to react adequately
+      to threats and shoot down any objects that violate Polish airspace.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: ukraińskie władze zwróciły się do Polski z prośbą o ponowne przeanalizowanie
+          możliwości przekazania sprzętu, który pomógłby w zwalczaniu rosyjskich obiektów
+          powietrznych
+      defence:
+        score: 1
+        evidence: reagować adekwatnie do zagrożenia i w przypadku naruszenia przestrzeni
+          powietrznej zestrzelić obiekt
+    visegrad:
+      defence:
+        score: 2
+        evidence: reagować adekwatnie do zagrożenia i w przypadku naruszenia przestrzeni
+          powietrznej zestrzelić obiekt
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

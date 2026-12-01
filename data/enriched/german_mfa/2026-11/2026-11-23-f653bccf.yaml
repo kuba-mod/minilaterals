@@ -1,0 +1,66 @@
+actors:
+- DE
+- PL
+- LT
+- AU
+- US
+issue_areas:
+- ukraine
+- defence
+- hybrid
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: true
+extracted:
+  event_type: speech
+  participants:
+  - Wadephul
+  - Friedrich Merz
+  - President Selensky
+  - Ronald Reagan
+  - Mr. Gorbatschow
+  - Mr. Putin
+  - Florian Hahn
+  topics:
+  - ukraine
+  - defence
+  - hybrid
+  location: Berlin, Germany
+  position: Germany reaffirms its unwavering support for Ukraine and its commitment
+    to NATO's collective defense and transatlantic unity.
+  positions:
+    ukraine: Germany will maintain its leading role in supporting Ukraine through
+      2027, providing approximately 11.6 billion euros in bilateral military aid.
+    defence: Germany has significantly increased defense spending and aims to allocate
+      3.5% of its GDP to core defense expenditures before 2035.
+    hybrid: Germany identifies an increased threat from Russian hybrid activities,
+      including sabotage and cyberattacks, and emphasizes the need for alliance readiness.
+  stances:
+    weimar:
+      ukraine:
+        score: 2
+        evidence: Unsere bilaterale Militärhilfe wird sich auf ca. 11,6 Milliarden
+          Euro belaufen.
+      defence:
+        score: 2
+        evidence: wir werden damit deutlich vor 2035 das Ziel erreichen, 3,5 % unseres
+          BIP für Kernausgaben im Verteidigungsbereich bereitzustellen.
+      hybrid:
+        score: 1
+        evidence: Heute droht Russland den Verbündeten mehr oder weniger unverhohlen
+          mit hybriden Aktivitäten, Sabotage, Cyberangriffen und sogar mit Gewalt.
+    e3:
+      defence:
+        score: 1
+        evidence: Wir können in Sicherheit und Freiheit leben, weil unser transatlantisches
+          Herz kraftvoll schlägt!
+    aukus:
+      defence:
+        score: 0
+        evidence: Japan, Australien und Neuseeland waren ebenso vertreten
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

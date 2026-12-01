@@ -1,0 +1,26 @@
+actors:
+- LV
+issue_areas:
+- hybrid
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: true
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Cabinet of Ministers
+  topics:
+  - hybrid
+  location: null
+  position: The Cabinet of Ministers approved Latvia's national position on the application
+    of international norms in cyberspace.
+  positions:
+    hybrid: Latvia has established a national position regarding the application of
+      international law and norms to govern state behavior in cyberspace.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

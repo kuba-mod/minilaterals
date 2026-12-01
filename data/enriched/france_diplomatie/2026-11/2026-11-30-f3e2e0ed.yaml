@@ -1,0 +1,48 @@
+actors:
+- FR
+issue_areas:
+- ukraine
+- defence
+- iran
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Jean-Noël Barrot
+  - Paulo Rangel
+  topics:
+  - ukraine
+  - defence
+  - iran
+  location: Paris, France
+  position: France seeks to deepen bilateral cooperation with Portugal through the
+    Treaty of Porto and coordinate on European strategic autonomy and international
+    security issues.
+  positions:
+    ukraine: France reaffirms its lasting support for Ukraine against Russian aggression,
+      specifically within the Coalition of the Willing.
+    defence: France is determined to strengthen European strategic autonomy and ensure
+      the defense of European trade interests.
+    iran: France discussed methods to restore free and safe navigation in the Strait
+      of Hormuz.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: reaffirmed their lasting support for Ukraine
+      defence:
+        score: 1
+        evidence: determination to strengthen European strategic autonomy
+    e3:
+      iran:
+        score: 0
+        evidence: discussed ways of restoring free, safe navigation in the Strait
+          of Hormuz
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

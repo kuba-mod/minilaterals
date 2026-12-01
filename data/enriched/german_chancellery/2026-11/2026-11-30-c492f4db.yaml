@@ -1,0 +1,64 @@
+actors:
+- DE
+- US
+issue_areas:
+- ukraine
+- defence
+- hybrid
+- energy
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Meyer (Deputy Government Spokesperson)
+  - Friedrich Merz (Federal Chancellor)
+  - Wadephul (Foreign Minister)
+  - Deschauer (Representative)
+  - Müller (Representative)
+  - Bowinkelmann (Representative)
+  topics:
+  - ukraine
+  - defence
+  - hybrid
+  - energy
+  location: Berlin, Germany
+  position: Germany congratulates the Spanish election winner, reaffirms its commitment
+    to NATO and the OSZE in the face of Russian aggression, and outlines domestic
+    security and energy measures.
+  positions:
+    ukraine: Germany supports Ukraine against the Russian war of aggression and is
+      open to peace talks provided they include Ukraine and European partners.
+    defence: Germany is strengthening NATO cohesion and resuming comprehensive military
+      fitness testing (Musterung) for young citizens to ensure defense readiness.
+    hybrid: Germany condemns Russian sabotage, airspace violations, and hybrid attacks
+      against NATO allies.
+    energy: Germany is implementing measures to combat Russia's 'shadow fleet' of
+      oil tankers and working to ensure gas affordability through the abolition of
+      the gas storage levy.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: Wir haben immer wieder betont, dass wir für diese Friedensgespräche
+          bereit sind.
+      defence:
+        score: 1
+        evidence: Die europäischen Alliierten übernehmen dabei mehr Verantwortung
+          in der Allianz.
+      hybrid:
+        score: 1
+        evidence: Wir antworten auf diese Bedrohungen mit Zusammenhalt und einer Stärkung
+          der NATO.
+    e3:
+      defence:
+        score: 0
+        evidence: Außenminister Wadephul wird am Mittwoch zum NATO-Außenministertreffen
+          nach Brüssel reisen.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

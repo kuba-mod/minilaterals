@@ -1,0 +1,25 @@
+actors:
+- UK
+issue_areas:
+- migration
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants: []
+  topics:
+  - migration
+  location: null
+  position: The United Kingdom has provided £5 million in new funding to UNRWA to
+    support Palestinian refugees.
+  positions:
+    migration: The UK is providing £5 million to UNRWA for healthcare, food, shelter,
+      and education for Palestine refugees.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

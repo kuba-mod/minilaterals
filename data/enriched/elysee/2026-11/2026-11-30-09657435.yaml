@@ -1,0 +1,27 @@
+actors:
+- FR
+issue_areas: []
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - President of the Republic
+  - Prime Minister
+  - Eric Bothorel
+  - President of the National Assembly
+  - President of the Senate
+  topics: []
+  location: null
+  position: France proposes the nomination of Eric Bothorel as the president of the
+    Regulatory Authority for Electronic Communications, Posts and Press Distribution
+    (ARCEP).
+  positions: {}
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

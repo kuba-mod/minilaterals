@@ -1,0 +1,26 @@
+actors:
+- UK
+issue_areas:
+- ukraine
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Russian Chargé d’Affaires
+  topics:
+  - ukraine
+  location: null
+  position: The United Kingdom summoned the Russian Chargé d’Affaires in response
+    to attacks on Kyiv.
+  positions:
+    ukraine: The United Kingdom summoned the Russian Chargé d’Affaires following attacks
+      on Kyiv.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

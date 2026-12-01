@@ -1,0 +1,28 @@
+actors:
+- DE
+issue_areas:
+- migration
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: joint_statement
+  participants:
+  - Friedrich Merz
+  - Giorgia Meloni
+  topics:
+  - migration
+  location: Rome, Italy
+  position: Germany commits to continuing close cooperation with Italy on the implementation
+    of their joint Plan of Action, specifically regarding European affairs and migration.
+  positions:
+    migration: Germany seeks to strengthen the external dimension of EU migration
+      policy, combat irregular migration, improve return effectiveness, and explore
+      innovative solutions such as return hubs in third countries.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

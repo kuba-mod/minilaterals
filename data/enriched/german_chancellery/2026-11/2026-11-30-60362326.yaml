@@ -1,0 +1,37 @@
+actors:
+- DE
+issue_areas:
+- energy
+- green_transition
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Bundesregierung
+  - Bundestag
+  - Bundesrat
+  topics:
+  - energy
+  - green_transition
+  location: null
+  position: Germany is implementing a series of financial subsidies and tax reductions
+    to lower electricity costs for households and businesses through 2029.
+  positions:
+    energy: The German government is providing billions in subsidies for grid fees
+      and reducing electricity taxes to the EU minimum to lower energy costs for consumers.
+    green_transition: Germany is reforming the Renewable Energy Sources Act and accelerating
+      grid expansion to ensure a secure, affordable, and clean energy supply.
+  stances:
+    weimar:
+      green_transition:
+        score: 2
+        evidence: Für die Jahre 2027 bis 2029 wird sie dafür jährlich 5,525 Milliarden
+          Euro aus dem Klima- und Transformationsfonds bereitstellen.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

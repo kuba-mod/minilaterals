@@ -1,0 +1,48 @@
+actors:
+- FR
+- PL
+issue_areas:
+- defence
+- energy
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: true
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Wiceminister Harazim
+  - Wiceminister Briens
+  topics:
+  - defence
+  - energy
+  location: Paris, France
+  position: Poland seeks to deepen its strategic partnership with France through joint
+    economic, defense, and energy projects while strengthening cooperation within
+    the Weimar Triangle.
+  positions:
+    defence: Poland intends to further deepen the strategic partnership with France
+      through the development of joint defense projects.
+    energy: Poland aims to expand bilateral cooperation with France through the development
+      of joint energy projects.
+  stances:
+    weimar:
+      defence:
+        score: 1
+        evidence: Wiceministrowie zadeklarowali wolę dalszego pogłębiania partnerstwa
+          strategicznego, m.in. poprzez rozwój wspólnych projektów gospodarczych,
+          obronnych, energetycznych i społeczno-kulturalnych
+    visegrad:
+      defence:
+        score: 1
+        evidence: rozwój wspólnych projektów gospodarczych, obronnych, energetycznych
+          i społeczno-kulturalnych
+      energy:
+        score: 1
+        evidence: rozwój wspólnych projektów gospodarczych, obronnych, energetycznych
+          i społeczno-kulturalnych
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

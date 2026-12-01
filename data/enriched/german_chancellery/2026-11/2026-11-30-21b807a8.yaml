@@ -1,0 +1,53 @@
+actors:
+- DE
+- UK
+issue_areas:
+- ukraine
+- defence
+- energy
+- migration
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Friedrich Merz
+  - Giorgia Meloni
+  topics:
+  - ukraine
+  - defence
+  - energy
+  - migration
+  location: Rome, Italy
+  position: Germany is strengthening its strategic partnership with Italy to enhance
+    European competitiveness, security, and industrial sovereignty.
+  positions:
+    ukraine: Germany supports Ukraine to end the war as quickly as possible while
+      opposing the expansion of the conflict to other regions.
+    defence: Germany promotes a capable European defense industry and is exploring
+      cooperation on sixth-generation fighter jets, including the GCAP alternative.
+    energy: Germany is collaborating with Italy and Austria to develop the 'South
+      Corridor' hydrogen pipeline from Algeria to Europe.
+    migration: Germany is working closely with Italy to implement the GEAS pact and
+      increase the systematic return of asylum seekers under the Dublin system.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: wir sind entschlossen und geschlossen für den Frieden in der Ukraine
+      defence:
+        score: 1
+        evidence: fördern wir auch eine leistungsfähige europäische Rüstungsindustrie
+    e3:
+      defence:
+        score: 1
+        evidence: Es ist sehr wichtig, hier jeden Entwicklungsschritt mit Großbritannien
+          und Japan zu besprechen, denn sie sind ja gemeinsam mit uns die Gründungspartner
+          des GCAP
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions
