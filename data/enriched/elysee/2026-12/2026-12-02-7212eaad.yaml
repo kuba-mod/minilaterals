@@ -1,0 +1,35 @@
+actors:
+- DE
+- FR
+issue_areas:
+- energy
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - President of the French Republic
+  - Rob Jetten, Prime Minister of the Netherlands
+  - President of the European Commission
+  - President Stubb
+  - Prime Minister Plenković
+  - Ministers of Germany and Sweden
+  - Jim Snabe, Special Envoy for AI
+  topics:
+  - energy
+  location: Paris, France
+  position: France is leading a collective European effort to accelerate technological
+    innovation and strategic autonomy, specifically through the launch of the European
+    Future AI Initiative (EFAI) and increased funding for strategic technologies.
+  positions:
+    energy: France advocates for accelerating European energy production and electrification
+      to increase competitiveness, citing its own success in decarbonizing 95% of
+      its electricity.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

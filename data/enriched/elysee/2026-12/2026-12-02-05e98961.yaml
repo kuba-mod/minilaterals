@@ -1,0 +1,100 @@
+actors:
+- FR
+issue_areas:
+- ukraine
+- defence
+- hybrid
+- enlargement
+- green_transition
+- rule_of_law
+- energy
+- migration
+- submarines
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: joint_statement
+  participants:
+  - representatives of the French Republic
+  - representatives of the government of the Netherlands
+  - Minister of the Armed Forces of the French Republic
+  - Minister of Defence of the Kingdom of the Netherlands
+  topics:
+  - ukraine
+  - defence
+  - hybrid
+  - enlargement
+  - green_transition
+  - rule_of_law
+  - energy
+  - migration
+  - submarines
+  location: Paris, France
+  position: France and the Netherlands reaffirm their strategic partnership to strengthen
+    European strategic autonomy, security, and industrial competitiveness.
+  positions:
+    ukraine: France commits to supporting Ukraine as long as necessary and calls for
+      an ambitious 22nd package of sanctions against Russia.
+    defence: France signed a Declaration of Intent on defense cooperation with the
+      Netherlands to increase military interoperability and strengthen the European
+      defense industrial base.
+    hybrid: France pledges to strengthen bilateral information exchange and develop
+      a collaborative roadmap to counter cyber threats and hybrid threats.
+    enlargement: France supports a merit-based EU enlargement process but insists
+      on stronger guarantees in future accession treaties to prevent backsliding on
+      democracy and the rule of law.
+    green_transition: France promotes a climate and energy framework for 2040 that
+      respects technological neutrality and accelerates the decarbonization of aviation
+      and maritime sectors.
+    rule_of_law: France reaffirms its unwavering support for the International Criminal
+      Court and opposes any attempts to undermine its independence.
+    energy: France seeks to strengthen cooperation in nuclear energy, including the
+      development of small modular reactors and the participation of EDF in Dutch
+      nuclear projects.
+    migration: France intends to develop a joint action plan in the Caribbean to strengthen
+      border control and combat criminal networks facilitating irregular migration.
+    submarines: France welcomes recent industrial cooperation, specifically citing
+      the submarine program launched in 2024.
+  stances:
+    weimar:
+      ukraine:
+        score: 2
+        evidence: Nos deux pays soutiendront aussi longtemps que nécessaire l’Ukraine
+          dans son combat contre l’agression de la Russie
+      defence:
+        score: 2
+        evidence: le ministre des Forces armées de la République française et le ministre
+          de la Défense du Royaume des Pays-Bas ont signé une Déclaration d’intention
+          sur la coopération en matière de défense
+      hybrid:
+        score: 2
+        evidence: nous avons mis en place un dialogue stratégique bilatéral sur la
+          dissuasion avancée
+      enlargement:
+        score: 1
+        evidence: un processus d’élargissement de l’UE crédible et fondé sur le mérite
+          représente un investissement géostratégique dans la paix, la stabilité et
+          la prospérité
+      green_transition:
+        score: 1
+        evidence: Nous réaffirmons notre engagement en faveur de la neutralité climatique
+          de l’UE à l’horizon 2050
+      rule_of_law:
+        score: 1
+        evidence: nous soulignons la nécessité de mettre en place un cadre commun
+          comportant des garanties plus solides dans les futurs traités d’adhésion
+          permettant de se prémunir contre tout recul sur les engagements pris pendant
+          les négociations d’adhésion, notamment concernant l’état de droit
+    e3:
+      defence:
+        score: 0
+        evidence: le ministre des Forces armées de la République française et le ministre
+          de la Défense du Royaume des Pays-Bas ont signé une Déclaration d’intention
+          sur la coopération en matière de défense
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

@@ -1,0 +1,23 @@
+actors:
+- DE
+issue_areas: []
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Karsten Wildberger
+  topics: []
+  location: null
+  position: Germany is implementing a comprehensive strategy to reduce bureaucracy
+    and modernize the state to provide financial and administrative relief to citizens
+    and businesses.
+  positions: {}
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

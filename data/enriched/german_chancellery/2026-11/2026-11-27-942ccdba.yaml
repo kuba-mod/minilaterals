@@ -59,7 +59,7 @@ extracted:
       iran:
         score: 0
         evidence: Diese gestrigen Festnahmen durch das BKA im Auftrag des GBA stehen
-          in Zusammenhang mit dieser Gruppierung.
+          im Zusammenhang mit dieser Gruppierung.
 enriched_by:
   model_id: gemma4:latest
   prompt_version: '9'

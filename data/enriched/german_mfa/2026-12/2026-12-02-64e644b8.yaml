@@ -1,0 +1,52 @@
+actors:
+- DE
+issue_areas:
+- ukraine
+- defence
+- hybrid
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Foreign Minister Wadephul
+  topics:
+  - ukraine
+  - defence
+  - hybrid
+  location: Brussels, Belgium and Lugano, Switzerland
+  position: Germany reaffirms its commitment to European security through the NATO
+    and OSCE frameworks, specifically by increasing defense spending and supporting
+    Ukraine against Russian aggression.
+  positions:
+    ukraine: Germany, together with European allies and Canada, has pledged at least
+      140 billion euros in support for Ukraine's self-defense for 2026 and 2027.
+    defence: Germany intends to reach 5% of GDP for defense spending well before 2035
+      and take more responsibility for European security within NATO.
+    hybrid: Germany identifies Russian hybrid attacks on Europe as a clear threat
+      to European freedom and security.
+  stances:
+    weimar:
+      ukraine:
+        score: 2
+        evidence: für 2026 und 2027 insgesamt mindestens 140 Milliarden Euro als Unterstützung
+          für ihre Selbstverteidigung zugesagt haben
+      defence:
+        score: 2
+        evidence: Wir werden deutlich vor 2035 die in Den Haag beschlossenen 5% des
+          Bruttoinlandsproduktes für Verteidigungsausgaben erreichen
+      hybrid:
+        score: 1
+        evidence: die unzähligen hybriden Attacken auf Europa
+    e3:
+      defence:
+        score: 2
+        evidence: Wir werden deutlich vor 2035 die in Den Haag beschlossenen 5% des
+          Bruttoinlandsproduktes für Verteidigungsausgaben erreichen.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

@@ -1,0 +1,30 @@
+actors:
+- DE
+- FR
+- PL
+issue_areas: []
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: joint_statement
+  participants:
+  - Emmanuel Macron
+  - Petteri Orpo
+  - Friedrich Merz
+  - Dariusz Standerski
+  - Rob Jetten
+  - Dr Lisa Su
+  topics: []
+  location: Paris, France
+  position: France has co-launched the European Future AI Initiative (EFAI), a public-private
+    partnership to pool computing resources and talent to ensure European technological
+    sovereignty in artificial intelligence.
+  positions: {}
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

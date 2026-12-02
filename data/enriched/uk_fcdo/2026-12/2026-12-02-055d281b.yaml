@@ -1,0 +1,31 @@
+actors:
+- UK
+issue_areas:
+- indo_pacific
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: true
+extracted:
+  event_type: speech
+  participants:
+  - Rosie Winterton
+  topics:
+  - indo_pacific
+  location: null
+  position: Minister Rosie Winterton delivered a keynote speech at the 2026 Indo-Pacific
+    Conference.
+  positions:
+    indo_pacific: The United Kingdom participated in the 2026 Indo-Pacific Conference
+      via a keynote speech by Minister Rosie Winterton.
+  stances:
+    aukus:
+      indo_pacific:
+        score: 0
+        evidence: UK Minister for the Indo-Pacific Rosie Winterton delivered a keynote
+          speech at the 2026 Indo-Pacific Conference.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

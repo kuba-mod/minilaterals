@@ -1,0 +1,51 @@
+actors:
+- FR
+issue_areas:
+- defence
+- energy
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: joint_statement
+  participants:
+  - Rob Jetten, Prime Minister of the Netherlands
+  - Ulf Kristersson, Prime Minister of Sweden
+  - Andrej Plenković, Prime Minister of Croatia
+  - European Tech Creators
+  - European Commission
+  topics:
+  - defence
+  - energy
+  location: null
+  position: France and other European leaders call for urgent action to strengthen
+    European technological and industrial competitiveness, specifically in AI, to
+    ensure economic prosperity and security.
+  positions:
+    defence: France identifies aerospace and defense as critical sectors where European
+      leadership in AI and advanced manufacturing must be protected and scaled.
+    energy: France views energy as a critical technology sector requiring strengthened
+      industrial capabilities and efficient infrastructure to maintain global competitiveness.
+  stances:
+    weimar:
+      defence:
+        score: 1
+        evidence: Across critical technologies and sectors – from energy, semiconductors
+          and artificial intelligence to cloud infrastructure, telecommunications,
+          quantum, aerospace and defense, mobility, robotics and advanced manufacturing
+          – European actors are developing solutions that will shape the future of
+          our economies and societies.
+    e3:
+      defence:
+        score: 0
+        evidence: Across critical technologies and sectors – from energy, semiconductors
+          and artificial intelligence to cloud infrastructure, telecommunications,
+          quantum, aerospace and defense, mobility, robotics and advanced manufacturing
+          – European actors are developing solutions that will shape the future of
+          our economies and societies.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

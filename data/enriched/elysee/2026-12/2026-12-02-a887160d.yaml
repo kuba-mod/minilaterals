@@ -1,0 +1,52 @@
+actors:
+- FR
+issue_areas:
+- ukraine
+- defence
+- energy
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - President of the Republic (France)
+  - Rob Jetten (Prime Minister of the Netherlands)
+  topics:
+  - ukraine
+  - defence
+  - energy
+  location: Paris, France
+  position: France is strengthening its bilateral partnership with the Netherlands
+    to enhance European sovereignty, competitiveness, and security through cooperation
+    in defense, energy, and innovation.
+  positions:
+    ukraine: France reaffirms its support for Ukraine and its commitment to the respect
+      of international institutions.
+    defence: France has signed a bilateral cooperation framework with the Netherlands
+      on defense, specifically regarding advanced deterrence, to increase European
+      security independence.
+    energy: France offers to support the Netherlands in the development of its future
+      civil nuclear program through French industry and research.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: Les deux dirigeants ont réaffirmé également leur soutien à l'Ukraine
+      defence:
+        score: 2
+        evidence: Le Premier ministre et moi-même venons de signer un cadre de coopération
+          bilatérale en matière de défense, et en particulier en matière de dissuasion
+          avancée.
+    e3:
+      defence:
+        score: 0
+        evidence: Le Premier ministre et moi-même venons de signer un cadre de coopération
+          bilatérale en matière de défense, et en particulier en matière de dissuasion
+          avancée.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

@@ -1,0 +1,26 @@
+actors:
+- DE
+issue_areas: []
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Bundesregierung
+  - Bundesbeauftragten für den Datenschutz und die Informationsfreiheit (BfDI)
+  - Bundestag
+  - Bundesrat
+  topics: []
+  location: null
+  position: The German government has approved key points for a reform of data protection
+    supervision to make it more uniform and efficient for the economic sector by centralizing
+    authority under the BfDI.
+  positions: {}
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

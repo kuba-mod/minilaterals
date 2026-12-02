@@ -1,0 +1,23 @@
+actors:
+- FR
+issue_areas: []
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Ministre délégué auprès du ministre de l’Europe et des affaires étrangères, chargé
+    de l’Europe
+  topics: []
+  location: null
+  position: France is seeking approval for cross-border health cooperation with Andorra
+    and judicial cooperation and extradition agreements with the Seychelles.
+  positions: {}
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

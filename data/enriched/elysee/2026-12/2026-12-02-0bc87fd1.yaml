@@ -1,0 +1,45 @@
+actors:
+- FR
+- UK
+- US
+issue_areas:
+- defence
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: true
+extracted:
+  event_type: joint_statement
+  participants:
+  - President Macron
+  - Prime Minister Jetten
+  topics:
+  - defence
+  location: null
+  position: France has agreed with the Netherlands to establish a bilateral cooperation
+    framework on advanced deterrence to deepen strategic convergence in the nuclear
+    domain.
+  positions:
+    defence: France is strengthening its strategic partnership with the Netherlands
+      regarding nuclear deterrence while maintaining the independence of the French
+      nuclear deterrent.
+  stances:
+    weimar:
+      defence:
+        score: 1
+        evidence: Cette coopération franco-néerlandaise est complémentaire à la mission
+          nucléaire de l’OTAN
+    e3:
+      defence:
+        score: 1
+        evidence: s’appuyant sur la dissuasion élargie des États-Unis et sur les forces
+          nucléaires stratégiques indépendantes de la France et du Royaume-Uni
+    aukus:
+      defence:
+        score: 0
+        evidence: un cadre de coopération bilatérale en matière de dissuasion avancée
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

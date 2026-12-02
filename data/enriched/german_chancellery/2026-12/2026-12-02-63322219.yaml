@@ -1,0 +1,27 @@
+actors:
+- DE
+issue_areas:
+- energy
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Kabinett
+  topics:
+  - energy
+  location: null
+  position: Germany has approved a temporary fuel price cap law to prevent abusive
+    price spikes for gasoline and diesel starting January 2027.
+  positions:
+    energy: The German government is implementing a temporary maximum price for fuels
+      to protect drivers from abusive price increases while allowing for regional
+      adjustments to ensure supply security.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

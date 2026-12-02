@@ -1,0 +1,34 @@
+actors:
+- UK
+issue_areas:
+- ukraine
+- defence
+weimar_relevant: false
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: true
+extracted:
+  event_type: statement
+  participants:
+  - Foreign Secretary
+  topics:
+  - ukraine
+  - defence
+  location: Brussels, Belgium
+  position: The United Kingdom is imposing new sanctions to target the Kremlin's attempts
+    to weaponise space and strengthen support for Ukraine.
+  positions:
+    ukraine: The UK is strengthening its support for Ukraine and increasing pressure
+      on Putin's military machine.
+    defence: The UK is implementing a new round of sanctions to prevent the Russian
+      Federation from weaponising space.
+  stances:
+    e3:
+      defence:
+        score: 1
+        evidence: joins NATO Allies in Brussels to strengthen support for Ukraine
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions
