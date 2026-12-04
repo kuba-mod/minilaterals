@@ -1,0 +1,54 @@
+actors:
+- DE
+issue_areas:
+- defence
+- green_transition
+- energy
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: speech
+  participants:
+  - Bundeskanzler Merz
+  - President von der Leyen
+  - Minister-President Markus Söder
+  - Dorothee Bär
+  topics:
+  - defence
+  - green_transition
+  - energy
+  location: Munich, Germany
+  position: Germany aims to position Europe as a global hub for scientific talent
+    and innovation to ensure long-term sovereignty and competitiveness through strategic
+    investments in research and technology.
+  positions:
+    defence: Germany advocates for the EU budget from 2028 onwards to prioritize building
+      defence capabilities and strengthening the link between research and industrial
+      policy to safeguard sovereignty.
+    green_transition: Germany is investing in biotechnology and research to transition
+      industries toward a sustainable footing, including climate-neutral mobility
+      for aviation and shipping.
+    energy: Germany is focusing research efforts on fusion and renewable energy sources
+      to ensure a sustainable energy future.
+  stances:
+    weimar:
+      defence:
+        score: 1
+        evidence: Specifically, it needs to be centred around competitiveness, sovereignty
+          and building our defence capabilities.
+      green_transition:
+        score: 1
+        evidence: We are doubling down on research allowing us to transition our industries
+          onto a sustainable footing
+    e3:
+      defence:
+        score: 1
+        evidence: Specifically, it needs to be centred around competitiveness, sovereignty
+          and building our defence capabilities.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

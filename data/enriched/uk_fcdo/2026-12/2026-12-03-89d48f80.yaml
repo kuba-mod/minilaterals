@@ -1,0 +1,24 @@
+actors:
+- UK
+issue_areas:
+- ukraine
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: speech
+  participants:
+  - Lord Wood of Anfield
+  topics:
+  - ukraine
+  location: Lugano, Switzerland
+  position: The United Kingdom reaffirms its long-term commitment to supporting Ukraine.
+  positions:
+    ukraine: The United Kingdom will stand with Ukraine for as long as it takes.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

@@ -1,0 +1,26 @@
+actors:
+- LV
+issue_areas:
+- rule_of_law
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - UN Human Rights Committee
+  topics:
+  - rule_of_law
+  location: null
+  position: Latvia notes that the UN Human Rights Committee rejected complaints regarding
+    potential violations of the right to a fair trial in a criminal process.
+  positions:
+    rule_of_law: Latvia reports the UN Human Rights Committee's decision to reject
+      a complaint regarding the right to a fair trial in the case of Tkačevs v. Latvia.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

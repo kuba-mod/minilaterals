@@ -1,0 +1,37 @@
+actors:
+- DE
+issue_areas:
+- defence
+- hybrid
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Alexander Dobrindt
+  - Bundesinnenminister
+  topics:
+  - defence
+  - hybrid
+  location: null
+  position: Germany has enacted a law to strengthen cybersecurity by providing a legal
+    basis for security authorities to actively detect and neutralize cyberattacks.
+  positions:
+    defence: Germany is expanding the capabilities of the BSI and federal police to
+      actively target attacker servers and software to prevent high-damage cyberattacks.
+    hybrid: Germany is implementing new legal frameworks to counter the increasing
+      significance of hybrid threats in the current geopolitical situation.
+  stances:
+    weimar:
+      hybrid:
+        score: 2
+        evidence: Dieser sicherheitspolitischen Herausforderung begegnet die Bundesregierung,
+          indem sie die Erkennung und Abwehr von Cyber angriffen ausbaut und hierzu
+          wirksame, angemessene und rechtssichere gesetzliche Grundlagen schafft.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

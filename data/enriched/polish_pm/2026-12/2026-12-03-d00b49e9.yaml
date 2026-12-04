@@ -1,0 +1,61 @@
+actors:
+- PL
+- CZ
+issue_areas:
+- ukraine
+- defence
+- hybrid
+- energy
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: true
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Donald Tusk
+  - Prime Minister of Poland
+  - Prime Minister of Czech Republic
+  topics:
+  - ukraine
+  - defence
+  - hybrid
+  - energy
+  location: null
+  position: Poland is strengthening its strategic, economic, and security cooperation
+    with the Czech Republic, focusing on infrastructure, energy prices, and a unified
+    front against Russian aggression.
+  positions:
+    ukraine: Poland maintains that supporting Ukraine in its defense against Russian
+      aggression is a shared interest.
+    defence: Poland asserts that the protection of European borders requires consistent
+      action and no concessions.
+    hybrid: Poland identifies Russian hybrid attacks as a tool to intimidate Europe
+      and provoke divisions.
+    energy: Poland advocates for solutions to protect industry and citizens from high
+      energy prices, specifically seeking to change the mechanism linking energy prices
+      to gas prices.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: wspieranie Ukrainy w obronie przed rosyjską agresją pozostaje wspólnym
+          interesie
+      hybrid:
+        score: 1
+        evidence: ochrona granic i bezpieczeństwo państw europejskich wymagają konsekwentnych
+          działań
+    visegrad:
+      defence:
+        score: 1
+        evidence: ochrona granic i bezpieczeństwo państw europejskich wymagają konsekwentnych
+          działań
+      energy:
+        score: 2
+        evidence: Bez dywersyfikacji dostaw, rozwoju energetyki jądrowej oraz odpowiednich
+          regulacji wspierających przemysł nie ma mowy o silnej i konkurencyjnej Europie
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

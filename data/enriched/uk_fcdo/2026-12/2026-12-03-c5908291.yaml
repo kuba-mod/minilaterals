@@ -1,0 +1,27 @@
+actors:
+- UK
+issue_areas:
+- defence
+weimar_relevant: false
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: true
+extracted:
+  event_type: speech
+  participants:
+  - Ambassador Sarah MacIntosh
+  - UK Permanent Representative to the UN
+  topics:
+  - defence
+  location: New York, USA
+  position: The United Kingdom condemns attacks on civilian seafarers and shipping
+    and demands that those responsible be held accountable.
+  positions:
+    defence: The United Kingdom asserts that attacks on civilian maritime infrastructure
+      and personnel are unacceptable and must be met with accountability.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

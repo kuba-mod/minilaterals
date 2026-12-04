@@ -1,0 +1,33 @@
+actors:
+- DE
+- FR
+- UK
+issue_areas:
+- ukraine
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants: []
+  topics:
+  - ukraine
+  location: Kyiv, Ukraine
+  position: France condemns Russian drone strikes on Kyiv as serious violations of
+    international law and expresses solidarity with Ukraine, the United Kingdom, and
+    Germany.
+  positions:
+    ukraine: France condemns Russian attacks on Kyiv as cynical and unacceptable escalations
+      that violate international humanitarian law and the inviolability of diplomatic
+      premises.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: France stands in solidarity with Ukraine
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

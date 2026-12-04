@@ -1,0 +1,26 @@
+actors:
+- EE
+issue_areas:
+- rule_of_law
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Kerli Veski, Deputy Secretary General for Legal and Consular Affairs
+  topics:
+  - rule_of_law
+  location: The Hague, Netherlands
+  position: Estonia reaffirms its unwavering support for the work of the International
+    Criminal Court and its effective, independent operation.
+  positions:
+    rule_of_law: Estonia supports the International Criminal Court's work and the
+      assurance of its effective and independent functioning.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

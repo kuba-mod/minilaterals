@@ -1,0 +1,29 @@
+actors:
+- FR
+- US
+issue_areas:
+- energy
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: speech
+  participants:
+  - President of the French Republic
+  - President of the European Commission
+  topics:
+  - energy
+  location: Paris, France
+  position: France advocates for accelerated European AI adoption and sovereignty
+    through investments in energy, semiconductors, and human capital to avoid dependence
+    on US and Chinese solutions.
+  positions:
+    energy: France emphasizes that available, pilotable, and decarbonized energy is
+      critical for building the data centers necessary for computing capacity.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

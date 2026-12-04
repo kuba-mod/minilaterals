@@ -1,0 +1,25 @@
+actors:
+- EE
+issue_areas: []
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Margus Tsahkna
+  - Soipan Tuya
+  - Daniel Erik Schaer
+  topics: []
+  location: Nairobi, Kenya
+  position: Estonia opened its first embassy in Sub-Saharan Africa in Nairobi to strengthen
+    relations with Kenya and East Africa, support Estonian businesses, and promote
+    development cooperation.
+  positions: {}
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

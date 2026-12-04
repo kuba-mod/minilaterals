@@ -1,0 +1,33 @@
+actors:
+- FR
+issue_areas:
+- green_transition
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Jean-Noël Barrot
+  - Minister for Europe and Foreign Affairs
+  topics:
+  - green_transition
+  location: Antalya, Turkey
+  position: France is mobilizing international support to achieve universal coverage
+    of early warning systems for climate risks, primarily through the CREWS initiative.
+  positions:
+    green_transition: France is accelerating the global deployment of early warning
+      systems to protect vulnerable populations from climate-driven natural disasters.
+  stances:
+    weimar:
+      green_transition:
+        score: 2
+        evidence: France is working actively to accelerate the deployment of these
+          systems on a global scale, particularly through the CREWS (Climate Risk
+          and Early Warning Systems) initiative
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

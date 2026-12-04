@@ -1,0 +1,23 @@
+actors:
+- LV
+issue_areas: []
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Ministry of Foreign Affairs
+  - Investment and Development Agency of Latvia (LIAA)
+  topics: []
+  location: null
+  position: Latvia organized a webinar to inform Latvian entrepreneurs about opportunities
+    to become suppliers for the United Nations.
+  positions: {}
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

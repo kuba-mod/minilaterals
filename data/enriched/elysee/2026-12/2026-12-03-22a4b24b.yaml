@@ -1,0 +1,39 @@
+actors:
+- FR
+issue_areas:
+- green_transition
+- energy
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: speech
+  participants:
+  - President of the Republic
+  - Bruno
+  topics:
+  - green_transition
+  - energy
+  location: Palais de l'Élysée, France
+  position: France is celebrating the five-year results of the France 2030 investment
+    plan and launching a committee to define the strategic ambitions for 'France 2050'.
+  positions:
+    green_transition: France is accelerating the decarbonization of its 50 largest
+      industrial sites and transitioning to electric and hybrid vehicle production
+      to reduce its carbon footprint.
+    energy: France is renewing its nuclear strategy by supporting innovative reactors
+      and expanding its EPR 2 program to ensure competitive, decarbonized energy sovereignty.
+  stances:
+    weimar:
+      green_transition:
+        score: 2
+        evidence: le plan France 2030 représente 54 milliards d’euros d’investissements
+          destinés à accélérer la transformation de l’économie française, soutenir
+          l’innovation et développer les technologies et les filières industrielles
+          de demain
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

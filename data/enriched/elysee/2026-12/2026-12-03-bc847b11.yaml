@@ -1,0 +1,29 @@
+actors:
+- FR
+issue_areas: []
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - President of the Republic
+  - Corinne Toka-Devilliers
+  - Naïma Moutchou
+  - Catherine Pégard
+  - representatives of the Kali’na and Arawak communities
+  - customary authorities
+  - elected officials from French Guiana
+  topics: []
+  location: Paris, France
+  position: France is formally recognizing the crimes of the 19th-century 'human zoos'
+    and restituting the remains of Kali’na and Arawak ancestors to French Guiana for
+    proper burial.
+  positions: {}
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

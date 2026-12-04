@@ -1,0 +1,36 @@
+actors:
+- DE
+issue_areas:
+- ukraine
+- defence
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: speech
+  participants:
+  - Foreign Minister Wadephul
+  - Ignazio
+  topics:
+  - ukraine
+  - defence
+  location: null
+  position: Germany reaffirms its unwavering support for Ukraine and calls on Russia
+    to end its war of aggression and respect the Helsinki Final Act.
+  positions:
+    ukraine: Germany demands the immediate release of illegally detained OSCE employees
+      and pledges continued political, financial, and military support for Ukraine.
+    defence: Germany asserts its ability to protect itself against Russian provocations
+      and attacks across various domains, including the NATO eastern flank and space.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: Unsere Unterstützung für die Ukraine ist und bleibt ungebrochen
+          – politisch, finanziell und militärisch.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

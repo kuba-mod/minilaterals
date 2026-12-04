@@ -1,0 +1,45 @@
+actors:
+- FR
+- UK
+- US
+issue_areas:
+- defence
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: true
+extracted:
+  event_type: joint_statement
+  participants:
+  - President Macron
+  - Prime Minister Frederiksen
+  topics:
+  - defence
+  location: null
+  position: France and Denmark have agreed on a cooperation framework for nuclear
+    deterrence to strengthen their strategic convergence and military cooperation.
+  positions:
+    defence: France is establishing a bilateral strategic dialogue and a nuclear cooperation
+      framework with Denmark to enhance European security while maintaining the independence
+      of the French nuclear deterrent.
+  stances:
+    weimar:
+      defence:
+        score: 1
+        evidence: La coopération est complémentaire à la mission nucléaire de l’OTAN
+    e3:
+      defence:
+        score: 1
+        evidence: la dissuasion nucléaire demeure une pierre angulaire de la sécurité
+          européenne, qui s’appuie sur la dissuasion élargie des États-Unis et sur
+          les forces nucléaires indépendantes de la France et du Royaume-Uni
+    aukus:
+      defence:
+        score: 0
+        evidence: développer de nouvelles coopérations concrètes entre nos forces
+          armées
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

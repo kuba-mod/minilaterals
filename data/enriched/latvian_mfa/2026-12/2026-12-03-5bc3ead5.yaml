@@ -1,0 +1,28 @@
+actors:
+- LV
+- AU
+issue_areas:
+- indo_pacific
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Latvian Embassy in Australia
+  - Riga TechGirls
+  topics:
+  - indo_pacific
+  location: null
+  position: Latvia is implementing a digital education project for Pacific Island
+    countries in cooperation with Riga TechGirls.
+  positions:
+    indo_pacific: Latvia is promoting digital literacy in Oceania through a project
+      implemented by its embassy in Australia.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

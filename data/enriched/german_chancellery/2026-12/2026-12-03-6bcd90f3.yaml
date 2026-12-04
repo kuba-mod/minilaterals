@@ -1,0 +1,24 @@
+actors:
+- DE
+issue_areas: []
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Staatsminister Weimer
+  - Kulturminister Giuli
+  topics: []
+  location: Rome, Italy
+  position: Germany is deepening its cultural cooperation with Italy through the opening
+    of a special exhibition on Goethe, the creation of a cultural tourism route, and
+    the awarding of a translation prize.
+  positions: {}
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions
