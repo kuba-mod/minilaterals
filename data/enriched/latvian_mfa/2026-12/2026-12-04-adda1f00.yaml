@@ -1,0 +1,30 @@
+actors:
+- LV
+issue_areas:
+- hybrid
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: true
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Ministers of OSCE member states
+  topics:
+  - hybrid
+  location: Lugano, Switzerland
+  position: Latvia emphasized that Russian hybrid attacks affect the entire region
+    and called for a coordinated response within the OSCE.
+  positions:
+    hybrid: Latvia highlighted the impact of Russian hybrid attacks on regional security
+      and urged the international community to address these threats.
+  stances:
+    baltic:
+      hybrid:
+        score: 1
+        evidence: Krievijas hibrīduzbrukumi ietekmē visu reģionu
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

@@ -1,0 +1,26 @@
+actors:
+- UK
+issue_areas:
+- rule_of_law
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: joint_statement
+  participants:
+  - Permanent Representative of Iceland
+  topics:
+  - rule_of_law
+  location: null
+  position: The United Kingdom is part of a joint statement expressing deep concern
+    over the persistence of torture and ill-treatment within the OSCE region.
+  positions:
+    rule_of_law: The United Kingdom expresses deep concern regarding the continued
+      occurrence of torture and other forms of ill-treatment in the OSCE region.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

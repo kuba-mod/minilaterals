@@ -1,0 +1,52 @@
+actors:
+- DE
+- FR
+- PL
+- UK
+- US
+issue_areas:
+- ukraine
+- defence
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: true
+extracted:
+  event_type: joint_statement
+  participants:
+  - National Security Advisors from France, Germany, Italy, Poland, and the United
+    Kingdom
+  - Ukrainian negotiators
+  - senior representatives of the European Union
+  - senior representatives of NATO
+  - Steve Witkoff
+  - Jared Kushner
+  - General Alexus Grynkewich
+  topics:
+  - ukraine
+  - defence
+  location: null
+  position: Germany, as part of a joint group, expresses full readiness for immediate
+    structured peace talks with Russia to end the war in Ukraine.
+  positions:
+    ukraine: Germany calls for immediate negotiations between envoys from Ukraine,
+      Russia, the US, and Europe to achieve a just and lasting peace.
+    defence: Germany emphasizes that post-war security guarantees are essential to
+      ensure Ukraine remains secure, sovereign, and prosperous.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: Wir sind gänzlich einer Meinung in Bezug auf und in vollem Umfang
+          bereit für Friedensgespräche mit Russland, um den Krieg in der Ukraine zu
+          beenden.
+    e3:
+      defence:
+        score: 1
+        evidence: Wir bekennen uns nachdrücklich zur unveränderten Stärke der euroatlantischen
+          Partnerschaft.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

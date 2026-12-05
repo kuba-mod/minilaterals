@@ -1,0 +1,33 @@
+actors:
+- UK
+issue_areas:
+- ukraine
+- defence
+weimar_relevant: false
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: true
+extracted:
+  event_type: statement
+  participants: []
+  topics:
+  - ukraine
+  - defence
+  location: null
+  position: The United Kingdom reaffirms its support for Ukraine's right to self-defence
+    and urges the OSCE to ensure accountability and prevent escalation.
+  positions:
+    ukraine: The UK supports Ukraine's right to self-defence and calls for a just
+      and lasting peace.
+    defence: The UK advocates for the upholding of accountability and the reduction
+      of escalation risks.
+  stances:
+    e3:
+      defence:
+        score: 1
+        evidence: The UK reaffirms its support for Ukraine’s right to self-defence
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

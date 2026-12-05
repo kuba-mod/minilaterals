@@ -1,0 +1,35 @@
+actors:
+- PL
+issue_areas:
+- rule_of_law
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: speech
+  participants:
+  - Premier
+  - Stefan Krajewski
+  - Bogdan Święczkowski
+  topics:
+  - rule_of_law
+  location: null
+  position: The Polish Prime Minister defended Minister Stefan Krajewski against a
+    vote of no confidence and accused the opposition of using political maneuvers
+    to distract from the Pegasus surveillance scandal.
+  positions:
+    rule_of_law: Poland alleges that a former prosecutor linked to PiS illegally surveilled
+      opposition politicians and was subsequently rewarded with the position of President
+      of the Constitutional Tribunal.
+  stances:
+    weimar:
+      rule_of_law:
+        score: 0
+        evidence: Złożenie wniosku o wotum nieufności wobec Stefana Krajewskiego to
+          także próba odwrócenia uwagi opinii publicznej od afery Pegasusa.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

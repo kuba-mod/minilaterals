@@ -1,0 +1,25 @@
+actors:
+- UK
+issue_areas:
+- defence
+weimar_relevant: false
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: true
+extracted:
+  event_type: joint_statement
+  participants: []
+  topics:
+  - defence
+  location: null
+  position: The United Kingdom and its partners advocate for the full, equal, and
+    meaningful participation of women in peace and security.
+  positions:
+    defence: The United Kingdom calls for action on Women, Peace and Security commitments
+      to ensure women's equal participation in peace and security.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

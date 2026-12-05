@@ -1,0 +1,27 @@
+actors:
+- UK
+issue_areas:
+- ukraine
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: joint_statement
+  participants:
+  - Group of Friends of Ukrainian Children
+  topics:
+  - ukraine
+  location: null
+  position: The United Kingdom, as part of the Group of Friends of Ukrainian Children,
+    demands the immediate, safe, and unconditional return of all forcibly transferred
+    or deported Ukrainian children.
+  positions:
+    ukraine: The United Kingdom calls for the immediate, safe and unconditional return
+      of all Ukrainian children forcibly transferred or deported.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

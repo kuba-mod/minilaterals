@@ -1,0 +1,45 @@
+actors:
+- DE
+issue_areas:
+- ukraine
+- indo_pacific
+- iran
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Foreign Minister Wadephul
+  - EU Trade Commissioner Šefčovič
+  topics:
+  - ukraine
+  - indo_pacific
+  - iran
+  location: null
+  position: Germany is seeking to strengthen stability and prosperity through open
+    dialogue and reliable partnerships in Asia, specifically with Pakistan and China.
+  positions:
+    ukraine: Germany urges Pakistan and China to use their influence on Russia to
+      end the war of aggression against Ukraine and enable a just peace.
+    indo_pacific: Germany aims to ensure fair competition, secure supply chains, and
+      protect European economic and security interests in the region.
+    iran: Germany supports Pakistan's role as a mediator in the conflict regarding
+      Iran to maintain regional stability and free shipping lanes.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: Wer Einfluss auf Russlands Präsidenten hat, muss ihn auch nutzen,
+          um Russlands Angriffskrieg gegen die Ukraine zu beenden.
+    e3:
+      iran:
+        score: 0
+        evidence: Pakistan hat im Konflikt um den Iran eine sehr wichtige Vermittlerrolle
+          übernommen.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

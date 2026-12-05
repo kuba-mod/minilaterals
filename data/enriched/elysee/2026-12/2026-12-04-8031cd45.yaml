@@ -1,0 +1,33 @@
+actors:
+- FR
+- UK
+- US
+issue_areas:
+- ukraine
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: joint_statement
+  participants:
+  - Downing Street
+  - Palais de l’Élysée
+  topics:
+  - ukraine
+  location: null
+  position: France and the UK strongly deny Russian accusations of disinformation
+    and call for an immediate ceasefire and the end of Russia's invasion of Ukraine.
+  positions:
+    ukraine: France demands an immediate ceasefire, an end to the Russian invasion,
+      and calls for Russia to engage seriously in peace negotiations.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: nos efforts pour parvenir à une paix juste et durable en Ukraine
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

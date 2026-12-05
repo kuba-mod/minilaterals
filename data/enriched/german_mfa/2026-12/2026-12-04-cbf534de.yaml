@@ -1,0 +1,22 @@
+actors:
+- DE
+issue_areas: []
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Serap Güler
+  topics: []
+  location: Bonn, Germany
+  position: Germany welcomes the relocation of large parts of the UNDP headquarters
+    to Bonn as a result of cooperation between Germany and the United Nations.
+  positions: {}
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

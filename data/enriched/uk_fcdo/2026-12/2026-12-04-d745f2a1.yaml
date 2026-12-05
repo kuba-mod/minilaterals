@@ -1,0 +1,25 @@
+actors:
+- UK
+issue_areas:
+- rule_of_law
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: joint_statement
+  participants: []
+  topics:
+  - rule_of_law
+  location: null
+  position: The United Kingdom calls for an end to repression in Russia and urges
+    the country to uphold its OSCE commitments regarding human rights.
+  positions:
+    rule_of_law: The United Kingdom demands that Russia cease repressive actions and
+      adhere to its human rights obligations under the OSCE framework.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

@@ -1,0 +1,37 @@
+actors:
+- UK
+issue_areas:
+- defence
+weimar_relevant: false
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: true
+extracted:
+  event_type: joint_statement
+  participants: []
+  topics:
+  - defence
+  location: null
+  position: The United Kingdom, alongside Switzerland and Norway, urges OSCE participating
+    states to utilize existing risk reduction tools and create measures to mitigate
+    emerging military risks.
+  positions:
+    defence: The United Kingdom calls for the fuller use of OSCE risk reduction tools
+      and the development of practical measures to address emerging military risks.
+  stances:
+    e3:
+      defence:
+        score: 1
+        evidence: Switzerland, the United Kingdom and Norway call on OSCE participating
+          states to make fuller use of existing risk reduction tools
+    aukus:
+      defence:
+        score: 0
+        evidence: call on OSCE participating states to make fuller use of existing
+          risk reduction tools and develop practical measures to address emerging
+          military risks
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

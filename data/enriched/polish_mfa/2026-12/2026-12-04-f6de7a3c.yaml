@@ -1,0 +1,44 @@
+actors:
+- PL
+issue_areas:
+- hybrid
+- defence
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: true
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Minister Radosław Sikorski
+  topics:
+  - hybrid
+  - defence
+  location: null
+  position: Poland advocates for increased sanctions pressure on Russia's 'shadow
+    fleet' and the establishment of a Maritime Security Center to protect Baltic Sea
+    infrastructure.
+  positions:
+    hybrid: Poland calls for a comprehensive approach to sanctioning the entire ecosystem
+      supporting the Russian shadow fleet, including owners, operators, and insurers,
+      to prevent sanctions evasion.
+    defence: Poland is launching a 24/7 Maritime Security Center within the Border
+      Guard to protect navigation, ports, and critical undersea infrastructure in
+      the Baltic Sea.
+  stances:
+    weimar:
+      hybrid:
+        score: 2
+        evidence: Polska wkrótce uruchomi Centrum Bezpieczeństwa Morskiego. Będzie
+          to działające przez całą dobę, siedem dni w tygodniu centrum funkcjonujące
+          w ramach Straży Granicznej. Jego zadaniem będzie ochrona żeglugi, portów
+          i kluczowej infrastruktury morskiej na Morzu Bałtyckim.
+    visegrad:
+      defence:
+        score: 2
+        evidence: Polska wkrótce uruchomi Centrum Bezpieczeństwa Morskiego
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

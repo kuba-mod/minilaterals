@@ -1,0 +1,63 @@
+actors:
+- FR
+issue_areas:
+- defence
+- energy
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: joint_statement
+  participants:
+  - Rob Jetten, Prime Minister of the Netherlands
+  - Ulf Kristersson, Prime Minister of Sweden
+  - Alexander Stubb, President of Finland
+  - Andrej Plenković, Prime Minister of Croatia
+  - Janez Janša, Prime Minister of Slovenia
+  - Luc Frieden, Prime Minister of Luxembourg
+  - Andris Kulbergs, Prime Minister of Latvia
+  - Rob Willem Postma, General Manager of Airbus Netherlands B.V.
+  - Anne-Isabelle Etienvre, General Administrator of CEA
+  - Théophile Gervet, President of Genesis AI
+  - Mohammed Cherifi, CEO of Hyperion Consulting
+  - Christian Rood, CEO of LeydenJar Technologies
+  - Markus Keiblinger, Founding Partner of Texterous
+  - Carlos Araujo Viana, CEO of ICON Photonics
+  - Joffrey Celestin-Urbain, President of Campus Cyber
+  - Alain WilMouth, CEO of Aether Infrastructures
+  topics:
+  - defence
+  - energy
+  location: Paris, France
+  position: France and other European leaders call for a coordinated effort to strengthen
+    Europe's technological competitiveness and industrial leadership, particularly
+    in AI and critical technologies, to ensure economic prosperity and security.
+  positions:
+    defence: France identifies the aerospace and defense sectors as critical areas
+      where AI will transform industry and where Europe must maintain a leading role
+      to ensure security.
+    energy: France emphasizes the need for sufficient and high-performance energy
+      infrastructure to support the deployment of critical technologies and industrial
+      competitiveness.
+  stances:
+    weimar:
+      defence:
+        score: 1
+        evidence: Dans les technologies et secteurs critiques, de l’énergie aux semi-conducteurs,
+          en passant par l’intelligence artificielle, les infrastructures d’informatique
+          en nuage, les télécommunications, le calcul quantique, l’aérospatial et
+          la défense, les acteurs européens développent des solutions qui façonneront
+          l’avenir de nos économies et de nos sociétés.
+    e3:
+      defence:
+        score: 0
+        evidence: Dans les technologies et secteurs critiques, de l’énergie aux semi-conducteurs,
+          en passant par l’intelligence artificielle, les infrastructures d’informatique
+          en nuage, les télécommunications, le calcul quantique, l’aérospatial et
+          la défense
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

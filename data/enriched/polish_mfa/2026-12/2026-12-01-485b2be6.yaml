@@ -1,0 +1,33 @@
+actors:
+- PL
+issue_areas:
+- ukraine
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Artur Harazim
+  - Alexander De Croo
+  topics:
+  - ukraine
+  location: null
+  position: Poland supports multilateral partnerships, UN reforms, and the 'Team Europe'
+    approach to increase the effectiveness and visibility of EU development aid, particularly
+    in Africa.
+  positions:
+    ukraine: Poland values its cooperation with the UNDP in Ukraine as an example
+      of an effective development partnership.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: Polska szczególnie ceni współpracę z Programem Narodów Zjednoczonych
+          ds. Rozwoju (UNDP), zwłaszcza w Ukrainie i Mołdawii
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

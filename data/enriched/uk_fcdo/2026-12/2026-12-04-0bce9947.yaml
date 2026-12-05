@@ -1,0 +1,30 @@
+actors:
+- UK
+issue_areas:
+- green_transition
+- energy
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: joint_statement
+  participants: []
+  topics:
+  - green_transition
+  - energy
+  location: null
+  position: The United Kingdom has agreed to an ambitious new programme of cooperation
+    with South Africa to deepen trade, investment, and security while supporting a
+    just energy transition.
+  positions:
+    green_transition: The United Kingdom is supporting the just energy transition
+      in South Africa.
+    energy: The United Kingdom is partnering with South Africa to support infrastructure
+      and the just energy transition.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

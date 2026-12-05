@@ -1,0 +1,26 @@
+actors:
+- EE
+issue_areas:
+- ukraine
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Rasmus Lumi
+  topics:
+  - ukraine
+  location: Lugano, Switzerland
+  position: Estonia emphasizes the need to maintain the isolation of Russia and provide
+    comprehensive support to Ukraine.
+  positions:
+    ukraine: Estonia advocates for the continued isolation of Russia and the comprehensive
+      support of Ukraine.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

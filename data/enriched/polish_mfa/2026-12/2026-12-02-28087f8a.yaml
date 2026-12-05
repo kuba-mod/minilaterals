@@ -1,0 +1,68 @@
+actors:
+- DE
+- FR
+- PL
+- UK
+- US
+issue_areas:
+- ukraine
+- defence
+- hybrid
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: true
+baltic_relevant: false
+aukus_relevant: true
+extracted:
+  event_type: meeting
+  participants:
+  - Radosław Sikorski
+  - Andrij Sybiha
+  - Kaja Kallas
+  - Marco Rubio
+  topics:
+  - ukraine
+  - defence
+  - hybrid
+  location: Brussels, Belgium
+  position: Poland advocates for strengthening NATO's collective defense and deterrence
+    capabilities while highlighting its own significant financial commitment to defense
+    spending.
+  positions:
+    ukraine: Poland supports continued assistance for Ukraine in its fight against
+      illegal Russian aggression.
+    defence: Poland emphasizes its high defense spending, allocating 4.8% of GDP to
+      hard defense and up to 7% including civil defense.
+    hybrid: Poland condemns Russia's hybrid warfare and state terrorism, specifically
+      citing violations of its airspace and the crossing of red lines via saboteurs.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: omówiono metody dalszego wsparcia Ukrainy w jej walce z nielegalną
+          rosyjską agresją
+      defence:
+        score: 2
+        evidence: Polska wydaje 4,8% PKB na twardą obronność
+      hybrid:
+        score: 1
+        evidence: Rosja nadal prowadzi agresywną wojnę hybrydową
+    e3:
+      defence:
+        score: 1
+        evidence: Na marginesie spotkania minister Sikorski rozmawiał w tzw. formacie
+          E5 z szefami dyplomacji Francji, Niemiec, Wielkiej Brytanii i Włoch.
+    visegrad:
+      defence:
+        score: 2
+        evidence: Polska wydaje 4,8% PKB na twardą obronność, a licząc obronę cywilną
+          i zadania o podwójnym zastosowaniu, to łącznie 7% polskiego PKB
+    aukus:
+      defence:
+        score: 1
+        evidence: podejmują działania na rzecz wzmacniania transatlantyckiej bazy
+          przemysłów obronnych
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

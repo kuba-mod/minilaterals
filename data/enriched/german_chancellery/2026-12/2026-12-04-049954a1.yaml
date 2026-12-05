@@ -1,0 +1,34 @@
+actors:
+- DE
+issue_areas:
+- energy
+- ukraine
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Bundeskanzler Friedrich Merz
+  topics:
+  - energy
+  - ukraine
+  location: null
+  position: Germany is implementing domestic deregulation and energy price controls
+    while reaffirming its unwavering support for Ukraine.
+  positions:
+    energy: The German government has decided to implement a fuel price cap starting
+      January 2027 to prevent price excesses.
+    ukraine: Germany will continue its unwavering support for Ukraine following Russian
+      attacks on its embassy in Kyiv.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: Wir werden unsere Unterstützung für die Ukraine unbeirrt fortsetzen.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

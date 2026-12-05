@@ -1,0 +1,42 @@
+actors:
+- PL
+issue_areas:
+- ukraine
+- energy
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: true
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: speech
+  participants:
+  - Radosław Sikorski
+  topics:
+  - ukraine
+  - energy
+  location: Switzerland
+  position: Poland condemns Russia's violation of OSCE principles in Ukraine and calls
+    for a ceasefire and a just peace.
+  positions:
+    ukraine: Poland demands a comprehensive ceasefire and negotiations for a just
+      and lasting peace, noting that Russia violates all ten OSCE principles.
+    energy: Poland is providing 8 million PLN in aid to stabilize Ukraine's energy
+      sector.
+  stances:
+    weimar:
+      ukraine:
+        score: 2
+        evidence: przekazaniu dodatkowej pomocy ze środków Ministerstwa Spraw Zagranicznych
+          o wartości 8 mln złotych na rzecz stabilizacji sektora energetycznego na
+          Ukrainie
+    visegrad:
+      energy:
+        score: 2
+        evidence: przekazaniu dodatkowej pomocy ze środków Ministerstwa Spraw Zagranicznych
+          o wartości 8 mln złotych na rzecz stabilizacji sektora energetycznego na
+          Ukrainie
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

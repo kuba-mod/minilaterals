@@ -1,0 +1,32 @@
+actors:
+- EE
+- US
+issue_areas:
+- ukraine
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Mariin Ratnik
+  - representatives of the US Congress
+  - government agencies
+  - international financial institutions
+  - think tanks
+  - private sector representatives
+  topics:
+  - ukraine
+  location: Washington, USA
+  position: Estonia is mobilizing transatlantic partnerships to support Ukraine's
+    recovery, resilience, and growth.
+  positions:
+    ukraine: Estonia emphasizes the central role of transatlantic cooperation in the
+      reconstruction of Ukraine.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

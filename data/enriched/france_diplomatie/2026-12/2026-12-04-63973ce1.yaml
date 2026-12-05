@@ -1,0 +1,52 @@
+actors:
+- DE
+- FR
+- PL
+- UK
+- CZ
+- EE
+- LV
+- AU
+issue_areas:
+- ukraine
+- defence
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: true
+baltic_relevant: true
+aukus_relevant: true
+extracted:
+  event_type: joint_statement
+  participants:
+  - Foreign Affairs and Defense Ministers
+  topics:
+  - ukraine
+  - defence
+  location: Paris, France
+  position: France co-chaired a ministerial conference to increase economic pressure
+    on Russia by disrupting the shadow fleet used to fund its aggression against Ukraine.
+  positions:
+    ukraine: France reiterates unwavering support for Ukraine's freedom, sovereignty,
+      and territorial integrity.
+    defence: France seeks to impede the shadow fleet to disrupt Russia's war funding
+      and preserve maritime safety through international standards.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: reiterated our unwavering support to Ukraine as it defends its freedom,
+          its sovereignty and its territorial integrity
+    e3:
+      defence:
+        score: 2
+        evidence: conference on the shadow fleet and the circumvention of sanctions,
+          chaired by France and the United Kingdom
+    visegrad:
+      defence:
+        score: 1
+        evidence: reiterated our unwavering support to Ukraine as it defends its freedom,
+          its sovereignty and its territorial integrity
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

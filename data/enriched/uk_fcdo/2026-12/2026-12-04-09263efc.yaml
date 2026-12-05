@@ -1,0 +1,38 @@
+actors:
+- DE
+- FR
+- PL
+- UK
+- CZ
+- EE
+- LV
+- AU
+issue_areas:
+- ukraine
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: joint_statement
+  participants:
+  - UK Co-Chairs
+  - France Co-Chairs
+  topics:
+  - ukraine
+  location: null
+  position: The United Kingdom is collaborating with international partners to combat
+    the shadow fleet and prevent the circumvention of sanctions.
+  positions:
+    ukraine: The United Kingdom aims to disrupt the shadow fleet used to circumvent
+      sanctions related to the conflict in Ukraine.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: Combatting the Shadow Fleet and the Circumvention of Sanctions
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions
