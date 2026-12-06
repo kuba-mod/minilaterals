@@ -1,0 +1,37 @@
+actors:
+- FR
+- EE
+- LV
+- LT
+issue_areas:
+- defence
+- hybrid
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: true
+aukus_relevant: false
+extracted:
+  event_type: joint_statement
+  participants: []
+  topics:
+  - defence
+  - hybrid
+  location: null
+  position: Estonia, together with France and the other Baltic states, committed to
+    deepening cooperation to identify, deter, and repel hostile hybrid activities.
+  positions:
+    defence: Estonia is strengthening its cooperation with France and the Baltic states
+      to protect Europe.
+    hybrid: Estonia confirms its readiness to deepen cooperation in the detection,
+      deterrence, and repulsion of hostile hybrid activities.
+  stances:
+    baltic:
+      hybrid:
+        score: 1
+        evidence: kinnitatakse valmisolekut süvendada koostööd vaenulike hübriidtegevuste
+          tuvastamisel, heidutamisel ja tõrjumisel
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

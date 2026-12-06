@@ -1,0 +1,65 @@
+actors:
+- FR
+- EE
+- LV
+- LT
+issue_areas:
+- hybrid
+- ukraine
+- iran
+- migration
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: true
+aukus_relevant: false
+extracted:
+  event_type: joint_statement
+  participants:
+  - Ministries of Foreign Affairs
+  topics:
+  - hybrid
+  - ukraine
+  - iran
+  - migration
+  location: null
+  position: France is strengthening cooperation with Estonia, Latvia, and Lithuania
+    to identify, discourage, and respond to hostile foreign interference and hybrid
+    threats, particularly those originating from Russia.
+  positions:
+    hybrid: France intends to enhance strategic information sharing, coordinate diplomatic
+      responses, and use sanctions to raise the cost of hybrid operations and foreign
+      destabilization.
+    ukraine: France identifies hybrid actions as attempts to discourage the support
+      of Ukraine.
+    iran: France attributed a cyber offensive campaign targeting its territory in
+      October to Iran.
+    migration: France recognizes the instrumentalization of migration as part of broader
+      campaigns of pressure and destabilization.
+  stances:
+    weimar:
+      hybrid:
+        score: 2
+        evidence: 'our four countries intend to: • Enhance strategic information and
+          knowledge-sharing... • Increase consultations among experts... • Coordinate
+          diplomatic and public responses... • Join forces to raise the cost of these
+          actions and cooperate on joint disruption strategies'
+      ukraine:
+        score: 1
+        evidence: Such hybrid actions seek to... discourage us from supporting Ukraine
+    e3:
+      iran:
+        score: 0
+        evidence: Estonia reiterates its solidarity with France regarding its attribution
+          to Iran of a cyber offensive campaign targeting its territory in October.
+    baltic:
+      hybrid:
+        score: 2
+        evidence: Join forces to raise the cost of these actions and cooperate on
+          joint disruption strategies, in particular common work on attribution of
+          foreign destabilization operations discouraging hostile actors and disrupting
+          their operations.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

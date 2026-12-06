@@ -1,0 +1,36 @@
+actors:
+- DE
+- FR
+- UK
+- US
+issue_areas:
+- defence
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: true
+extracted:
+  event_type: joint_statement
+  participants: []
+  topics:
+  - defence
+  location: null
+  position: France, chairing the International Contact Group, condemns military hostilities
+    in the DRC and calls for a political settlement, the cessation of foreign military
+    support to armed groups, and the protection of civilians.
+  positions:
+    defence: France calls for an immediate halt to hostilities, the withdrawal of
+      Rwandan forces from Congolese territory, and the neutralization of the FDLR.
+  stances:
+    e3:
+      defence:
+        score: 1
+        evidence: Belgium, Canada, Denmark, the European Union, France, Germany, the
+          Netherlands, Sweden, Switzerland, the United Kingdom and the United States
+          of America as members of the International Contact Group (ICG) for the Great
+          Lakes region, chaired by France
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

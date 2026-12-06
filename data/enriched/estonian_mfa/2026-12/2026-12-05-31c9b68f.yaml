@@ -1,0 +1,24 @@
+actors:
+- EE
+issue_areas: []
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Margus Tsahkna
+  - Foreign Ministers of NB8
+  - Foreign Ministers of the Gulf Cooperation Council (GCC)
+  topics: []
+  location: Doha, Qatar
+  position: Estonia led the first-ever meeting between the Foreign Ministers of the
+    Nordic-Baltic Eight (NB8) and the Gulf Cooperation Council (GCC) in Doha.
+  positions: {}
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

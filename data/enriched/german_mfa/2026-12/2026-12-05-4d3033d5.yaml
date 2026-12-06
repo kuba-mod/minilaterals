@@ -1,0 +1,36 @@
+actors:
+- DE
+- FR
+- PL
+- UK
+issue_areas:
+- ukraine
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - High Representative on behalf of the EU
+  topics:
+  - ukraine
+  location: null
+  position: Germany, as part of the EU, strongly condemns Russia's attacks on Ukrainian
+    civilians and infrastructure and supports Ukraine's sovereignty and territorial
+    integrity.
+  positions:
+    ukraine: Germany supports the adoption of new sanctions against Russia and demands
+      an immediate end to the war of aggression and attacks against the Ukrainian
+      population.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: The European Union remains steadfast in its support for Ukraine's
+          independence, sovereignty and territorial integrity.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions
