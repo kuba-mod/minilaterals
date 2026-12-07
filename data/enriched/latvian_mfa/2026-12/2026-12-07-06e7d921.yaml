@@ -1,0 +1,37 @@
+actors:
+- FR
+- LV
+issue_areas:
+- ukraine
+- defence
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: true
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Jean-Noël Barrot
+  - Minister for Europe and Foreign Affairs of France
+  topics:
+  - ukraine
+  - defence
+  location: Riga, Latvia
+  position: Latvia emphasizes the importance of cooperation with France to strengthen
+    European security and provide unwavering support for Ukraine.
+  positions:
+    ukraine: Latvia reaffirms its unwavering support for Ukraine in its fight against
+      Russian aggression.
+    defence: Latvia seeks to strengthen European security through enhanced cooperation
+      with France and other Baltic states.
+  stances:
+    baltic:
+      defence:
+        score: 1
+        evidence: uzsvērta Francijas un Baltijas valstu sadarbība Eiropas drošības
+          stiprināšanā
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

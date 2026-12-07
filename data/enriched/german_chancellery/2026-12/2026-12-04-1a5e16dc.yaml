@@ -1,0 +1,65 @@
+actors:
+- DE
+issue_areas:
+- ukraine
+- defence
+- energy
+- migration
+- iran
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Hille (Deputy Government Spokesperson)
+  - Bundeskanzler
+  - Wadephul (Foreign Minister)
+  - Alabali Radovan (Development Minister)
+  - Bowinkelmann (BMI representative)
+  - Zimmermann (BMUKN representative)
+  - Wentzel (BMWK representative)
+  topics:
+  - ukraine
+  - defence
+  - energy
+  - migration
+  - iran
+  location: null
+  position: Germany announces a series of high-level diplomatic visits to Pakistan
+    and China, coordinates domestic state modernization, and reaffirms its commitment
+    to supporting Ukraine and managing EU migration solidarity.
+  positions:
+    ukraine: Germany intends to pressure Russia to negotiate peace and will continue
+      providing civil support to Ukraine through federal and state channels.
+    defence: Germany is focusing on strengthening defense capabilities and coordinating
+      air defense systems within the NATO framework.
+    energy: Germany is working on an energy package to ensure supply security and
+      cost-efficiency while continuing the transition to renewable energy.
+    migration: Germany accepts its role in the 2027 EU solidarity mechanism, intending
+      to fulfill its contribution primarily through offsets based on previous burdens.
+    iran: Germany is engaging with Pakistan to discuss resolving blockades in the
+      Strait of Hormuz and the Bab al-Mandab.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: Dabei wird es natürlich auch um die zivile Unterstützung der Ukraine
+          durch Länder und Kommunen gehen.
+      defence:
+        score: 1
+        evidence: Darüber hinaus werden sich Bund und Länder über Fragen der Energiepolitik,
+          über die Ergebnisse des Europäischen Rates sowie über die Stärkung der Verteidigungsfähigkeit
+          austauschen.
+    e3:
+      iran:
+        score: 0
+        evidence: Außenminister Wadephul wird sich mit seinem Amtskollegen unter anderem
+          dazu austauschen, wie die Blockaden in der Straße von Hormus und am Bab
+          al-Mandab aufgelöst werden können.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

@@ -28,7 +28,7 @@ extracted:
       hybrid:
         score: 1
         evidence: Angesichts der geopolitischen Lage gewinnen zudem auch hybride Bedrohungen
-          zunehmend an Bedeutung.
+          zunehmend an Bedeutung
 enriched_by:
   model_id: gemma4:latest
   prompt_version: '9'
