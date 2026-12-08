@@ -1,0 +1,31 @@
+actors:
+- UK
+issue_areas:
+- indo_pacific
+- rule_of_law
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: true
+extracted:
+  event_type: speech
+  participants:
+  - The Rt Hon Baroness Winterton, Parliamentary Under-Secretary of State for Indo-Pacific
+    and Small Island Developing States
+  topics:
+  - indo_pacific
+  - rule_of_law
+  location: New York, USA
+  position: The United Kingdom demands that Myanmar take responsibility for its actions
+    and implement the International Court of Justice's judgment.
+  positions:
+    indo_pacific: The UK is addressing the crisis in Myanmar as part of its engagement
+      with the Indo-Pacific region.
+    rule_of_law: The UK insists that Myanmar must adhere to international legal obligations
+      and implement the ICJ's judgment.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

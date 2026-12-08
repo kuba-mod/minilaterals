@@ -40,8 +40,8 @@ extracted:
     e3:
       iran:
         score: 0
-        evidence: discussed ways of restoring free, safe navigation in the Strait
-          of Hormuz
+        evidence: The ministers discussed ways of restoring free, safe navigation
+          in the Strait of Hormuz
 enriched_by:
   model_id: gemma4:latest
   prompt_version: '9'

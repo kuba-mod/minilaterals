@@ -1,0 +1,30 @@
+actors:
+- UK
+- EE
+- LV
+- LT
+- AU
+- US
+issue_areas:
+- rule_of_law
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: true
+aukus_relevant: true
+extracted:
+  event_type: joint_statement
+  participants: []
+  topics:
+  - rule_of_law
+  location: null
+  position: The United Kingdom joined a coalition of countries in issuing a joint
+    statement regarding the human rights situation in China.
+  positions:
+    rule_of_law: The United Kingdom expresses concern over the human rights situation
+      in China as part of a joint international statement.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

@@ -1,0 +1,28 @@
+actors:
+- UK
+issue_areas:
+- rule_of_law
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Rt Hon Baroness Winterton of Doncaster DBE, Parliamentary Under-Secretary of State
+  topics:
+  - rule_of_law
+  location: null
+  position: The United Kingdom calls for accountability and the protection of human
+    rights for Rohingya Muslims and other minorities in Myanmar following the ICJ
+    judgment.
+  positions:
+    rule_of_law: The United Kingdom supports the International Court of Justice's
+      role in addressing human rights violations and demands accountability for atrocities
+      committed in Myanmar.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

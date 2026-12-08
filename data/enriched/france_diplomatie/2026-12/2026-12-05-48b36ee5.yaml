@@ -1,0 +1,33 @@
+actors:
+- FR
+issue_areas:
+- green_transition
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants: []
+  topics:
+  - green_transition
+  location: London, UK
+  position: France welcomes the IMO's progress toward a decarbonization framework
+    for maritime transport and advocates for a legally binding mechanism that ensures
+    environmental integrity and fairness.
+  positions:
+    green_transition: France calls for a legally binding international regulatory
+      framework to achieve net-zero greenhouse gas emissions in maritime transport
+      by 2050, emphasizing emissions pricing and a just transition.
+  stances:
+    weimar:
+      green_transition:
+        score: 1
+        evidence: France welcomes the renewed dialogue between Member States during
+          the 85 th session of the IMO’s Marine Environment Protection Committee (MEPC)
+          in London.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

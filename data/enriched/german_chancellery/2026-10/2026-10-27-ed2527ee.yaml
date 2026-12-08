@@ -48,8 +48,6 @@ extracted:
         score: 1
         evidence: mit der erneuerten Absichtserklärung zur Energiepartnerschaft weiten
           wir den Austausch hinsichtlich erneuerbarer Energien und Stromnetze aus
-          und arbeiten bei den Themen der Energiewende und der sauberen Energieversorgung
-          konkret zusammen.
 enriched_by:
   model_id: gemma4:latest
   prompt_version: '9'

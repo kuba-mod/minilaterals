@@ -1,0 +1,29 @@
+actors:
+- LV
+issue_areas:
+- defence
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: true
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Ģirts Jaunzems
+  topics:
+  - defence
+  location: null
+  position: Latvia calls for the strengthening of security and technology cooperation
+    during a regional visit to the Gulf states.
+  positions:
+    defence: Latvia advocates for enhanced security and technological collaboration.
+  stances:
+    baltic:
+      defence:
+        score: 1
+        evidence: aicina stiprināt drošības un tehnoloģiju sadarbību
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

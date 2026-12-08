@@ -1,0 +1,72 @@
+actors:
+- DE
+issue_areas:
+- ukraine
+- defence
+- enlargement
+- energy
+- iran
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: speech
+  participants:
+  - Dr. Géza Andreas von Geyr
+  - Ambassador of Romania to Berlin
+  - Foreign Minister of Romania
+  - President of Romania
+  topics:
+  - ukraine
+  - defence
+  - enlargement
+  - energy
+  - iran
+  location: Berlin, Germany
+  position: Germany views Romania as a reliable and essential partner in the EU and
+    NATO, emphasizing a shared commitment to a strong Europe and a robust transatlantic
+    partnership to face current geopolitical challenges.
+  positions:
+    ukraine: 'Germany supports Ukraine jointly with Romania and asserts that it will
+      not be intimidated by Russian aggression, citing evidence: "wir werden uns nicht
+      einschüchtern lassen!"'
+    defence: 'Germany is strengthening bilateral defense cooperation with Romania,
+      including expanding production capacities and participating in Air Policing
+      over Romanian territory, citing evidence: "Die deutsche Luftwaffe hat sich zuletzt
+      mehrfach am Air Policing auch über ihrem Land Rumänien beteiligt und wird das
+      auch in Zukunft weiter tun."'
+    enlargement: Germany advocates for the enlargement of the European Union to the
+      Western Balkans, Moldova, and Ukraine to maintain European credibility.
+    energy: 'Germany acknowledges the disruption of energy supplies caused by the
+      current geopolitical situation, citing evidence: "die Unterbrechung von Lieferketten,
+      Energieversorgung"'
+    iran: Germany identifies the conflicts in Iran and the Middle East as one of two
+      wars directly confronting the borders of Europe since World War II.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: Unsere beiden Länder, Deutschland und Rumänien, unterstützen die
+          Ukraine gemeinsam.
+      defence:
+        score: 2
+        evidence: arbeiten wir engagiert daran, die europäische Verteidigungsfähigkeit
+          auszubauen, auch durch unsere immer stärker werdende bilaterale Rüstungskooperation
+          und durch den Ausbau von Produktionskapazitäten in Ihrem Land.
+      enlargement:
+        score: 1
+        evidence: Und wir setzen uns ein für eine Erweiterung der Europäischen Union,
+          weil wir beide überzeugt sind, dass das auch etwas mit der Glaubwürdigkeit
+          von uns Europäern zu tun hat. Mit Blick auf den westlichen Balkan, aber
+          auch mit Blick auf die Republik Moldau und die Ukraine.
+    e3:
+      iran:
+        score: 0
+        evidence: den kriegerischen Auseinandersetzungen im Iran und im Nahen und
+          Mittleren Osten
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

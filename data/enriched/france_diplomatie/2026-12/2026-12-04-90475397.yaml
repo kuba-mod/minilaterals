@@ -1,0 +1,46 @@
+actors:
+- FR
+issue_areas:
+- ukraine
+- defence
+- energy
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Jean-Noël Barrot
+  - Kaja Kallas
+  topics:
+  - ukraine
+  - defence
+  - energy
+  location: null
+  position: France advocates for increased European sanctions against Russia and continued
+    support for Ukraine to defend European security interests.
+  positions:
+    ukraine: France emphasizes its continued support for Ukraine and the necessity
+      for Europe to firmly defend its security interests.
+    defence: France supports increasing European sanctions against Russia's military-industrial
+      complex and praises CSDP operations against the shadow fleet.
+    energy: France advocates for the increase of European sanctions targeting Russia's
+      energy sector.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: emphasized our continued support for Ukraine
+      defence:
+        score: 1
+        evidence: need for Europe to firmly defend its security interests
+    e3:
+      defence:
+        score: 0
+        evidence: the need for Europe to firmly defend its security interests
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

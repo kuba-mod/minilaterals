@@ -1,0 +1,23 @@
+actors:
+- EE
+issue_areas: []
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Minna-Liina Lind
+  - Pope Leo XIV
+  topics: []
+  location: Vatican City
+  position: Estonia's new ambassador to the Holy See, Minna-Liina Lind, presented
+    her credentials to Pope Leo XIV.
+  positions: {}
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

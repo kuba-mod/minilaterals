@@ -1,0 +1,89 @@
+actors:
+- FR
+- EE
+- LV
+- LT
+issue_areas:
+- ukraine
+- defence
+- hybrid
+- enlargement
+- rule_of_law
+- energy
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: true
+aukus_relevant: false
+extracted:
+  event_type: joint_statement
+  participants:
+  - Ministers of Foreign Affairs of Estonia, France, Latvia and Lithuania
+  topics:
+  - ukraine
+  - defence
+  - hybrid
+  - enlargement
+  - rule_of_law
+  - energy
+  location: null
+  position: France reaffirms its unwavering support for Ukraine's sovereignty and
+    territorial integrity, committing to long-term military, financial, and political
+    assistance to ensure a just peace.
+  positions:
+    ukraine: France commits to comprehensive long-term support for Ukraine's recovery
+      and security, including the provision of legally binding security guarantees.
+    defence: France contributes to NATO's forward presence and integrated air and
+      missile defence to strengthen collective security and deterrence against Russia.
+    hybrid: France will reinforce cooperation with Baltic partners to counter Russian
+      malicious cyber activities and destabilization attempts in Europe.
+    enlargement: France supports Ukraine's merit-based accession process to the European
+      Union and its irreversible path toward full Euro-Atlantic integration.
+    rule_of_law: France commends Ukraine's efforts to foster EU integration through
+      reforms in the rule of law, specifically regarding the judiciary and anti-corruption.
+    energy: France advocates for new sectoral sanctions to reduce Russia's energy
+      revenues and has utilized its G7 Presidency to strengthen Ukraine's energy resilience.
+  stances:
+    weimar:
+      ukraine:
+        score: 2
+        evidence: 'remain committed to providing Ukraine with comprehensive long-term
+          support: including political, diplomatic, financial, humanitarian and military'
+      defence:
+        score: 1
+        evidence: France’s contribution to Allied forward presence and to NATO’s enhanced
+          Vigilance Activities and Integrated Air and Missile Defence demonstrates
+          its strong commitment to collective defence and Allied security
+      hybrid:
+        score: 2
+        evidence: Estonia, France, Latvia and Lithuania will reinforce their cooperation
+          to counter malicious cyber activities and destabilization attempts in Europe
+      enlargement:
+        score: 1
+        evidence: reiterate our support for Ukraine’s merit-based European Union accession
+          process, leading to Ukraine's full-fledged membership in the EU
+    e3:
+      defence:
+        score: 0
+        evidence: France’s contribution to Allied forward presence and to NATO’s enhanced
+          Vigilance Activities and Integrated Air and Missile Defence demonstrates
+          its strong commitment to collective defence and Allied security.
+    baltic:
+      defence:
+        score: 1
+        evidence: France’s contribution to Allied forward presence and to NATO’s enhanced
+          Vigilance Activities and Integrated Air and Missile Defence demonstrates
+          its strong commitment to collective defence and Allied security.
+      hybrid:
+        score: 1
+        evidence: Estonia, France, Latvia and Lithuania will reinforce their cooperation
+          to counter malicious cyber activities and destabilization attempts in Europe,
+          including in Ukraine.
+      energy:
+        score: 1
+        evidence: call for the swift adoption of new sectoral measures in order to
+          reduce Russia’s energy revenues
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

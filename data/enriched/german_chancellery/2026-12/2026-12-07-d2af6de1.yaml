@@ -1,0 +1,41 @@
+actors:
+- DE
+issue_areas:
+- defence
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: speech
+  participants:
+  - Friedrich Merz
+  - Boris Pistorius
+  - Christoph de Vries
+  - Nicole Schilling
+  topics:
+  - defence
+  location: Berlin, Germany
+  position: Germany expresses gratitude and pride toward soldiers and police officers
+    deployed abroad, asserting that these missions are necessary for the country's
+    security, peace, and freedom.
+  positions:
+    defence: Germany maintains that deploying approximately 900 soldiers and 400 police
+      officers abroad is a necessary political decision based on careful analysis
+      to ensure national security and prosperity.
+  stances:
+    weimar:
+      defence:
+        score: 1
+        evidence: Wir sind nicht nur dankbar, wir sind stolz auf unsere Soldatinnen
+          und Soldaten, die diesen Einsatz im Ausland für uns leisten.
+    e3:
+      defence:
+        score: 0
+        evidence: Wir sind nicht nur dankbar, wir sind stolz auf unsere Soldatinnen
+          und Soldaten, die diesen Einsatz im Ausland für uns leisten.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

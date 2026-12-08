@@ -1,0 +1,31 @@
+actors:
+- UK
+issue_areas:
+- iran
+weimar_relevant: false
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Ambassador Sarah MacIntosh
+  topics:
+  - iran
+  location: New York, USA
+  position: The United Kingdom is committed to a lasting diplomatic solution to prevent
+    Iran from developing or acquiring nuclear weapons.
+  positions:
+    iran: The United Kingdom seeks a diplomatic resolution to ensure Iran never develops
+      or acquires a nuclear weapon.
+  stances:
+    e3:
+      iran:
+        score: 1
+        evidence: The United Kingdom remains committed to a lasting diplomatic solution
+          that ensures Iran never develops or acquires a nuclear weapon
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

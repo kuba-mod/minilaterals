@@ -1,0 +1,66 @@
+actors:
+- FR
+- EE
+- LV
+- LT
+issue_areas:
+- ukraine
+- defence
+- hybrid
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: true
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Jean-Noël Barrot
+  - Andris Kulbergs
+  - Ģirts Jaunzems
+  - Martin Herem
+  - Kestutis Budrys
+  topics:
+  - ukraine
+  - defence
+  - hybrid
+  location: Latvia, Estonia, Lithuania
+  position: France reaffirmed its commitment to the security of the eastern flank
+    and its solidarity with the Baltic states against Russian hybrid threats.
+  positions:
+    ukraine: France reaffirmed its unfailing support for Ukraine and its determination
+      to increase European sanctions to constrain Russia's war effort.
+    defence: France is deepening bilateral strategic dialogues on security and defence
+      with Latvia and participating in multinational exercises in Estonia.
+    hybrid: France expressed solidarity with Baltic countries facing Russian hybrid
+      attacks and progressed on cooperation to fight information manipulation.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: reaffirmed the support they have unfailingly provided to Ukraine
+      defence:
+        score: 1
+        evidence: determination to make progress on the European defence agenda
+      hybrid:
+        score: 1
+        evidence: solidarity with the Baltic countries, which are on the front line
+          in the face of Russian hybrid attacks
+    e3:
+      defence:
+        score: 0
+        evidence: the ministers recalled their determination to make progress on the
+          European defence agenda
+    baltic:
+      defence:
+        score: 1
+        evidence: France’s wholehearted commitment to the security of the eastern
+          flank
+      hybrid:
+        score: 1
+        evidence: reiterated Europe’s solidarity with the Baltic countries, which
+          are on the front line in the face of Russian hybrid attacks
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

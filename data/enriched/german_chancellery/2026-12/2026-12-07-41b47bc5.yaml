@@ -1,0 +1,23 @@
+actors:
+- DE
+issue_areas: []
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Beauftragten der Bundesregierung für Kultur und Medien (BKM)
+  topics: []
+  location: null
+  position: Germany is launching a new round of the German Bookstore Prize with one
+    million euros to support independent, owner-managed bookstores, focusing on youth
+    reading promotion and regional cultural presence.
+  positions: {}
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions
