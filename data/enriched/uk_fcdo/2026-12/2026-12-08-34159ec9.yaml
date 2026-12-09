@@ -1,0 +1,32 @@
+actors:
+- UK
+issue_areas:
+- indo_pacific
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: true
+extracted:
+  event_type: speech
+  participants:
+  - The Rt Hon Baroness Winterton, Parliamentary Under-Secretary of State for Indo-Pacific
+    and Small Island Developing States
+  topics:
+  - indo_pacific
+  location: null
+  position: The United Kingdom reaffirms its commitment to upholding UNCLOS, implementing
+    the BBNJ Agreement, and protecting marine life and sustainable fisheries.
+  positions:
+    indo_pacific: The UK is committed to working with partners to protect marine life
+      and support sustainable fisheries, as represented by the Parliamentary Under-Secretary
+      of State for Indo-Pacific and Small Island Developing States.
+  stances:
+    aukus:
+      indo_pacific:
+        score: 1
+        evidence: We remain committed to upholding UNCLOS
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

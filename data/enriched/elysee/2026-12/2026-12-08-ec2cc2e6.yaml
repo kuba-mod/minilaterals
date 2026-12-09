@@ -1,0 +1,28 @@
+actors:
+- FR
+issue_areas: []
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: speech
+  participants:
+  - President of the Republic
+  - Governor of the Bank of France
+  - Prefect
+  - President and CEO of Monnaie de Paris
+  - Deputy Director General
+  - General Engraver
+  topics: []
+  location: Paris, France
+  position: France is renewing its national euro coin faces by introducing Victor
+    Hugo on the 1, 2, and 5 centime coins to honor French cultural heritage and the
+    expertise of the Monnaie de Paris.
+  positions: {}
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

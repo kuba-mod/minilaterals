@@ -1,0 +1,22 @@
+actors:
+- UK
+issue_areas: []
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Chris Elmore, Minister for the Americas
+  topics: []
+  location: Venezuela
+  position: The United Kingdom is increasing its engagement with Venezuela and providing
+    over £250,000 in support for earthquake recovery.
+  positions: {}
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

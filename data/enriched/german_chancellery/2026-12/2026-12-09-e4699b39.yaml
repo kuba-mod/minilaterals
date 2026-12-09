@@ -1,0 +1,32 @@
+actors:
+- DE
+issue_areas:
+- green_transition
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Bundesregierung
+  topics:
+  - green_transition
+  location: null
+  position: Germany has updated its product liability law to include software and
+    AI and to adapt to the circular economy, implementing a reformed EU directive.
+  positions:
+    green_transition: Germany is adapting liability laws to the realities of the circular
+      economy, ensuring those who substantially modify products during refurbishment
+      are held liable as manufacturers.
+  stances:
+    weimar:
+      green_transition:
+        score: 1
+        evidence: Zugleich passt sich die Haftung den Realitäten der Kreislaufwirtschaft
+          an.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

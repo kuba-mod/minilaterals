@@ -1,0 +1,66 @@
+actors:
+- DE
+- FR
+- PL
+- UK
+issue_areas:
+- ukraine
+- defence
+- hybrid
+- iran
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Karin Prien
+  - Badr Abdelatty
+  - Dorothee Bär
+  - Alexander Dobrindt
+  - Kornelius
+  topics:
+  - ukraine
+  - defence
+  - hybrid
+  - iran
+  location: Berlin, Germany
+  position: Germany announces various diplomatic visits and reaffirms its support
+    for Ukraine, its commitment to regional security against Iranian threats, and
+    its preparedness against Russian hybrid threats.
+  positions:
+    ukraine: Germany supports Ukraine as a partner and attacked state, seeking a just
+      and lasting peace while remaining open to negotiations.
+    defence: Germany is reforming its intelligence services to strengthen national
+      sovereignty and operational capabilities in alignment with European partners.
+    hybrid: Germany identifies a 'shadow front' of Russian hybrid threats and has
+      established a Joint Defense Center against Hybrid Threats to counter these activities.
+    iran: Germany views Iran as a massive threat to regional security and freedom
+      of navigation, utilizing the E4/R4 format to oppose these actions.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: Alle Seiten teilen das Ziel, einen gerechten und dauerhaften Frieden
+          für die Ukraine herzustellen.
+      hybrid:
+        score: 1
+        evidence: Die Sicherheitsbehörden hier immer mehr Aktivitäten sehen. Wir haben
+          den versuchten Drohnenangriff in Leipzig. Wir haben unterschiedliche Versuche,
+          die Gesellschaft hier in Deutschland zu spalten.
+    e3:
+      defence:
+        score: 2
+        evidence: Das ist ein Treffen zwischen Deutschland, Frankreich, dem Vereinigten
+          Königreich und Italien als E4 mit der Türkei, Saudi-Arabien, Ägypten und
+          Pakistan als R4.
+      iran:
+        score: 1
+        evidence: Insbesondere ist Iran ein Thema. Dieser bedroht massiv die Sicherheitsinteressen
+          der gesamten Region
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

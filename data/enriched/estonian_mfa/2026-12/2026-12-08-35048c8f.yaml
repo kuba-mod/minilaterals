@@ -1,0 +1,31 @@
+actors:
+- EE
+issue_areas:
+- ukraine
+- defence
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: true
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Margus Tsahkna
+  topics:
+  - ukraine
+  - defence
+  location: null
+  position: Estonia has decided to join the coalition for the construction of civil
+    defense shelters in Ukraine to protect civilians and ensure the continuity of
+    essential services.
+  positions:
+    ukraine: Estonia is joining a coalition to build modern shelters to protect Ukrainian
+      civilians from Russian attacks.
+    defence: Estonia is contributing to the strengthening of Ukraine's resilience
+      and civil defense infrastructure.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

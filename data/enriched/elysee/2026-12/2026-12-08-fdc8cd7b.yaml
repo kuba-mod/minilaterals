@@ -1,0 +1,37 @@
+actors:
+- FR
+issue_areas:
+- energy
+- green_transition
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - President of the Republic
+  topics:
+  - energy
+  - green_transition
+  location: null
+  position: France is significantly expanding its nuclear energy capacity and accelerating
+    the electrification of its economy to ensure energy sovereignty and achieve carbon
+    neutrality by 2050.
+  positions:
+    energy: France announces the construction of eight new EPR2 reactors, the development
+      of small modular reactors (SMRs), and the pursuit of a closed fuel cycle to
+      guarantee stable and competitive electricity production.
+    green_transition: France aims to reduce fossil fuel energy consumption from 60%
+      to 30% by 2035 through the electrification of transport and the decarbonization
+      of industrial sites.
+  stances:
+    weimar:
+      green_transition:
+        score: 2
+        evidence: décide d’engager une nouvelle phase de 8 réacteurs EPR2 supplémentaires
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

@@ -1,0 +1,45 @@
+actors:
+- PL
+issue_areas:
+- ukraine
+- defence
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: true
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Donald Tusk
+  - Andrzej Domański
+  - Xi Jinping
+  - Li Qiang
+  - Zhao Leji
+  topics:
+  - ukraine
+  - defence
+  location: Beijing, China
+  position: Poland seeks to reset economic relations with China based on reciprocity
+    and balance while coordinating on global security and the conflict in Ukraine.
+  positions:
+    ukraine: Poland asserts that it must be a participant in all discussions regarding
+      the future of Ukraine, Russia, and Europe in the context of the Russian-Ukrainian
+      war.
+    defence: Poland expects China to maintain a stabilizing policy to deter the use
+      of nuclear weapons in any conflict.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: pragniemy pokoju, a przynajmniej zawieszenia broni tak szybko, jak
+          to możliwe
+    visegrad:
+      defence:
+        score: 0
+        evidence: Premier Donald Tusk wyjaśnił chińskim partnerom, jak zagrożenie
+          ze strony Rosji wpływa na polską ocenę sytuacji bezpieczeństwa
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

@@ -1,0 +1,29 @@
+actors:
+- LV
+issue_areas:
+- migration
+- ukraine
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Anete Biķe
+  - Annika
+  topics:
+  - migration
+  - ukraine
+  location: null
+  position: Latvia continues to provide support and protection for Ukrainian asylum
+    seekers.
+  positions:
+    migration: Latvia is providing support and protection for refugees from Ukraine.
+    ukraine: Latvia is supporting Ukrainian asylum seekers.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

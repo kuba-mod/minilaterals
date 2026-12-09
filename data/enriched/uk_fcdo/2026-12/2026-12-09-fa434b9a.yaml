@@ -1,0 +1,27 @@
+actors:
+- UK
+issue_areas:
+- iran
+weimar_relevant: false
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Foreign Secretary
+  - Ambassador of the Islamic Republic of Iran to the United Kingdom
+  topics:
+  - iran
+  location: null
+  position: The United Kingdom summoned the Iranian Ambassador following the charging
+    of an individual for surveillance of FCDO staff.
+  positions:
+    iran: The UK summoned the Iranian Ambassador to express concern and respond to
+      the charging of an individual for surveillance of FCDO staff.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

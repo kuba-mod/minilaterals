@@ -81,13 +81,20 @@ extracted:
       defence:
         score: 1
         evidence: the signatory states reaffirm their commitments to strengthening
-          their capabilities in order to respond to their legitimate security needs
+          their capabilities in order to respond to their legitimate security needs,
+          enhance their security and ensure the defence of Europe
       enlargement:
         score: 1
         evidence: Enlargement of the European Union, anchored in a merit-based process
           and as a geostrategic investment in peace, security, stability and prosperity,
           also contributes – together with the European Neighbourhood Policy - to
           the security of the continent.
+      migration:
+        score: 1
+        evidence: the signatory states remain committed to fighting illicit drug and
+          human-trafficking and organised crime networks in accordance with international
+          law with the strongest determination and to safeguard the integrity of European
+          societies
     baltic:
       defence:
         score: 1
