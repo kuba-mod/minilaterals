@@ -1,0 +1,31 @@
+actors:
+- DE
+issue_areas:
+- ukraine
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Bundeskanzler Merz
+  topics:
+  - ukraine
+  location: null
+  position: Germany regrets the postponement of the European Council but supports
+    a responsible approach to creating a modernized, realistic, and affordable budget
+    that ensures European sovereignty and competitiveness.
+  positions:
+    ukraine: Germany advocates for a European budget that provides reliable support
+      for Ukraine.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: die Ukraine verlässlich unterstützen
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

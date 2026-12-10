@@ -1,0 +1,36 @@
+actors:
+- DE
+issue_areas:
+- ukraine
+- energy
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Friedrich Merz
+  - heads of government of the federal states
+  topics:
+  - ukraine
+  - energy
+  location: Berlin, Germany
+  position: Germany is coordinating with its federal states to modernize the state
+    through the Federal Modernization Agenda and discussing energy policy and support
+    for Ukraine.
+  positions:
+    ukraine: Germany is coordinating civil support for Ukraine provided by federal
+      states and municipalities.
+    energy: Germany is discussing energy policy and the financing of electricity distribution
+      and heat networks.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: zur zivilen Unterstützung der Ukraine durch Länder und Kommunen
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

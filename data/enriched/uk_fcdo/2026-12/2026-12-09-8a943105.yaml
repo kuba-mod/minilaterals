@@ -1,0 +1,27 @@
+actors:
+- UK
+issue_areas:
+- defence
+weimar_relevant: false
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: true
+extracted:
+  event_type: speech
+  participants:
+  - Ambassador Kate Foster, UK Deputy Permanent Representative to the UN
+  topics:
+  - defence
+  location: New York, USA
+  position: The United Kingdom asserts that international humanitarian law must be
+    applied to all evolving means and methods of warfare to ensure the protection
+    of civilians.
+  positions:
+    defence: The United Kingdom maintains that despite changes in warfare, international
+      humanitarian law continues to apply to all military methods and means.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

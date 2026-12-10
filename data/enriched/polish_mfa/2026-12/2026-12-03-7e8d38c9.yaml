@@ -1,0 +1,34 @@
+actors:
+- PL
+issue_areas:
+- rule_of_law
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: speech
+  participants:
+  - Artur Harazim
+  - Undersecretary of State
+  - Deputy Minister of Foreign Affairs
+  topics:
+  - rule_of_law
+  location: The Hague, Netherlands
+  position: Poland reaffirms its unwavering support for the independence of the International
+    Criminal Court and its role in combating impunity for the most serious crimes.
+  positions:
+    rule_of_law: Poland supports the independence of the ICC, opposes political pressure
+      on the Court, and calls for effective cooperation among states parties and adequate
+      funding for the Tribunal.
+  stances:
+    weimar:
+      rule_of_law:
+        score: 1
+        evidence: potwierdził niezachwiane poparcie Polski dla niezależności MTK oraz
+          jego roli w przeciwdziałaniu bezkarności za najpoważniejsze zbrodnie
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

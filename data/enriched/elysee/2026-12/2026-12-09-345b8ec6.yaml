@@ -1,0 +1,28 @@
+actors:
+- FR
+issue_areas: []
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Minister of the Interior
+  - Minister of Labor and Solidarities
+  - Minister of Health, Families, Autonomy and People with Disabilities
+  - Keeper of the Seals, Minister of Justice
+  - Minister of Economy, Finance and Industrial, Energy and Digital Sovereignty
+  - Minister of Culture
+  topics: []
+  location: null
+  position: The French government is modernizing and securing the procedures for the
+    2027 presidential election, including the digitalization of candidate sponsorships
+    and the reform of electoral calendars.
+  positions: {}
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

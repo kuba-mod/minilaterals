@@ -1,0 +1,50 @@
+actors:
+- PL
+- HU
+issue_areas:
+- ukraine
+- hybrid
+- migration
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: true
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Deputy Head of the Hungarian Ministry of Foreign Affairs
+  - Polish Deputy Minister of Foreign Affairs
+  topics:
+  - ukraine
+  - hybrid
+  - migration
+  location: Warsaw, Poland
+  position: Poland seeks to intensify bilateral dialogue and diplomatic cooperation
+    with Hungary to address shared European interests and regional security challenges.
+  positions:
+    ukraine: Poland and Hungary discussed security challenges resulting from the Russian
+      war in Ukraine.
+    hybrid: Poland addressed the threats posed by hybrid warfare and disinformation
+      campaigns.
+    migration: Poland identifies migration policy as a shared interest with Hungary
+      essential for the security and economic growth of Central Europe.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: wiceministrowie odnieśli się także do wyzwań bezpieczeństwa związanych
+          z rosyjską wojną w Ukrainie
+      hybrid:
+        score: 1
+        evidence: wiceministrowie odnieśli się także do wyzwań bezpieczeństwa związanych
+          z [...] zagrożeniami hybrydowymi i działaniami dezinformacyjnymi
+    visegrad:
+      migration:
+        score: 1
+        evidence: oba państwa łączą wspólne interesy w polityce europejskiej, w tym
+          [...] polityka migracyjna
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

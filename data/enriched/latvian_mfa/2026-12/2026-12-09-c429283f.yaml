@@ -1,0 +1,28 @@
+actors:
+- LV
+issue_areas:
+- defence
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: true
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Andris Pelšs, Ambassador Extraordinary and Plenipotentiary of the Republic of
+    Latvia to the OECD and UNESCO
+  topics:
+  - defence
+  location: Paris, France
+  position: Latvia has deposited the instrument of ratification for the Second Protocol
+    to the Hague Convention for the Protection of Cultural Property in the Event of
+    Armed Conflict.
+  positions:
+    defence: Latvia has formally ratified the Second Protocol to the Hague Convention
+      to strengthen the protection of cultural property during armed conflicts.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

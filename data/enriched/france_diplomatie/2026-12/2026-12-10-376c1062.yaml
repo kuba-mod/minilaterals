@@ -1,0 +1,32 @@
+actors:
+- FR
+issue_areas:
+- rule_of_law
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Jean-Noël Barrot, Minister for Europe and Foreign Affairs
+  topics:
+  - rule_of_law
+  location: null
+  position: France reaffirms its commitment to promoting and protecting universal
+    human rights and honors those fighting for these rights globally.
+  positions:
+    rule_of_law: France supports the rule of law, justice, and democracy, while focusing
+      on combating impunity and the universal abolition of the death penalty.
+  stances:
+    weimar:
+      rule_of_law:
+        score: 1
+        evidence: France pays tribute to human rights defenders who are committed
+          to upholding the dignity of the human person, the rule of law, justice and
+          democracy.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

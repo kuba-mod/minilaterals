@@ -56,9 +56,9 @@ extracted:
     e3:
       iran:
         score: 0
-        evidence: Außenminister Wadephul wird sich mit seinem Amtskollegen unter anderem
-          dazu austauschen, wie die Blockaden in der Straße von Hormus und am Bab
-          al-Mandab aufgelöst werden können.
+        evidence: Das Land hat im Irankonflikt eine Vermittlerrolle eingenommen und
+          engagiert sich gemeinsam mit Deutschland im sogenannten E4-R4-Format für
+          die Freiheit der Seewege.
 enriched_by:
   model_id: gemma4:latest
   prompt_version: '9'

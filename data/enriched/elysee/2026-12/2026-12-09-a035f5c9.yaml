@@ -1,0 +1,32 @@
+actors:
+- FR
+issue_areas:
+- migration
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: speech
+  participants:
+  - President of the Republic
+  - Patrice Faure
+  - Baptiste Rolland
+  - Natalie Briand
+  - Terava Clerc
+  - Prime Minister
+  - Minister of the Interior
+  topics:
+  - migration
+  location: Paris, France
+  position: France reaffirms its commitment to strengthening and modernizing its internal
+    security forces to protect citizens and maintain republican order.
+  positions:
+    migration: France is utilizing its modernized security forces to combat illegal
+      immigration.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

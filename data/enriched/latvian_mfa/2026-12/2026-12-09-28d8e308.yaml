@@ -1,0 +1,26 @@
+actors:
+- LV
+issue_areas:
+- enlargement
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Ģirts Jaunzems
+  - Vasili Tofanu
+  topics:
+  - enlargement
+  location: Latvia
+  position: Latvia supports the strengthening of cooperation with Moldova and its
+    progress toward European Union membership.
+  positions:
+    enlargement: Latvia supports Moldova's path toward joining the European Union.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

@@ -1,0 +1,51 @@
+actors:
+- FR
+issue_areas:
+- ukraine
+- defence
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: speech
+  participants:
+  - President of the Republic
+  - Prime Minister
+  - Chief of the Defence Staff
+  - General Delegate for Armament
+  topics:
+  - ukraine
+  - defence
+  location: Paris, France
+  position: France is initiating a profound transformation of its military to adapt
+    to the 'fifth age of warfare' characterized by AI and robotics, while emphasizing
+    European strategic autonomy.
+  positions:
+    ukraine: France continues its unwavering support for Ukraine, viewing the conflict
+      as a catalyst for rapid technological evolution in warfare.
+    defence: France aims to master sovereign frontier AI models, secure clouds, and
+      computing power to ensure military independence and operational superiority.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: jusqu'au soutien à l'Ukraine, qui tient avec un courage héroïque
+      defence:
+        score: 2
+        evidence: la Coalition des Volontaires que nous avons conçue, contribué à
+          bâtir et qui agrège autour du Royaume-Uni et de la France pour la première
+          fois des armées européennes pour assurer les garanties de sécurité à l'Ukraine
+          et à tout le continent
+    e3:
+      defence:
+        score: 1
+        evidence: la Coalition des Volontaires que nous avons conçue, contribué à
+          bâtir et qui agrège autour du Royaume-Uni et de la France pour la première
+          fois des armées européennes pour assurer les garanties de sécurité à l'Ukraine
+          et à tout le continent
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

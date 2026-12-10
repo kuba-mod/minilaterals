@@ -1,0 +1,30 @@
+actors:
+- FR
+issue_areas:
+- defence
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants: []
+  topics:
+  - defence
+  location: null
+  position: France strongly condemns Houthi attacks on Saudi Arabian civilian infrastructure
+    and expresses full solidarity with the Kingdom.
+  positions:
+    defence: France supports Saudi Arabia in defending its territory and infrastructure
+      against destabilizing Houthi attacks.
+  stances:
+    weimar:
+      defence:
+        score: 0
+        evidence: France is at Saudi Arabia’s side as it defends its territory and
+          infrastructure
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

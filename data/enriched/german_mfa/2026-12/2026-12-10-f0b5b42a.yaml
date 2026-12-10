@@ -1,0 +1,54 @@
+actors:
+- DE
+- FR
+issue_areas:
+- ukraine
+- rule_of_law
+- iran
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Foreign Minister Wadephul
+  - Lars Castellucci, Federal Government Commissioner for Human Rights Policy and
+    Humanitarian Aid
+  topics:
+  - ukraine
+  - rule_of_law
+  - iran
+  location: null
+  position: Germany reaffirms its commitment to human dignity, the rule of law, and
+    democracy, pledging to protect human rights globally through the UN Human Rights
+    Council and bilateral initiatives.
+  positions:
+    ukraine: Germany supports commissions of inquiry investigating human rights violations
+      committed by Russia in Ukraine.
+    rule_of_law: Germany advocates for the rule of law and the protection of human
+      rights defenders and religious freedom worldwide.
+    iran: Germany supports investigation commissions working on the processing of
+      human rights violations in Iran.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: Wir unterstützen Untersuchungskommissionen, die wichtige Arbeit
+          für die Aufarbeitung von Menschenrechtsverletzungen leisten, zum Beispiel
+          durch Russland in der Ukraine
+      rule_of_law:
+        score: 1
+        evidence: Deutschland setzt sich für Menschenwürde, Rechtsstaatlichkeit und
+          Demokratie ein.
+    e3:
+      iran:
+        score: 0
+        evidence: Wir unterstützen Untersuchungskommissionen, die wichtige Arbeit
+          für die Aufarbeitung von Menschenrechtsverletzungen leisten, zum Beispiel
+          durch Russland in der Ukraine, aber auch in Iran und Sudan.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

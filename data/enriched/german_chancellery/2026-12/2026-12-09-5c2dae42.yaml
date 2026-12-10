@@ -1,0 +1,46 @@
+actors:
+- DE
+issue_areas:
+- ukraine
+- rule_of_law
+- migration
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Federal Cabinet
+  topics:
+  - ukraine
+  - rule_of_law
+  - migration
+  location: null
+  position: Germany is strengthening its commitment to international police missions
+    to enhance civil crisis prevention and management as part of its National Security
+    Strategy.
+  positions:
+    ukraine: Germany has increased its personnel contribution to the EU Advisory Mission
+      in Ukraine.
+    rule_of_law: Germany utilizes peace missions to support the establishment of rule-of-law
+      structures in host states.
+    migration: Germany specifically engages in countries of origin and transit for
+      irregular migration to reduce the causes of flight.
+  stances:
+    weimar:
+      ukraine:
+        score: 2
+        evidence: Der Aufwuchs der Missionsbeteiligung in Höhe von neun Prozent wurde
+          durch eine st ä rkere personelle Beteiligung an den Beratungsmissionen der
+          EU in der Ukraine ( EUAM Ukraine) und in Irak ( EUAM Iraq) erreicht.
+      rule_of_law:
+        score: 2
+        evidence: unterst ü tzen den Aufbau rechtsstaatlicher Strukturen in den Gaststaaten.
+          Das wirkt sich positiv auf die Gew ä hrleistung der inneren und ä u ß eren
+          Sicherheit in Deutschland und Europa aus.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

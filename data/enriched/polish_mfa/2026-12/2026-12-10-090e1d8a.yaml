@@ -1,0 +1,42 @@
+actors:
+- PL
+issue_areas:
+- ukraine
+- rule_of_law
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants: []
+  topics:
+  - ukraine
+  - rule_of_law
+  location: null
+  position: Poland reaffirms its commitment to universal human rights, multilateral
+    cooperation, and its candidacy for the UN Human Rights Council for the 2029–2031
+    term.
+  positions:
+    ukraine: Poland advocates for the protection of civilians and the accountability
+      of perpetrators of international law violations amidst Russian aggression against
+      Ukraine.
+    rule_of_law: Poland supports an international order based on law and actively
+      promotes international standards for human rights and good governance.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: W obliczu trwającej rosyjskiej agresji przeciwko Ukrainie niezmiennie
+          zabiegamy o ochronę ludności cywilnej oraz pociągnięcie do odpowiedzialności
+          sprawców naruszeń prawa międzynarodowego
+      rule_of_law:
+        score: 1
+        evidence: Nasz kraj konsekwentnie opowiada się za porządkiem międzynarodowym
+          opartym na prawie, uznając poszanowanie praw człowieka za jeden z fundamentów
+          pokoju i bezpieczeństwa
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

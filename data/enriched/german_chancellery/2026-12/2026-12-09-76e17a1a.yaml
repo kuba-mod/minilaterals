@@ -1,0 +1,40 @@
+actors:
+- DE
+- FR
+- US
+issue_areas:
+- ukraine
+- defence
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Küfner
+  - Kornelius
+  - Kaminski
+  topics:
+  - ukraine
+  - defence
+  location: null
+  position: Germany announces the strengthening of international police missions for
+    crisis prevention and maintains close coordination with US and European partners
+    regarding security in Ukraine.
+  positions:
+    ukraine: Germany is engaged in confidential technical discussions with US and
+      European partners focused on Ukraine's security and ending the war.
+    defence: Germany is increasing its contribution to international police missions
+      for civil crisis prevention and management, with 134 officers deployed in 2025.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: die Gespräche im Schwerpunkt das Thema der Sicherheit der Ukraine
+          und auch des Kriegsendes behandelt haben
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

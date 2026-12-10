@@ -1,0 +1,47 @@
+actors:
+- PL
+issue_areas:
+- ukraine
+- defence
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: true
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Donald Tusk
+  - Andrzej Domański
+  - Xi Jinping
+  - Li Qiang
+  - Zhao Leji
+  topics:
+  - ukraine
+  - defence
+  location: Beijing, China
+  position: Poland seeks a more balanced and reciprocal economic relationship with
+    China, emphasizing the importance of local content in investments and the strategic
+    role of Polish customs in the Europe-China rail link.
+  positions:
+    ukraine: Poland expressed concern to President Xi regarding the Russian-Ukrainian
+      war, highlighting its new dimensions in cyberspace and its impact on critical
+      infrastructure in Europe and Poland.
+    defence: Poland emphasizes the protection of sovereignty, diversification of supplies,
+      and the security of military and critical infrastructure across all partnerships.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: Rozmowa dotyczyła m.in. strategicznej równowagi, bezpieczeństwa
+          Europy i wojny w Ukrainie.
+    visegrad:
+      defence:
+        score: 1
+        evidence: Polska przywiązuje dużą wagę do kwestii bezpieczeństwa, dywersyfikacji
+          dostaw oraz ochrony suwerenności, szczególnie w odniesieniu do sił zbrojnych,
+          infrastruktury wojskowej i infrastruktury krytycznej.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

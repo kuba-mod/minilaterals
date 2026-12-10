@@ -1,0 +1,32 @@
+actors:
+- EE
+issue_areas:
+- hybrid
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: true
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Margus Tsahkna
+  topics:
+  - hybrid
+  location: null
+  position: Estonia has decided to make sanctions against the hostile influence activities
+    of Russia and Belarus indefinite to protect Estonian youth from propaganda.
+  positions:
+    hybrid: Estonia is making sanctions against Russian and Belarusian hostile influence
+      activities indefinite to prevent the recruitment of Estonian youth into propaganda
+      efforts.
+  stances:
+    baltic:
+      hybrid:
+        score: 2
+        evidence: heaks Venemaa ja Valgevene vaenuliku mõjutustegevuse vastase sanktsiooni
+          tähtajatuks muutmise
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

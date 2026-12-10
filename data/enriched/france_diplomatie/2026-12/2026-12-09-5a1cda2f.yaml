@@ -1,0 +1,27 @@
+actors:
+- FR
+issue_areas:
+- defence
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - President Macron
+  - Syrian President
+  topics:
+  - defence
+  location: Damascus, Syria
+  position: France supports Syria's recovery and international reintegration through
+    a comprehensive partnership agreement and a peaceful, inclusive political transition.
+  positions:
+    defence: France aims to deepen cooperation with Syria in the spheres of security
+      and the fight against terrorism.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions
