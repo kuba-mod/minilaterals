@@ -1,0 +1,28 @@
+actors:
+- DE
+- US
+issue_areas:
+- energy
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Bundeskanzler
+  - representatives of the US Business Roundtable
+  topics:
+  - energy
+  location: Miami, USA
+  position: Germany aims to use the G20 summit to promote global prosperity, economic
+    growth, and international cooperation to solve global challenges.
+  positions:
+    energy: Germany will participate in G20 working sessions focusing on energy as
+      part of the US presidency's priorities.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

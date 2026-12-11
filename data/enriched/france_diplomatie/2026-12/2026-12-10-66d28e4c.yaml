@@ -1,0 +1,33 @@
+actors:
+- DE
+- FR
+issue_areas:
+- rule_of_law
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants: []
+  topics:
+  - rule_of_law
+  location: null
+  position: France, jointly with Germany, awarded the Franco-German Prize for Human
+    Rights and the Rule of Law to 16 individuals to reaffirm its commitment to the
+    protection of human rights and the rule of law.
+  positions:
+    rule_of_law: France reaffirms its commitment to the universal, indivisible, and
+      inalienable nature of human rights, which it asserts cannot be realized without
+      justice and respect for the rule of law.
+  stances:
+    weimar:
+      rule_of_law:
+        score: 1
+        evidence: France and Germany reaffirm their commitment to the protection and
+          promotion of respect for these rights
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

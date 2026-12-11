@@ -1,0 +1,25 @@
+actors:
+- UK
+issue_areas:
+- rule_of_law
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: joint_statement
+  participants: []
+  topics:
+  - rule_of_law
+  location: null
+  position: The United Kingdom asserts that human rights and fundamental freedoms
+    are essential for maintaining peace and security within the OSCE region.
+  positions:
+    rule_of_law: The United Kingdom maintains that human rights and fundamental freedoms
+      are critical for lasting peace and security in the OSCE region.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

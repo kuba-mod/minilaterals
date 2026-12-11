@@ -1,0 +1,38 @@
+actors:
+- DE
+- US
+issue_areas:
+- ukraine
+- energy
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Friedrich Merz
+  - Donald Trump
+  - US Business Roundtable
+  topics:
+  - ukraine
+  - energy
+  location: Miami, USA
+  position: Germany will participate in the G20 summit to promote global economic
+    growth and urge Russia to end the war in Ukraine.
+  positions:
+    ukraine: Germany demands that Russia end the war of aggression against Ukraine
+      and show readiness for serious negotiations.
+    energy: Germany will engage in G20 working sessions focusing on energy as a priority
+      of the US presidency.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: Es ist Zeit, dass Russland diesen Krieg beendet und Bereitschaft
+          für ernsthafte Verhandlungen zeigt.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

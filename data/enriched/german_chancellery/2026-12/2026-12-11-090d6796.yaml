@@ -1,0 +1,27 @@
+actors:
+- DE
+issue_areas:
+- defence
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Friedrich Merz
+  - Gadi Eisenkot
+  topics:
+  - defence
+  location: null
+  position: Germany reaffirms its steadfast support for Israel's security and seeks
+    to strengthen Israeli-European relations.
+  positions:
+    defence: Germany emphasizes that it stands firmly by Israel's side as a matter
+      of national identity and a lesson from the Shoah.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

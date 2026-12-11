@@ -1,0 +1,27 @@
+actors:
+- DE
+issue_areas:
+- defence
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Friedrich Merz
+  - Gadi Eisenkot
+  topics:
+  - defence
+  location: null
+  position: Germany reaffirms its steadfast support for Israel's security and right
+    to exist.
+  positions:
+    defence: Germany stands firmly by Israel and supports its security and right to
+      exist as a core part of German identity.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

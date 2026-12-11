@@ -1,0 +1,28 @@
+actors:
+- UK
+issue_areas:
+- rule_of_law
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Colin McIntyre
+  topics:
+  - rule_of_law
+  location: null
+  position: The United Kingdom emphasizes the importance of the International Residual
+    Mechanism for Criminal Tribunals in ensuring accountability and the legacy of
+    international criminal justice.
+  positions:
+    rule_of_law: The United Kingdom supports the continuing functions of the International
+      Residual Mechanism for Criminal Tribunals to maintain accountability for international
+      crimes.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

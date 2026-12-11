@@ -1,0 +1,38 @@
+actors:
+- DE
+issue_areas:
+- energy
+- iran
+weimar_relevant: false
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Friedrich Merz
+  topics:
+  - energy
+  - iran
+  location: null
+  position: Germany is implementing a series of fuel price relief measures, including
+    energy tax cuts and a temporary price cap, to mitigate the impact of rising oil
+    prices caused by the Iran-Middle East conflict.
+  positions:
+    energy: Germany is reducing energy taxes by approximately 17 cents per liter from
+      October 2026 and plans to introduce a temporary fuel price cap starting January
+      1, 2027, while strengthening antitrust oversight of oil companies.
+    iran: Germany is taking domestic economic action to counter the rise in global
+      oil prices triggered by the Iran-Middle East conflict and the closure of the
+      Strait of Hormuz.
+  stances:
+    e3:
+      iran:
+        score: 0
+        evidence: In Folge des Iran-Nahost-Konflikts und der Sperrung der Schifffahrtsroute
+          von Hormus ist der Ölpreis auf dem Weltmarkt um etwa 30 Prozent gestiegen.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

@@ -1,0 +1,31 @@
+actors:
+- DE
+issue_areas:
+- energy
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Bundestag
+  - Bundesregierung
+  - Markttransparenzstelle für Kraftstoffe
+  - Bundeskartellamt
+  topics:
+  - energy
+  location: null
+  position: Germany has passed the Fuel Maximum Price Act to implement a temporary
+    price cap on gasoline and diesel starting January 2027 to prevent abusive price
+    spikes.
+  positions:
+    energy: Germany is introducing a temporary price cap on fuels to protect drivers
+      from abusive price increases, with maximum prices determined daily based on
+      costs, margins, and taxes.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

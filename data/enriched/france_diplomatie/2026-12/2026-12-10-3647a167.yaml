@@ -1,0 +1,33 @@
+actors:
+- FR
+issue_areas:
+- ukraine
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Jean-Noël Barrot
+  - Wang Yi
+  topics:
+  - ukraine
+  location: China
+  position: France reaffirmed the importance of high-level bilateral dialogue with
+    China while addressing trade imbalances and international security crises.
+  positions:
+    ukraine: France reiterated its support for Ukraine against Russian aggression
+      and encouraged China to support negotiations for a credible ceasefire and a
+      just peace.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: The Minister reiterated Europeans’ unfailing support for Ukraine
+          in the Russian war of aggression.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

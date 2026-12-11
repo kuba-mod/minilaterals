@@ -32,8 +32,8 @@ extracted:
     weimar:
       ukraine:
         score: 1
-        evidence: die Gespräche im Schwerpunkt das Thema der Sicherheit der Ukraine
-          und auch des Kriegsendes behandelt haben
+        evidence: die US-Seite und die europäische Seite diesbezüglich sehr eng koordiniert
+          sind
 enriched_by:
   model_id: gemma4:latest
   prompt_version: '9'
