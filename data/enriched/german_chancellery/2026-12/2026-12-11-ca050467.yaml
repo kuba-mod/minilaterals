@@ -1,0 +1,27 @@
+actors:
+- DE
+- PL
+issue_areas: []
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Dr. Wolfram Weimer
+  - Marta Cienkowska
+  - Dr. Johann Wadephul
+  - Henryka Mościcka-Dendys
+  topics: []
+  location: Berlin, Germany
+  position: Germany has selected a winning design for a monument in Berlin to commemorate
+    the Polish victims of World War II and the German occupation of Poland from 1939
+    to 1945.
+  positions: {}
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

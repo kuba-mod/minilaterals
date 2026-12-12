@@ -1,0 +1,35 @@
+actors:
+- DE
+issue_areas:
+- defence
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Wadephul
+  - Eisenkot
+  - Jair Lapid
+  topics:
+  - defence
+  location: null
+  position: Germany congratulates the new Israeli government and reaffirms its deep
+    commitment to a close, friendly, and trust-based partnership based on historical
+    responsibility and security cooperation.
+  positions:
+    defence: Germany maintains close security cooperation with Israel, specifically
+      utilizing the Israeli Arrow system for ballistic missile protection.
+  stances:
+    weimar:
+      defence:
+        score: 0
+        evidence: unsere tiefe Verbundenheit im Hier und Jetzt verankert. Sie nimmt
+          in unserer engen Sicherheitskooperation Gestalt an, etwa in Deutschlands
+          Schutz vor ballistischen Raketen durch das israelische Arrow-System
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

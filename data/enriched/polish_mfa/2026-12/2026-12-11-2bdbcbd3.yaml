@@ -1,0 +1,64 @@
+actors:
+- PL
+issue_areas:
+- ukraine
+- defence
+- hybrid
+- enlargement
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: true
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Radosław Sikorski
+  - Kaja Kallas
+  topics:
+  - ukraine
+  - defence
+  - hybrid
+  - enlargement
+  location: Warsaw, Poland
+  position: Poland advocates for increased EU security funding, sustained military
+    and financial support for Ukraine, and a firm collective response to Russian hybrid
+    threats.
+  positions:
+    ukraine: Poland supports a 45 billion euro EU support mechanism for Ukraine for
+      2027 and the use of frozen Russian assets for Ukraine's reconstruction.
+    defence: Poland calls for an EU budget allocating approximately 150 billion euro
+      to defense and security to strengthen the eastern flank and military mobility.
+    hybrid: Poland seeks a firm and joint EU response to Russian sabotage, disinformation,
+      and airspace violations to deter further hybrid actions.
+    enlargement: Poland views the enlargement of the European Union, including the
+      accession of Ukraine, as an investment in collective security.
+  stances:
+    weimar:
+      ukraine:
+        score: 2
+        evidence: Polska popiera unijny mechanizm wsparcia Ukrainy na 2027 rok w wysokości
+          45 miliardów euro
+      defence:
+        score: 1
+        evidence: około 150 mld euro na obronność i bezpieczeństwo powinno przełożyć
+          się na wzmocnienie wschodniej flanki i poprawę mobilności wojskowej
+      hybrid:
+        score: 1
+        evidence: UE musi odpowiedzieć wspólnie i stanowczo, aby odstraszyć Rosję
+          od kolejnych takich działań
+      enlargement:
+        score: 1
+        evidence: rozszerzenie Unii, w tym o Ukrainę, jest inwestycją we wspólne bezpieczeństwo
+    visegrad:
+      defence:
+        score: 1
+        evidence: około 150 mld euro na obronność i bezpieczeństwo powinno przełożyć
+          się na wzmocnienie wschodniej flanki i poprawę mobilności wojskowej
+      enlargement:
+        score: 1
+        evidence: rozszerzenie Unii, w tym o Ukrainę, jest inwestycją we wspólne bezpieczeństwo
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions
