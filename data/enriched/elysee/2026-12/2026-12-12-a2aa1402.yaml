@@ -1,0 +1,31 @@
+actors:
+- FR
+issue_areas: []
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - President of the Republic
+  - Brigitte Macron
+  - elected officials of Guadeloupe
+  - Director General of the Regional Health Agency
+  - Director General of the CHU
+  - President of the medical establishment commission of the CHU of Pointe-à-Pitre
+  - healthcare workers
+  - economic and agricultural actors
+  - athletes
+  topics: []
+  location: Guadeloupe, France
+  position: President Emmanuel Macron visited Guadeloupe to inaugurate a new university
+    hospital and meet with local officials, healthcare workers, economic actors, and
+    athletes.
+  positions: {}
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions
