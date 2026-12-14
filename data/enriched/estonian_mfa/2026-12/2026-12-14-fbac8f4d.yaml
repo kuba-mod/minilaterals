@@ -1,0 +1,35 @@
+actors:
+- PL
+- UK
+- EE
+issue_areas:
+- hybrid
+- energy
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: true
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Margus Tsahkna
+  topics:
+  - hybrid
+  - energy
+  location: null
+  position: Estonia supports the UK's decision to sanction the Russian FSB for a cyberattack
+    on the UK energy sector and condemns the malicious activity.
+  positions:
+    hybrid: Estonia condemns the malicious cyber activities of the Russian FSB.
+    energy: Estonia recognizes the UK government's decision to sanction the FSB for
+      attacking the energy sector.
+  stances:
+    baltic:
+      hybrid:
+        score: 1
+        evidence: mõistab hukka FSB pahatahtliku kübertegevuse
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

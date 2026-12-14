@@ -1,0 +1,39 @@
+actors:
+- DE
+- US
+issue_areas:
+- ukraine
+- energy
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Bundeskanzler
+  - representatives of the US Business Roundtable
+  topics:
+  - ukraine
+  - energy
+  location: Miami, USA
+  position: Germany aims to use the G20 summit to promote global prosperity, economic
+    growth, and international cooperation while addressing the Russian war of aggression
+    against Ukraine.
+  positions:
+    ukraine: Germany will make the Russian war of aggression against Ukraine a key
+      part of the G20 meeting and bilateral talks.
+    energy: Germany will participate in G20 working sessions focused on energy as
+      part of the US presidency's priorities.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: Daneben wird auch der russische Angriffskrieg gegen die Ukraine
+          beim Treffen der G20 und den bilateralen Gesprächen des Bundeskanzlers eine
+          wichtige Rolle spielen.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

@@ -1,0 +1,27 @@
+actors:
+- FR
+issue_areas: []
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - President of the Republic
+  - Brigitte Macron
+  - rectorate teams
+  - college staff
+  - students
+  - residents of Marigot
+  topics: []
+  location: Saint-Martin
+  position: President Emmanuel Macron visited Saint-Martin to inaugurate the Soualiga
+    college, which was rebuilt following its destruction by Cyclone Irma in 2017.
+  positions: {}
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

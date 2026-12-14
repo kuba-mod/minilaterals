@@ -1,0 +1,27 @@
+actors:
+- DE
+issue_areas:
+- migration
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Bundesregierung
+  topics:
+  - migration
+  location: null
+  position: Germany is introducing the Nursing Assistant Act to standardize nursing
+    assistant training nationwide, improve professional mobility, and simplify the
+    recognition of foreign qualifications.
+  positions:
+    migration: Germany aims to make nursing assistant training more attractive to
+      candidates from abroad and simplify the recognition of foreign degrees.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions
