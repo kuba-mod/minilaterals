@@ -1,0 +1,53 @@
+actors:
+- DE
+- UK
+- US
+issue_areas:
+- ukraine
+- energy
+- green_transition
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Bundeskanzler Merz
+  - President Putin
+  - Sergey Lavrov
+  - President Trump
+  - Andy Burnham
+  topics:
+  - ukraine
+  - energy
+  - green_transition
+  location: Miami, USA
+  position: Germany advocates for structured peace negotiations to end the war in
+    Ukraine while promoting global economic growth through open trade, energy security,
+    and technological innovation.
+  positions:
+    ukraine: Germany demands an immediate end to the war and proposes structured peace
+      negotiations involving Ukraine, Russia, Europe, and the US, while increasing
+      pressure on Moscow through sanctions and aid.
+    energy: Germany emphasizes the need for affordable, secure, and stable energy
+      markets and announces its long-term ambition to implement fusion technology.
+    green_transition: Germany views climate change as an existential challenge and
+      promotes the use of new technologies, specifically mentioning the approval of
+      CCS and CCU.
+  stances:
+    weimar:
+      ukraine:
+        score: 2
+        evidence: Wir haben gestern in der Europäischen Union das 22. Sanktionspaket
+          verabschiedet. Mit Administration und Kongress sprechen wir in Amerika über
+          neue Ukrainehilfen der Vereinigten Staaten.
+      green_transition:
+        score: 1
+        evidence: die Folgen des Klimawandels für viele von uns eine existenzielle
+          Herausforderung darstellen.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

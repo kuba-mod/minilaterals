@@ -1,0 +1,59 @@
+actors:
+- FR
+- US
+issue_areas:
+- ukraine
+- green_transition
+- energy
+- iran
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: speech
+  participants:
+  - President of the French Republic
+  - Donald Trump
+  - President of the African Union
+  - President of Nigeria
+  - President of Kenya
+  topics:
+  - ukraine
+  - green_transition
+  - energy
+  - iran
+  location: Miami, USA
+  position: France advocates for global stability through the respect of international
+    law, a sustainable green transition based on innovation, and the resolution of
+    major geopolitical conflicts to ensure macroeconomic growth.
+  positions:
+    ukraine: France supports Ukraine's sovereignty and proposes that the current Christmas
+      ceasefire be transformed into a durable armistice to allow for the lifting of
+      sanctions against Russia.
+    green_transition: France promotes a decarbonized economy based on the Paris Agreement,
+      utilizing innovation, renewables, and nuclear energy while ensuring cooperation
+      on critical minerals.
+    energy: France advocates for a technology-neutral energy policy focused on sobriety,
+      ecological transition, and the use of nuclear power to support sustainable growth.
+    iran: France seeks regional peace in the Middle East through an agreement that
+      ensures Iran does not possess nuclear weapons.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: nous sommes, nous, soutiens du droit international et de la souveraineté
+          de l'Ukraine, à ses côtés
+      green_transition:
+        score: 1
+        evidence: on a besoin d'accélérer dans la décarbonation de nos économies
+    e3:
+      iran:
+        score: 1
+        evidence: un accord pour avoir un Iran sans bombe nucléaire, ce qui est recherché
+          par tous
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

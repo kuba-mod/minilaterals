@@ -1,0 +1,39 @@
+actors:
+- DE
+issue_areas:
+- rule_of_law
+- enlargement
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants: []
+  topics:
+  - rule_of_law
+  - enlargement
+  location: null
+  position: Germany aims to strengthen democracy and the rule of law both domestically
+    through sports associations and internationally, particularly in EU candidate
+    countries.
+  positions:
+    rule_of_law: Germany is supporting sports clubs in anchoring democratic values
+      in their structures to prevent extremism and promoting the rule of law globally.
+    enlargement: Germany is specifically strengthening democracy and the rule of law
+      in countries seeking to join the European Union.
+  stances:
+    weimar:
+      rule_of_law:
+        score: 1
+        evidence: Die Vereine sollen dabei unterstützt werden, demokratische Werte
+          zu stärken und Extremismus und Menschenfeindlichkeit vorzubeugen.
+      enlargement:
+        score: 1
+        evidence: Wir stärken Demokratie und Rechtsstaatlichkeit weltweit – vor allem
+          in Ländern, die der EU beitreten möchten.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

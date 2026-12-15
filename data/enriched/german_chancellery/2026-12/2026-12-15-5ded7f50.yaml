@@ -1,0 +1,35 @@
+actors:
+- DE
+issue_areas:
+- green_transition
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Cabinet
+  - Federal Ministries
+  - Federal Chancellery
+  - Committee of State Secretaries for Sustainable Development and Future Issues
+  topics:
+  - green_transition
+  location: null
+  position: Germany has adopted a dynamic action plan for sustainability featuring
+    20 specific missions to ensure a future-proof and livable country.
+  positions:
+    green_transition: The German government is implementing a sustainability action
+      plan based on the German Sustainability Strategy to achieve tangible improvements
+      for citizens, the economy, and the environment.
+  stances:
+    weimar:
+      green_transition:
+        score: 2
+        evidence: Das Kabinett hat den Aktionsplan „Nachhaltigkeit für ein modernes
+          und zukunftsfähiges Deutschland“
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

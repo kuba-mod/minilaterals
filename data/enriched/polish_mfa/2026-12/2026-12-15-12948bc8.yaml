@@ -1,0 +1,61 @@
+actors:
+- PL
+- LV
+issue_areas:
+- ukraine
+- defence
+- enlargement
+- energy
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: true
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Minister Sikorski
+  - heads of diplomacy of Poland and Latvia
+  topics:
+  - ukraine
+  - defence
+  - enlargement
+  - energy
+  location: null
+  position: Poland emphasizes strong alignment with Latvia on regional security and
+    continued support for Ukraine's defense and EU integration.
+  positions:
+    ukraine: Poland supports providing Ukraine with air defense assistance and aid
+      for its EU accession process.
+    defence: Poland is committed to regional security, including maintaining the Polish
+      Military Contingent at the Ādaži base in Latvia.
+    enlargement: Poland supports Ukraine's path toward accession to the European Union.
+    energy: Poland advocates for strengthening Ukraine's energy sector resilience
+      before winter.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: walcząca Ukraina niezmiennie wymaga zapewnienia jej dalszej pomocy
+      defence:
+        score: 2
+        evidence: gotowość do zapewnienia wsparcia przez Polski Kontyngent Wojskowy,
+          stacjonujący w bazie wojskowej w Ādaži na Łotwie
+      enlargement:
+        score: 1
+        evidence: wsparcia na drodze akcesji do UE
+    visegrad:
+      defence:
+        score: 2
+        evidence: gotowość do zapewnienia wsparcia przez Polski Kontyngent Wojskowy,
+          stacjonujący w bazie wojskowej w Ādaži na Łotwie
+      enlargement:
+        score: 1
+        evidence: wsparcia na drodze akcesji do UE
+      energy:
+        score: 1
+        evidence: odporności sektora energetycznego przed zimą
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

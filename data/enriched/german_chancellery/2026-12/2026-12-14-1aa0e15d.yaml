@@ -1,0 +1,43 @@
+actors:
+- DE
+- UK
+- US
+issue_areas:
+- ukraine
+- energy
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Chancellor Merz
+  - President Trump
+  - President Xi
+  - Prime Minister Modi
+  - President Putin
+  - Andy Burnham
+  topics:
+  - ukraine
+  - energy
+  location: Miami, USA
+  position: Germany advocates for an immediate end to the war in Ukraine through serious
+    negotiations and promotes global economic cooperation and trade liberalization.
+  positions:
+    ukraine: Germany, alongside Ukraine, the US, and European partners, is fully prepared
+      for immediate peace negotiations in a neutral country to end Russia's war against
+      Ukraine.
+    energy: Germany identifies energy as a key pillar of economic cooperation and
+      security to be discussed within the G20 framework.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: Gemeinsam mit der Ukraine, den anderen Europäern und den Vereinigten
+          Staaten von Amerika haben wir uns gründlich auf Friedensverhandlungen vorbereitet.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

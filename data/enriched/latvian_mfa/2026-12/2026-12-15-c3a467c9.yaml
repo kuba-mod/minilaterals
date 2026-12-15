@@ -1,0 +1,28 @@
+actors:
+- PL
+- LV
+issue_areas:
+- defence
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: true
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Ģirts Jaunzems
+  - Deputy Prime Minister and Minister of Foreign Affairs of Poland
+  topics:
+  - defence
+  location: Poland
+  position: Latvia emphasizes the collective responsibility of the European Union
+    for the security of the eastern border.
+  positions:
+    defence: Latvia asserts that the security of the EU's eastern border is a shared
+      responsibility of all member states.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

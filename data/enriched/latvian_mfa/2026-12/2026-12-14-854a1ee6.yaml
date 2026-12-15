@@ -1,0 +1,27 @@
+actors:
+- LV
+issue_areas:
+- ukraine
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Ģirts Jaunzems
+  - Foreign Ministers of the European Union
+  topics:
+  - ukraine
+  location: Brussels, Belgium
+  position: Latvia maintains its foreign policy priorities of supporting Ukraine and
+    weakening Russian aggression.
+  positions:
+    ukraine: Latvia advocates for continued support for Ukraine and the weakening
+      of Russian aggression.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

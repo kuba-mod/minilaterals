@@ -1,0 +1,25 @@
+actors:
+- UK
+issue_areas:
+- hybrid
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants: []
+  topics:
+  - hybrid
+  location: London, United Kingdom
+  position: The United Kingdom engaged in the fourth UK-EU Cyber Dialogue to enhance
+    resilience and protect critical services and citizens from cyber threats.
+  positions:
+    hybrid: The United Kingdom focused on strengthening resilience and protecting
+      citizens, businesses, and critical services from cyber threats.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

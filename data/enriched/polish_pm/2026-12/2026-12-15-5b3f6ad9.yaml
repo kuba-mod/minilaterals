@@ -1,0 +1,35 @@
+actors:
+- PL
+- UK
+issue_areas:
+- ukraine
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Premier Donald Tusk
+  - Prezydent Karol Nawrocki
+  topics:
+  - ukraine
+  location: Miami, USA
+  position: Poland actively participated in shaping a unified European position of
+    solidarity with Ukraine and the imposition of further sanctions against Russia
+    during the G20 summit.
+  positions:
+    ukraine: Poland supports unequivocal solidarity with Ukraine and the implementation
+      of additional sanctions against Russia to ensure Ukraine survives the winter
+      months of aggression.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: Jednoznaczna solidarność z Ukrainą oraz uzgodnienie kolejnych sankcji
+          wobec Rosji
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

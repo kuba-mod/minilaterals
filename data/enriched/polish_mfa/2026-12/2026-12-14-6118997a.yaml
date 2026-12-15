@@ -1,0 +1,48 @@
+actors:
+- PL
+- UK
+issue_areas:
+- hybrid
+- energy
+- defence
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: true
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Ministry of Foreign Affairs of Poland
+  - Military Counterintelligence Service of the Republic of Poland
+  topics:
+  - hybrid
+  - energy
+  - defence
+  location: null
+  position: Poland condemns Russian cyber-sabotage against its energy sector and pledges
+    to strengthen resilience and international cooperation to neutralize these threats.
+  positions:
+    hybrid: Poland attributes destructive cyberattacks to the Russian FSB's 16th Center
+      and calls for an immediate end to such activities in accordance with international
+      law.
+    energy: Poland reports that its energy sector, including wind and solar farms
+      and a combined heat and power plant, was targeted by Russian sabotage.
+    defence: Poland is collaborating with the UK and NATO partners to expose Russian
+      cyber threats and issue security recommendations to protect critical infrastructure.
+  stances:
+    weimar:
+      hybrid:
+        score: 2
+        evidence: Będziemy wzmacniać własną odporność, rozwijać współpracę z sojusznikami
+          i konsekwentnie działać na rzecz tego, aby wrogie działania w cyberprzestrzeni
+          spotykały się ze zdecydowaną odpowiedzią społeczności międzynarodowej.
+    visegrad:
+      defence:
+        score: 1
+        evidence: Polska będzie nadal współpracować z sojusznikami z NATO i partnerami
+          międzynarodowymi w celu ujawniania i neutralizowania wspólnych zagrożeń
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

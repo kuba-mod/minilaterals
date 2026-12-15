@@ -1,0 +1,54 @@
+actors:
+- PL
+issue_areas:
+- ukraine
+- hybrid
+- energy
+- iran
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: true
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Marcin Bosacki
+  - High Representative of the European Union
+  topics:
+  - ukraine
+  - hybrid
+  - energy
+  - iran
+  location: null
+  position: Poland advocates for increased sanctions pressure on Russia, combating
+    hybrid threats, and maintaining stability in the Middle East through international
+    law.
+  positions:
+    ukraine: Poland supports increasing sanctions pressure on Russia due to its aggressive
+      war in Ukraine, including the planned 23rd sanctions package.
+    hybrid: Poland supports using EU tools to increase the costs of Russian hybrid
+      activities against the Union and its member states.
+    energy: Poland supports sanctions targeting the Russian energy sector to disrupt
+      the financing of its war machine.
+    iran: Poland highlights the need for EU-GCC security cooperation in light of the
+      advancing collaboration between Russia and Iran.
+  stances:
+    weimar:
+      ukraine:
+        score: 2
+        evidence: należy zwiększać presję sankcyjną
+      hybrid:
+        score: 2
+        evidence: Przyjęli również oświadczenie Wysokiej Przedstawiciel Unii Europejskiej
+          w sprawie nasilających się rosyjskich działań hybrydowych przeciwko Unii
+          i jej państwom członkowskim
+    visegrad:
+      energy:
+        score: 1
+        evidence: 'Nowe restrykcje odczują przede wszystkim: rosyjski sektor finansowy,
+          branża krypto, energetyka oraz flota złomu'
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

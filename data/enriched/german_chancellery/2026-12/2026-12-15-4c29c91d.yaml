@@ -1,0 +1,32 @@
+actors:
+- DE
+- US
+issue_areas: []
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Kurt Georg Kiesinger
+  - Konrad Adenauer
+  - Willy Brandt
+  - Helmut Schmidt
+  - Helmut Kohl
+  - Angela Merkel
+  - Friedrich Merz
+  - Boris Yeltsin
+  - Donald Trump
+  - Volodymyr Zelenskyy
+  topics: []
+  location: Berlin, Germany
+  position: Germany is hosting a photo exhibition titled 'INSIGHT Bundesregierung'
+    to showcase the human side of German Chancellors over seven decades.
+  positions: {}
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

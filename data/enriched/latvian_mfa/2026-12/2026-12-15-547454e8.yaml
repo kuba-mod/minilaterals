@@ -1,0 +1,28 @@
+actors:
+- LV
+issue_areas:
+- ukraine
+- enlargement
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Anete Biķe, Parliamentary Secretary of the Ministry of Foreign Affairs
+  topics:
+  - ukraine
+  - enlargement
+  location: Brussels, Belgium
+  position: Latvia expresses its support for the European Union's enlargement policy
+    and provides continued support for Ukraine.
+  positions:
+    ukraine: Latvia reaffirms its support for Ukraine.
+    enlargement: Latvia supports the EU's enlargement policy.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

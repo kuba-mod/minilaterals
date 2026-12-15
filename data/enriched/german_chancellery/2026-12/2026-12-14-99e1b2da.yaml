@@ -1,0 +1,57 @@
+actors:
+- DE
+- US
+issue_areas:
+- ukraine
+- defence
+- energy
+- iran
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Hille (Deputy Government Spokesperson)
+  - Jenning (Ministry of Defence representative)
+  - Deschauer (Foreign Office representative)
+  - Dorothee Bär (Federal Minister for Research, Technology and Space)
+  topics:
+  - ukraine
+  - defence
+  - energy
+  - iran
+  location: Berlin, Germany
+  position: Germany emphasizes the need for Russia to end its war of aggression against
+    Ukraine, supports EU sanctions, and maintains a commitment to global economic
+    growth and regional stability.
+  positions:
+    ukraine: Germany demands that Russia end the war of aggression against Ukraine
+      and show readiness for serious negotiations.
+    defence: Germany is rebuilding its military screening organization by establishing
+      24 new centers to ensure military readiness and personnel recording.
+    energy: Germany is implementing measures to strengthen the competitiveness of
+      energy-intensive industries through electricity tax reductions and industrial
+      power prices.
+    iran: Germany acknowledges the conflict involving Iran as a significant factor
+      affecting global energy prices and international law.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: Es geht darum, den Druck auf Russland in allen Bereichen aufrechtzuerhalten
+          und da, wo es geht, zu erhöhen.
+      defence:
+        score: 2
+        evidence: Unser Ziel ist, die flächendeckende Musterungsorganisation jetzt
+          wieder aufzubauen, insbesondere mit diesen 24 Musterungszentren.
+    e3:
+      iran:
+        score: 0
+        evidence: natürlich wird auch dieser Konflikt dort zur Sprache kommen
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions
