@@ -1,0 +1,41 @@
+actors:
+- FR
+- UK
+issue_areas:
+- hybrid
+- energy
+- ukraine
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants: []
+  topics:
+  - hybrid
+  - energy
+  - ukraine
+  location: null
+  position: France expresses solidarity with the United Kingdom regarding the attribution
+    of a cyber-attack on energy infrastructure to Russia's FSB Centre 16.
+  positions:
+    hybrid: France calls for a firm and united response to the intensifying Russian
+      cyber threat against European actors and infrastructure.
+    energy: France supports the UK's attribution of a cyber-attack targeting its energy
+      infrastructure to the Russian FSB.
+    ukraine: France asserts that Russian cyber-attacks will not weaken European support
+      for Ukraine.
+  stances:
+    weimar:
+      hybrid:
+        score: 1
+        evidence: we must mount a firm, united response
+      ukraine:
+        score: 1
+        evidence: will not weaken our support for Ukraine
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

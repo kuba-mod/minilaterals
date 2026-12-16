@@ -1,0 +1,47 @@
+actors:
+- DE
+- FR
+- UK
+- US
+issue_areas:
+- ukraine
+- energy
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Friedrich Merz
+  - Lars Klingbeil
+  - Donald Trump
+  - Vladimir Putin
+  - Sergey Lavrov
+  - Andy Burnham
+  - Recep Tayyip Erdogan
+  - Narendra Modi
+  - Xi Jinping
+  topics:
+  - ukraine
+  - energy
+  location: Miami, USA
+  position: Germany emphasizes its role as a guarantor of stability and reliability
+    while advocating for a coordinated European approach to security, energy independence,
+    and the regulation of artificial intelligence.
+  positions:
+    ukraine: Germany maintains that only Russia can end the war and asserts that any
+      peace negotiations must involve Russia, Ukraine, the US, and Europe.
+    energy: Germany seeks to increase energy security through international networking
+      and a transition toward renewable energy to reduce dependence on fossil fuels.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: Es bleibt unsere feste Überzeugung, dass einzig und allein Russland
+          diesen Krieg beenden kann.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

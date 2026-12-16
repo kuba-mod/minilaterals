@@ -34,14 +34,13 @@ extracted:
     weimar:
       hybrid:
         score: 2
-        evidence: Będziemy wzmacniać własną odporność, rozwijać współpracę z sojusznikami
-          i konsekwentnie działać na rzecz tego, aby wrogie działania w cyberprzestrzeni
-          spotykały się ze zdecydowaną odpowiedzią społeczności międzynarodowej.
+        evidence: Polska ściśle współdziała z Wielką Brytanią w odpowiedzi na zagrożenia
+          i ataki w cyberprzestrzeni
     visegrad:
       defence:
         score: 1
         evidence: Polska będzie nadal współpracować z sojusznikami z NATO i partnerami
-          międzynarodowymi w celu ujawniania i neutralizowania wspólnych zagrożeń
+          międzynarodowymi w celu ujawniania i neutralizowania wspólnych zagrożeń.
 enriched_by:
   model_id: gemma4:latest
   prompt_version: '9'

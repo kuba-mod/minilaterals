@@ -1,0 +1,36 @@
+actors:
+- FR
+issue_areas:
+- green_transition
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: joint_statement
+  participants:
+  - Eléonore Caroit, Minister Delegate for Francophonie, International Partnerships
+    and French Nationals Abroad
+  - Barbara Pompili, Ambassador for the Environment
+  topics:
+  - green_transition
+  location: Abu Dhabi, United Arab Emirates
+  position: France advocates for strengthening international water governance and
+    integrating water management into national economic and security strategies to
+    combat climate change and resource pressure.
+  positions:
+    green_transition: France promotes the integrated management of water basins and
+      the coordination of public and private finance to make water a priority in national
+      economic development and climate adaptation.
+  stances:
+    weimar:
+      green_transition:
+        score: 1
+        evidence: France is convinced that water is a common good and a major issue
+          affecting human dignity, at the heart of the agenda for security, sustainable
+          development and prosperity
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions
