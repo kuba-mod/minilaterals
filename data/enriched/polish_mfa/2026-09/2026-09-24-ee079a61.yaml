@@ -60,6 +60,10 @@ extracted:
           i Wielkiej Brytanii z ministrami spraw zagranicznych Australii, Japonii,
           Nowej Zelandii i Korei Południowej , które poświęcone było bezpieczeństwu
           Europy i Indo-Pacyfiku
+      defence:
+        score: 1
+        evidence: Temat zmian, przede wszystkim w kontekście rozwoju sztucznej inteligencji
+          oraz bezpieczeństwa był poruszany
 enriched_by:
   model_id: gemma4:latest
   prompt_version: '9'

@@ -1,0 +1,30 @@
+actors:
+- EE
+issue_areas:
+- enlargement
+- ukraine
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Margus Tsahkna
+  topics:
+  - enlargement
+  - ukraine
+  location: null
+  position: Estonia views the agreement to open the final negotiation blocks for Ukraine
+    and Moldova as a major achievement that strengthens European security and prosperity.
+  positions:
+    enlargement: Estonia supports the EU enlargement process for Ukraine and Moldova,
+      stating it would result in a stronger, wealthier, and more secure Europe.
+    ukraine: Estonia affirms that Ukraine is moving steadily toward EU membership
+      following the agreement to open the final negotiation blocks.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

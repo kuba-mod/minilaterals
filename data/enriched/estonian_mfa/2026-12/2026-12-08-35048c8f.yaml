@@ -24,7 +24,12 @@ extracted:
       civilians from Russian attacks.
     defence: Estonia is contributing to the strengthening of Ukraine's resilience
       and civil defense infrastructure.
-  stances: {}
+  stances:
+    baltic:
+      defence:
+        score: 0
+        evidence: Eesti teatas täna, 8. detsembril otsusest liituda Ukraina tsiviilkaitsevarjendite
+          koalitsiooniga
 enriched_by:
   model_id: gemma4:latest
   prompt_version: '9'

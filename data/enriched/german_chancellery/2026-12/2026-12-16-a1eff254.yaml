@@ -1,0 +1,23 @@
+actors:
+- DE
+issue_areas: []
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Federal Government
+  - Minimum Wage Commission
+  topics: []
+  location: null
+  position: Germany is increasing the statutory minimum wage to 14.60 euros per hour
+    by January 1, 2027, to strengthen purchasing power and reduce the gender pay gap.
+  positions: {}
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

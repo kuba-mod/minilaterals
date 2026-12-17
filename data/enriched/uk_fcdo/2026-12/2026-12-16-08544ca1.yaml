@@ -1,0 +1,28 @@
+actors:
+- UK
+issue_areas:
+- ukraine
+- energy
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants: []
+  topics:
+  - ukraine
+  - energy
+  location: null
+  position: The United Kingdom condemns Russia's escalation of attacks against Ukrainian
+    civilians and energy infrastructure.
+  positions:
+    ukraine: The UK condemns Russia's escalating attacks on civilians and asserts
+      that a holiday pause is not a substitute for a full and lasting ceasefire.
+    energy: The UK condemns Russia's escalating attacks on Ukraine's energy infrastructure.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

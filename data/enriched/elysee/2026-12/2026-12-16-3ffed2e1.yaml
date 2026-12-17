@@ -1,0 +1,47 @@
+actors:
+- FR
+issue_areas:
+- ukraine
+- defence
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - President of the French Republic
+  - President Volodymyr Zelensky
+  topics:
+  - ukraine
+  - defence
+  location: Paris, France
+  position: France is leading a coalition of European states to help Ukraine develop
+    and produce an anti-ballistic missile defense system to counter Russian threats.
+  positions:
+    ukraine: France reaffirms the collective responsibility to provide Ukraine with
+      all means to defend its sky, civilians, and infrastructure against Russian aggression.
+    defence: France supports the creation of a European anti-missile defense system
+      to counter Russian ballistic threats and prevent further escalation.
+  stances:
+    weimar:
+      ukraine:
+        score: 2
+        evidence: la coalition antibalistique rassemble des États européens conscients
+          de la menace croissante que représentent les missiles balistiques et de
+          l’importance stratégique des capacités de défense pour la sécurité du continent
+      defence:
+        score: 2
+        evidence: Elle vise à aider l’Ukraine à concevoir et à produire un système
+          européen de défense antimissile capable de contrer la menace balistique
+          russe
+    e3:
+      defence:
+        score: 0
+        evidence: la coalition antibalistique rassemble des États européens conscients
+          de la menace croissante que représentent les missiles balistiques
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

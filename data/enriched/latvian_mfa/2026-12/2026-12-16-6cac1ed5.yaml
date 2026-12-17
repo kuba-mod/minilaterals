@@ -1,0 +1,27 @@
+actors:
+- LV
+issue_areas:
+- ukraine
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Anete Biķe, Parliamentary Secretary of the Ministry of Foreign Affairs
+  - Head of the UN Human Rights Monitoring Mission
+  topics:
+  - ukraine
+  location: null
+  position: Latvia continues to provide support to Ukraine and coordinates with the
+    UN Human Rights Monitoring Mission.
+  positions:
+    ukraine: Latvia provides support to Ukraine and engages with the UN Human Rights
+      Monitoring Mission regarding the situation there.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

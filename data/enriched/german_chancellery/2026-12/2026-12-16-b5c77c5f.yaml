@@ -1,0 +1,39 @@
+actors:
+- DE
+issue_areas:
+- hybrid
+- energy
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Federal Government
+  - Federal Ministry of the Interior
+  topics:
+  - hybrid
+  - energy
+  location: null
+  position: Germany has approved a draft law to better protect security-relevant information
+    regarding critical infrastructure to increase resilience against geopolitical
+    threats and sabotage.
+  positions:
+    hybrid: Germany is adjusting information and transparency obligations to protect
+      critical infrastructure from espionage, sabotage, and attacks resulting from
+      a changed geopolitical threat landscape.
+    energy: Germany identifies the energy sector as a critical infrastructure area
+      where the protection of sensitive information is vital to prevent significant
+      supply bottlenecks.
+  stances:
+    weimar:
+      hybrid:
+        score: 2
+        evidence: hat die Bundesregierung am 16. Dezember 2026 einen entsprechenden
+          Gesetzentwurf beschlossen
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

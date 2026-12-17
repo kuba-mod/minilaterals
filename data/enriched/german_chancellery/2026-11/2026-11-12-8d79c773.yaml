@@ -28,9 +28,9 @@ extracted:
   stances:
     weimar:
       hybrid:
-        score: 2
-        evidence: Einen entsprechenden Gesetzentwurf hat sie nun beschlossen. Der
-          Bundestag hat zugestimmt.
+        score: 1
+        evidence: Angesichts der geopolitischen Lage gewinnen zudem auch hybride Bedrohungen
+          zunehmend an Bedeutung.
 enriched_by:
   model_id: gemma4:latest
   prompt_version: '9'

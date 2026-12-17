@@ -34,6 +34,12 @@ extracted:
         score: 1
         evidence: die US-Seite und die europäische Seite diesbezüglich sehr eng koordiniert
           sind
+    e3:
+      defence:
+        score: 0
+        evidence: Diese Gespräche finden vertraulich statt. Sie sind aber Zeichen
+          einer engen Zusammenarbeit und dessen, dass die US-Seite und die europäische
+          Seite diesbezüglich sehr eng koordiniert sind.
 enriched_by:
   model_id: gemma4:latest
   prompt_version: '9'

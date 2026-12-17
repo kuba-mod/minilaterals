@@ -1,0 +1,26 @@
+actors:
+- DE
+issue_areas: []
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Dr. Karsten Wildberger
+  - Dr. Wolfram Weimer
+  - Gero Dimter
+  - Dr. Daniela Gerd tom Markotten
+  topics: []
+  location: null
+  position: Germany is investing four million euros into the 'DDBnext' project to
+    integrate AI into the German Digital Library to enhance digital sovereignty and
+    the accessibility of cultural heritage.
+  positions: {}
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

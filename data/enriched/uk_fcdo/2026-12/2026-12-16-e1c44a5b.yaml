@@ -1,0 +1,27 @@
+actors:
+- UK
+issue_areas:
+- defence
+weimar_relevant: false
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: true
+extracted:
+  event_type: statement
+  participants:
+  - Ambassador Kate Foster, UK Deputy Permanent Representative to the UN
+  topics:
+  - defence
+  location: New York, USA
+  position: The United Kingdom advocates for peace operations to have credible exit
+    strategies and clear partnerships established from the outset to ensure sustainable
+    peace.
+  positions:
+    defence: The UK emphasizes that peace operations must be integrated with political
+      strategies and clear exit criteria to avoid indefinite deployments.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

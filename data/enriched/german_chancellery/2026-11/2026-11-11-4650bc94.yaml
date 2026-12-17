@@ -56,6 +56,11 @@ extracted:
       iran:
         score: 1
         evidence: Deutschland steht solidarisch und fest an der Seite Frankreichs.
+      defence:
+        score: 1
+        evidence: Die Vertreter der E3 hatten zuletzt auf ausdrückliche Bitte sowohl
+          der Ukraine als auch der USA an den diversen Treffen zur Ukraine teilgenommen.
+          Diese Einbindung begrüßen wir.
     aukus:
       defence:
         score: 0

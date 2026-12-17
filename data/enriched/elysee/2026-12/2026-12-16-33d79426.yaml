@@ -1,0 +1,45 @@
+actors:
+- FR
+- UK
+- US
+issue_areas:
+- defence
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: true
+extracted:
+  event_type: joint_statement
+  participants:
+  - President Macron
+  - Prime Minister De Wever
+  topics:
+  - defence
+  location: null
+  position: France has agreed with Belgium to establish a bilateral cooperation framework
+    to deepen strategic convergence on advanced nuclear deterrence.
+  positions:
+    defence: France is strengthening its strategic partnership with Belgium on nuclear
+      deterrence while maintaining the independence of the French nuclear deterrent
+      and adhering to the Non-Proliferation Treaty.
+  stances:
+    weimar:
+      defence:
+        score: 1
+        evidence: Cette coopération franco-belge s’inscrit en complément de la mission
+          nucléaire de l’OTAN
+    e3:
+      defence:
+        score: 1
+        evidence: s’appuyant sur la dissuasion élargie des États-Unis ainsi que sur
+          les forces nucléaires stratégiques indépendantes de la France et du Royaume-Uni
+    aukus:
+      defence:
+        score: 0
+        evidence: renforcement de la coopération franco-belge en matière de dissuasion
+          avancée
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

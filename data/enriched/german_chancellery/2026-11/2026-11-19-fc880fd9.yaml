@@ -26,6 +26,10 @@ extracted:
       defence:
         score: 1
         evidence: Verbündete in der NATO
+    e3:
+      defence:
+        score: 0
+        evidence: Verbündete in der NATO
 enriched_by:
   model_id: gemma4:latest
   prompt_version: '9'

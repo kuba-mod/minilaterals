@@ -29,7 +29,7 @@ extracted:
     baltic:
       hybrid:
         score: 1
-        evidence: kinnitatakse valmisolekut süvendada koostööd vaenulike hübriidtegevuste
+        evidence: kinnitakse valmisolekut süvendada koostööd vaenulike hübriidtegevuste
           tuvastamisel, heidutamisel ja tõrjumisel
 enriched_by:
   model_id: gemma4:latest

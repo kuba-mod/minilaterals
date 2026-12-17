@@ -18,7 +18,12 @@ extracted:
   positions:
     defence: The UK is implementing sanctions against Houthi leadership to counter
       renewed aggression.
-  stances: {}
+  stances:
+    aukus:
+      defence:
+        score: 0
+        evidence: The UK government has announced sanctions against the Houthis and
+          their top officials
 enriched_by:
   model_id: gemma4:latest
   prompt_version: '9'

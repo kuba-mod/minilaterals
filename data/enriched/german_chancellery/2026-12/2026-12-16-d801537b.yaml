@@ -1,0 +1,26 @@
+actors:
+- DE
+issue_areas: []
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Federal Cabinet
+  - Ministry of the Interior
+  - Ministry of Justice
+  - Ministry of Construction
+  topics: []
+  location: null
+  position: The German Federal Cabinet has established strict criteria to limit the
+    socialization of private rental housing to exceptional cases to protect long-term
+    investment in the housing market.
+  positions: {}
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

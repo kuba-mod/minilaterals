@@ -1,0 +1,58 @@
+actors:
+- PL
+issue_areas:
+- ukraine
+- defence
+- enlargement
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: true
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: speech
+  participants:
+  - Radosław Sikorski
+  - Antonio Tajani
+  - Massimiliano Signifredi
+  topics:
+  - ukraine
+  - defence
+  - enlargement
+  location: null
+  position: Poland advocates for a strategic partnership with Italy to build a strong,
+    capable, and sovereign Europe capable of deterrence in the face of Russian aggression.
+  positions:
+    ukraine: Poland supports further sanctions and measures to combat the Russian
+      'shadow fleet' in response to the aggression against Ukraine.
+    defence: Poland asserts that the EU must build its own deterrence capabilities,
+      renew its industry, and achieve technological sovereignty.
+    enlargement: Poland supports a thoughtful process of European Union enlargement.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: omówili stan prac nad nowym Traktatem o przyjaźni i wzmocnionej
+          współpracy, a także kwestie związane z rosyjską agresją na Ukrainę, dalszymi
+          sankcjami oraz zwalczanie rosyjskiej floty złomu
+      defence:
+        score: 1
+        evidence: Unia Europejska musi zbudować własne zdolności odstraszania, odnowić
+          przemysł oraz osiągnąć suwerenność technologiczną
+      enlargement:
+        score: 1
+        evidence: odgrywając aktywną, nastawioną na działanie rolę w formatach takich
+          jak E5 i w procesie przemyślanego rozszerzenia UE
+    visegrad:
+      defence:
+        score: 1
+        evidence: Unia Europejska musi zbudować własne zdolności odstraszania, odnowić
+          przemysł oraz osiągnąć suwerenność technologiczną
+      enlargement:
+        score: 1
+        evidence: odgrywając aktywną, nastawioną na działanie rolę w formatach takich
+          jak E5 i w procesie przemyślanego rozszerzenia UE
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

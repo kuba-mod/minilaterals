@@ -22,7 +22,12 @@ extracted:
       landmark genocide judgment.
     indo_pacific: The UK is leading global action against the Myanmar Military to
       address genocide in the region.
-  stances: {}
+  stances:
+    aukus:
+      indo_pacific:
+        score: 0
+        evidence: formally recognised the genocide committed against the Rohingya
+          and announced a major package of measures against the Myanmar Military
 enriched_by:
   model_id: gemma4:latest
   prompt_version: '9'

@@ -1,0 +1,25 @@
+actors:
+- LV
+issue_areas:
+- indo_pacific
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: communique
+  participants: []
+  topics:
+  - indo_pacific
+  location: Brussels, Belgium
+  position: Latvia, as part of the European Union, has signed a free trade agreement
+    with India.
+  positions:
+    indo_pacific: Latvia supports the strengthening of economic ties with India through
+      the signing of a comprehensive free trade agreement.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

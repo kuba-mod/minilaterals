@@ -1,0 +1,24 @@
+actors:
+- PL
+issue_areas: []
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - President of the Republic of Poland
+  - Minister of Foreign Affairs
+  - Director General and Head of the Foreign Service Henryka Mościcka-Dendys
+  topics: []
+  location: null
+  position: Poland honored Ministry of Foreign Affairs employees with medals for long-term
+    service and appointed a civil service official.
+  positions: {}
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions
