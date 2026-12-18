@@ -1,0 +1,26 @@
+actors:
+- FR
+issue_areas:
+- defence
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Spokesperson
+  topics:
+  - defence
+  location: null
+  position: France condemns the Houthi siege of Taiz and demands a full investigation
+    into the accidental Israeli shelling of UN peacekeepers in Syria.
+  positions:
+    defence: France demands the safety of UN personnel be guaranteed, calls for respect
+      of Syria's sovereignty, and urges the Houthis to lift the siege of Taiz.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

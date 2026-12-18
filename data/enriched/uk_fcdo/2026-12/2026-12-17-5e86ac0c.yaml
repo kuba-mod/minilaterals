@@ -1,0 +1,27 @@
+actors:
+- UK
+issue_areas:
+- defence
+weimar_relevant: false
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: true
+extracted:
+  event_type: statement
+  participants:
+  - Ambassador Kate Foster
+  topics:
+  - defence
+  location: null
+  position: The United Kingdom reaffirms its commitment to ensuring UN peacekeeping
+    remains an effective tool for international peace and security, specifically regarding
+    the protection of peacekeepers.
+  positions:
+    defence: The United Kingdom advocates for the effectiveness of UN peacekeeping
+      and the prevention of crimes against peacekeepers to maintain global security.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

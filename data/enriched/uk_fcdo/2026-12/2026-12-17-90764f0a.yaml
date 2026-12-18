@@ -1,0 +1,26 @@
+actors:
+- UK
+issue_areas:
+- ukraine
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Ambassador Neil Holland
+  topics:
+  - ukraine
+  location: null
+  position: The United Kingdom reaffirms its unwavering support for Ukraine and condemns
+    Russia's ongoing aggression and killing of civilians.
+  positions:
+    ukraine: The United Kingdom maintains unwavering support for Ukraine against Russian
+      aggression and the killing of Ukrainian civilians.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

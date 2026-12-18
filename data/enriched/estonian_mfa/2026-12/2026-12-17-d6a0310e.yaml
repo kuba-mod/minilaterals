@@ -1,0 +1,32 @@
+actors:
+- EE
+issue_areas:
+- hybrid
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: true
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Foreign Minister Tsahkna
+  topics:
+  - hybrid
+  location: null
+  position: Estonia has implemented regulations prohibiting citizens of Russia and
+    Belarus, and related legal entities without long-term residence permits, from
+    acquiring real estate in Estonia to reduce security threats.
+  positions:
+    hybrid: Estonia is restricting real estate acquisition for Russian and Belarusian
+      nationals to mitigate threats to European security.
+  stances:
+    baltic:
+      hybrid:
+        score: 2
+        evidence: keelatakse pikaajalise Eesti elamisloata Venemaa ja Valgevene kodanike
+          ning nendega seotud juriidiliste isikute õigust omandada Eestis kinnisvara
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

@@ -33,9 +33,10 @@ extracted:
   stances:
     weimar:
       hybrid:
-        score: 2
-        evidence: Polska ściśle współdziała z Wielką Brytanią w odpowiedzi na zagrożenia
-          i ataki w cyberprzestrzeni
+        score: 1
+        evidence: Będziemy wzmacniać własną odporność, rozwijać współpracę z sojusznikami
+          i konsekwentnie działać na rzecz tego, aby wrogie działania w cyberprzestrzeni
+          spotykały się ze zdecydowaną odpowiedzią społeczności międzynarodowej.
     visegrad:
       defence:
         score: 1

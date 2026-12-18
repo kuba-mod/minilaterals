@@ -1,0 +1,31 @@
+actors:
+- PL
+issue_areas:
+- rule_of_law
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: speech
+  participants:
+  - Artur Harazim
+  topics:
+  - rule_of_law
+  location: null
+  position: Poland emphasizes that lasting peace requires adherence to the UN Charter,
+    the rule of law, and the gradual transfer of responsibility to national institutions.
+  positions:
+    rule_of_law: Poland asserts that respecting the rule of law and ensuring accountability
+      for crimes through national or international courts are essential conditions
+      for lasting stabilization.
+  stances:
+    weimar:
+      rule_of_law:
+        score: 1
+        evidence: Kluczowe jest także poszanowanie praworządności
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

@@ -1,0 +1,52 @@
+actors:
+- DE
+- FR
+- US
+issue_areas:
+- ukraine
+- green_transition
+- energy
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: speech
+  participants:
+  - Bundeskanzler Merz
+  - Emanuel Macron
+  - Ursula von der Leyen
+  - Präsident Trump
+  - Herr Lawrow
+  - Jamie Dimon
+  - Mark Carney
+  topics:
+  - ukraine
+  - green_transition
+  - energy
+  location: Miami, USA
+  position: Germany advocates for an end to the war in Ukraine by early 2027 to restore
+    peace and freedom in Europe, while calling for global cooperation on climate,
+    energy security, and financial stability.
+  positions:
+    ukraine: Germany demands that Russia end its war of aggression by the beginning
+      of 2027 as a prerequisite for discussing a new political order in Europe.
+    green_transition: Germany emphasizes that global climate policy must continue
+      despite recent failures to prevent further existential warming of the earth.
+    energy: Germany links the security of energy supplies for populations and economies
+      to the achievement of peace and freedom.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: Sie werden auch im nächsten Jahr den Widerspruch der Europäer gegen
+          diesen Krieg finden.
+      green_transition:
+        score: 1
+        evidence: Wir müssen gemeinsam dafür sorgen, dass sich die Erde nicht weiter
+          erwärmt.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

@@ -56,7 +56,9 @@ extracted:
     e3:
       iran:
         score: 0
-        evidence: Das Land hat im Irankonflikt eine Vermittlerrolle eingenommen
+        evidence: Das Land hat im Irankonflikt eine Vermittlerrolle eingenommen und
+          engagiert sich gemeinsam mit Deutschland im sogenannten E4-R4-Format für
+          die Freiheit der Seewege.
 enriched_by:
   model_id: gemma4:latest
   prompt_version: '9'

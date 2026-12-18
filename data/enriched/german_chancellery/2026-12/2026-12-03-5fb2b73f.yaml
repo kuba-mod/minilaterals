@@ -27,9 +27,8 @@ extracted:
   stances:
     weimar:
       hybrid:
-        score: 1
-        evidence: Angesichts der geopolitischen Lage gewinnen zudem auch hybride Bedrohungen
-          zunehmend an Bedeutung
+        score: 2
+        evidence: Der entsprechende Gesetzentwurf ist nun in Kraft getreten
 enriched_by:
   model_id: gemma4:latest
   prompt_version: '9'

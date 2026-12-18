@@ -1,0 +1,28 @@
+actors:
+- FR
+issue_areas: []
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Minister delegated for Artificial Intelligence and Digital Affairs
+  - Minister of Europe and Foreign Affairs
+  - Minister of Agriculture, Agri-food and Food Sovereignty
+  - Minister of Sports, Youth and Associative Life
+  - Minister of Labor and Solidarities
+  topics: []
+  location: null
+  position: The French government approved several legislative projects and ordinances
+    concerning the protection of minors online, bilateral diplomatic agreements, maritime
+    navigation safety, agricultural sovereignty, anti-doping regulations, and minimum
+    wage adjustments in Mayotte.
+  positions: {}
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

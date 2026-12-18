@@ -1,0 +1,28 @@
+actors:
+- EE
+issue_areas:
+- ukraine
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Mariin Ratnik, Deputy Secretary General for Foreign Economic Affairs and Development
+    Cooperation
+  - Darija Martšak, Deputy Minister of Economy and Environment of Ukraine
+  topics:
+  - ukraine
+  location: Tokyo, Japan
+  position: Estonia is coordinating with Ukraine and Japan to prepare for the Ukraine
+    reconstruction conference and support the country's recovery.
+  positions:
+    ukraine: Estonia emphasizes the symbolic importance of cooperation with Japan
+      in the reconstruction of Ukraine.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

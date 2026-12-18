@@ -1,0 +1,82 @@
+actors:
+- PL
+issue_areas:
+- ukraine
+- defence
+- hybrid
+- enlargement
+- green_transition
+- rule_of_law
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: true
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Radosław Sikorski
+  - Minister of Foreign Affairs of Albania
+  topics:
+  - ukraine
+  - defence
+  - hybrid
+  - enlargement
+  - green_transition
+  - rule_of_law
+  location: null
+  position: Poland seeks to strengthen bilateral relations with Albania through security
+    cooperation, economic ties, and support for Albania's EU integration.
+  positions:
+    ukraine: Poland and Albania exchanged assessments on the current international
+      situation, specifically regarding the war in Ukraine.
+    defence: Poland supports the increase of defense spending and offers cooperation
+      in the modernization of the Albanian Armed Forces through Polish defense companies.
+    hybrid: Poland signed a Memorandum of Understanding with Albania to cooperate
+      on strategic communication and countering foreign interference and information
+      manipulation.
+    enlargement: Poland views the expansion of the EU to the Western Balkans as a
+      geopolitical necessity and offers its know-how to assist candidate countries.
+    green_transition: Poland identifies economic cooperation opportunities with Albania
+      in the areas of energy transformation and renewable energy sources.
+    rule_of_law: Poland emphasizes that EU membership must be earned through progress
+      in the rule of law, fighting corruption, and combating organized crime.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: Wymienili się ocenami dotyczącymi bieżącej sytuacji międzynarodowej,
+          w tym zwłaszcza wojny na Ukrainie
+      defence:
+        score: 2
+        evidence: Ministrowie rozmawiali o perspektywach współpracy dwustronnej w
+          zakresie modernizacji Sił Zbrojnych Albanii, w tym możliwą ofertę ze strony
+          polskich firm zbrojeniowych
+      hybrid:
+        score: 2
+        evidence: podpisali Memorandum o porozumieniu między Ministerstwami Spraw
+          Zagranicznych o współpracy w dziedzinie komunikacji strategicznej i przeciwdziałania
+          zagranicznej ingerencji i manipulacji informacją
+      enlargement:
+        score: 2
+        evidence: Jesteśmy wdzięczni za ofertę Polski dotyczącą podzielenia się know-how
+      rule_of_law:
+        score: 1
+        evidence: W zakresie praworządności, w walce z korupcją, w walce z przestępczością
+          zorganizowaną, w instytucjach działających na rzecz każdego obywatela, w
+          tych podstawowych filarach, które naprawdę stanowią fundament Unii Europejskiej
+    visegrad:
+      defence:
+        score: 1
+        evidence: Ministrowie, zgodzili się, że dalsze podnoszenie wydatków obronnych
+          jest konieczne, aby wzmacniać bezpieczeństwo Europy
+      enlargement:
+        score: 2
+        evidence: A tutaj doświadczenie Polski jest bezcenne. Wiemy, co to znaczy
+          – ten kraj wie, co to znaczy przekształcić gospodarkę, administrację państwową
+          i społeczeństwo w rekordowym czasie. Jesteśmy wdzięczni za ofertę Polski
+          dotyczącą podzielenia się know-how.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

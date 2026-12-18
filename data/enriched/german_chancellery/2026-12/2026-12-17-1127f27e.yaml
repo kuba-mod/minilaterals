@@ -1,0 +1,24 @@
+actors:
+- DE
+issue_areas: []
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Bundeskabinett
+  - Bundesrat
+  topics: []
+  location: null
+  position: The German government is increasing the social security contribution assessment
+    ceilings for 2027 to align with wage developments and stabilize the statutory
+    health insurance system.
+  positions: {}
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

@@ -1,0 +1,39 @@
+actors:
+- DE
+issue_areas:
+- ukraine
+- green_transition
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Bundeskanzler Merz
+  topics:
+  - ukraine
+  - green_transition
+  location: Miami, USA
+  position: Germany is implementing domestic reforms for growth and sustainability
+    while advocating for the end of the war in Ukraine and global economic growth.
+  positions:
+    ukraine: Germany supports intensive efforts to end the Russian war of aggression
+      against Ukraine.
+    green_transition: Germany is pursuing climate neutrality by 2045 through measures
+      such as electric vehicle subsidies and a national climate protection report.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: intensiver Bemühungen um ein Ende des russischen Angriffskrieges
+          gegen die Ukraine
+      green_transition:
+        score: 1
+        evidence: Deutschland ist auf dem Weg zur Klimaneutralität bis 2045 bereits
+          deutlich vorangekommen
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

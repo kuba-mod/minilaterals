@@ -28,6 +28,9 @@ extracted:
         score: 1
         evidence: France is determined to continue providing Ukraine with unwavering
           support
+      defence:
+        score: 1
+        evidence: Their security is our priority and must be guaranteed.
     e3:
       defence:
         score: 0

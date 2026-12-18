@@ -1,0 +1,25 @@
+actors:
+- PL
+issue_areas:
+- defence
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: true
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants: []
+  topics:
+  - defence
+  location: null
+  position: Poland expresses disappointment over the IDF attack on UN positions and
+    demands an investigation and the implementation of safety procedures for UN personnel.
+  positions:
+    defence: Poland demands an explanation for the attack on UNDOF positions and calls
+      for the Israeli government to ensure the safety of UN personnel.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

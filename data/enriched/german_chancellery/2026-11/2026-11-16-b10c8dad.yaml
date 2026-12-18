@@ -45,6 +45,11 @@ extracted:
         score: 1
         evidence: Deutschland steht unverändert zu den gemeinsamen Beschlüssen der
           NATO und zur euroatlantischen Beitrittsperspektive der Ukraine.
+      rule_of_law:
+        score: 0
+        evidence: Natürlich spielen menschenrechtliche Standards eine große Rolle
+          für diese Bundesregierung, und natürlich wird sich das in allen möglichen
+          Vereinbarungen über solche Modelle niederschlagen und wiederfinden müssen
 enriched_by:
   model_id: gemma4:latest
   prompt_version: '9'

@@ -24,6 +24,11 @@ extracted:
         score: 0
         evidence: UK commits £18m to help Overseas Territories tackle organised crime,
           violence and emerging security threats.
+    e3:
+      defence:
+        score: 0
+        evidence: UK commits £18m to help Overseas Territories tackle organised crime,
+          violence and emerging security threats.
 enriched_by:
   model_id: gemma4:latest
   prompt_version: '9'

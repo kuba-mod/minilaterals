@@ -1,0 +1,23 @@
+actors:
+- UK
+issue_areas: []
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: speech
+  participants:
+  - Minister Elmore
+  - UK Special Envoy on Preventing Sexual Violence in Conflict
+  topics: []
+  location: null
+  position: The United Kingdom launched the progress report for its Freedom of Religion
+    or Belief Strategy.
+  positions: {}
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

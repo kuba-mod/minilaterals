@@ -1,0 +1,35 @@
+actors:
+- PL
+issue_areas:
+- migration
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: true
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Radosław Sikorski
+  - Manuel Augusto Lima Amante Da Rosa
+  topics:
+  - migration
+  location: null
+  position: Poland seeks to strengthen bilateral economic and tourism ties with Cape
+    Verde and reaffirms its commitment to multilateralism and the role of the UN.
+  positions:
+    migration: Poland supports the cooperation agreement between Cape Verde and Frontex
+      to increase European border security through better monitoring of African coasts
+      and maritime rescue coordination.
+  stances:
+    visegrad:
+      migration:
+        score: 2
+        evidence: podpisanie porozumienia o współpracy między Republiką Zielonego
+          Przylądka a Europejską Agencją Straży Granicznej i Przybrzeżnej (Frontex),
+          której siedziba znajduje się w Warszawie. Porozumienie ma przyczynić się
+          do zwiększenia bezpieczeństwa granic Europy
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

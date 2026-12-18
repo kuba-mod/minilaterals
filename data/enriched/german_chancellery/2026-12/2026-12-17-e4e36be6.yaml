@@ -1,0 +1,26 @@
+actors:
+- DE
+issue_areas: []
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Bundeskabinett
+  - Bundestag
+  - Bundesrat
+  - Alterssicherungskommission
+  topics: []
+  location: null
+  position: Germany is strengthening occupational pension schemes through the Second
+    Occupational Pensions Strengthening Act to increase accessibility for low-income
+    earners and employees in small and medium-sized enterprises.
+  positions: {}
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

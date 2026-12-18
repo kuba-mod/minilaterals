@@ -1,0 +1,30 @@
+actors:
+- LV
+issue_areas:
+- energy
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: true
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants: []
+  topics:
+  - energy
+  location: null
+  position: Latvia supports the 22nd EU sanctions package against Russia, targeting
+    the energy, financial, and trade sectors.
+  positions:
+    energy: Latvia supports the implementation of sectoral sanctions targeting the
+      Russian energy sector.
+  stances:
+    baltic:
+      energy:
+        score: 1
+        evidence: Sankciju pakotne aptver individuālās un sektorālās sankcijas, kas
+          vērstas pret Krievijas enerģētikas, finanšu, tirdzniecības sektoriem.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions
