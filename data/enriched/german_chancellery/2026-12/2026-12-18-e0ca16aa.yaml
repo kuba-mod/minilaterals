@@ -1,0 +1,29 @@
+actors:
+- DE
+issue_areas:
+- migration
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Bundesregierung
+  - Kabinett
+  topics:
+  - migration
+  location: null
+  position: The German government has approved a draft law to determine standard benefit
+    rates for basic security and asylum seeker benefits based on the 2023 Income and
+    Consumption Survey.
+  positions:
+    migration: Germany is updating the standard benefit rates for the Asylum Seekers
+      Benefits Act to ensure they align with current living conditions and the constitutional
+      guarantee of a dignified minimum existence.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

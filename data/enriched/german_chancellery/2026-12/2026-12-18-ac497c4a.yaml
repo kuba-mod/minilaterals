@@ -1,0 +1,38 @@
+actors:
+- DE
+issue_areas:
+- hybrid
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Bundestag
+  - Bundesregierung
+  - Bundesrat
+  - Generalzolldirektion
+  - Bundesamt für Verfassungsschutz
+  - Bundesnachrichtendienst
+  topics:
+  - hybrid
+  location: null
+  position: Germany has passed legislation requiring internet service providers to
+    store IP addresses for three months to combat cybercrime, including child pornography,
+    online fraud, and hate speech.
+  positions:
+    hybrid: Germany is implementing mandatory IP address storage and expanded cell
+      tower queries to improve the ability of law enforcement to identify perpetrators
+      of digital crimes.
+  stances:
+    weimar:
+      hybrid:
+        score: 0
+        evidence: Die Speicherung von IP -Adressen ist ein zentraler Aspekt der aktuellen
+          Sicherheitspolitik in Deutschland.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

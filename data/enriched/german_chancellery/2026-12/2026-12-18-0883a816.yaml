@@ -1,0 +1,28 @@
+actors:
+- DE
+issue_areas:
+- green_transition
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Staatssekretärsausschuss für nachhaltige Entwicklung und Zukunftsfragen (StA NEZ)
+  - Arbeitsgruppe für nachhaltige Entwicklung (UAL-AG)
+  - Unterabteilungsleiterinnen und -leiter (UALs)
+  topics:
+  - green_transition
+  location: null
+  position: Germany's inter-departmental committees have reached decisions regarding
+    sustainable development and future issues.
+  positions:
+    green_transition: Germany is coordinating internal government decisions on sustainable
+      development and future-oriented ecological issues.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

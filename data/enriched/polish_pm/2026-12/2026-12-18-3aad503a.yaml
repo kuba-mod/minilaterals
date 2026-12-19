@@ -1,0 +1,56 @@
+actors:
+- PL
+issue_areas:
+- defence
+- hybrid
+- energy
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: true
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Andrzej Domański
+  - Władysław Kosiniaka-Kamysz
+  - Krzysztof Gawkowski
+  - Agnieszka Bartol
+  topics:
+  - defence
+  - hybrid
+  - energy
+  location: null
+  position: Poland is implementing a comprehensive security strategy integrating defense
+    spending, cybersecurity, and energy stability, utilizing a pioneering Security
+    and Defense Fund backed by EU resources.
+  positions:
+    defence: Poland is leading European security investments, allocating 6-7% of GDP
+      to security and establishing a first-of-its-kind Security and Defense Fund for
+      dual-use infrastructure and modernization.
+    hybrid: Poland is aggressively strengthening its national cybersecurity through
+      targeted investments and recommendations for state-owned companies to counter
+      an increasing number of cyberattacks.
+    energy: The government is ensuring energy security and price stability for citizens
+      by maintaining electricity and gas tariffs through 2027.
+  stances:
+    weimar:
+      defence:
+        score: 2
+        evidence: W ramach FBiO BGK podpisał 31 umów o wartości prawie 3 mld zł. To
+          część z puli ok. 23 mld zł przeznaczonych na realizację programu
+      hybrid:
+        score: 2
+        evidence: Tylko w 2026 r. przeznaczyliśmy 5 mld zł na wzmocnienie cyberbezpieczeństwa
+          samorządów, instytucji rządowych oraz firm państwowych i prywatnych
+    visegrad:
+      defence:
+        score: 2
+        evidence: Polska przeznacza na ten cel nie 5% PKB, lecz nawet 6–7%
+      energy:
+        score: 1
+        evidence: Rząd podejmuje również działania na rzecz bezpieczeństwa energetycznego
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

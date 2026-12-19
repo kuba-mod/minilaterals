@@ -1,0 +1,27 @@
+actors:
+- FR
+issue_areas:
+- defence
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants: []
+  topics:
+  - defence
+  location: southern Syria
+  position: France condemns the death of four Nepalese peacekeepers in Syria, demands
+    a full investigation into the Israeli shell strike, and calls for respect for
+    Syrian sovereignty and the 1974 Disengagement Agreement.
+  positions:
+    defence: France asserts that the safety of UN personnel must be guaranteed under
+      international law and that any military presence other than UNDOF in the buffer
+      zone violates the 1974 Agreement on Disengagement.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

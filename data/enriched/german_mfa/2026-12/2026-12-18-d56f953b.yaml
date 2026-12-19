@@ -1,0 +1,46 @@
+actors:
+- DE
+- FR
+- UK
+issue_areas:
+- ukraine
+- energy
+- iran
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Johann Wadephul
+  topics:
+  - ukraine
+  - energy
+  - iran
+  location: Berlin, Germany
+  position: Germany is convening a group of European and regional partners (E4-R4)
+    to seek diplomatic solutions for securing global shipping lanes and resolving
+    conflicts in the Black Sea, the Strait of Hormuz, and the Red Sea.
+  positions:
+    ukraine: Germany seeks to coordinate joint efforts to achieve a ceasefire between
+      Russia and Ukraine in the Black Sea to protect grain shipments.
+    energy: Germany aims to address the disruption of energy supplies caused by blockades
+      in the Strait of Hormuz to stabilize global prices.
+    iran: Germany advocates for the implementation of confidence-building measures
+      in the Strait of Hormuz to counter Iranian blockades.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: was wir gemeinsam für einen Waffenstillstand zwischen Russland und
+          der Ukraine im Schwarzen Meer tun können
+    e3:
+      iran:
+        score: 0
+        evidence: wie wir vertrauensbildende Maßnahmen in der Straße von Hormus voranbringen
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

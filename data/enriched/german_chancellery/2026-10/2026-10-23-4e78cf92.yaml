@@ -52,12 +52,12 @@ extracted:
         evidence: wir schon in der Vergangenheit wirklich weitreichende Entscheidungen
           getroffen haben, die Ukraine zu unterstützen und sie auch finanziell in
           die Lage zu versetzen, diesem fortlaufenden Angriffskrieg aus Russland wirklich
-          auch standzuhalten
+          auch standzuhalten.
     e3:
       iran:
         score: 1
-        evidence: Es ist ein Versuch, einer diplomatischen Lösung in diesem Konflikt,
-          vor allem in der Straße von Hormus, jetzt wieder neue Impulse zu geben.
+        evidence: E3 ist ein in den Iranverhandlungen schon seit Langem etabliertes
+          Format.
 enriched_by:
   model_id: gemma4:latest
   prompt_version: '9'

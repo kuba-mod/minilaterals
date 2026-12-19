@@ -1,0 +1,59 @@
+actors:
+- DE
+- FR
+- UK
+issue_areas:
+- iran
+- ukraine
+- defence
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: joint_statement
+  participants:
+  - Foreign Ministers of Egypt
+  - Foreign Ministers of Pakistan
+  - Foreign Ministers of Saudi Arabia
+  - Foreign Ministers of Turkey
+  - Foreign Ministers of France
+  - Foreign Ministers of Germany
+  - Foreign Ministers of Italy
+  - Foreign Ministers of the United Kingdom
+  topics:
+  - iran
+  - ukraine
+  - defence
+  location: Berlin, Germany
+  position: Germany, as part of a joint group, advocates for diplomatic solutions
+    to regional conflicts, the protection of international shipping lanes, and the
+    adherence to UN principles of sovereignty and territorial integrity.
+  positions:
+    iran: Germany supports diplomatic efforts to prevent escalation in the Gulf region
+      and emphasizes the necessity of free and secure navigation through the Strait
+      of Hormuz and Bab al-Mandab.
+    ukraine: Germany calls for a just and lasting peace in Ukraine based on sovereignty
+      and territorial integrity, and demands an immediate ceasefire for Black Sea
+      grain exports.
+    defence: Germany welcomes multilateral maritime security initiatives, including
+      EUNAVFOR ASPIDES, to maintain freedom of navigation in the Red Sea and the Gulf
+      of Aden.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: bekräftigten, wie wichtig die Herbeiführung eines gerechten und
+          dauerhaften Friedens in der Ukraine ist
+    e3:
+      defence:
+        score: 1
+        evidence: Die Außenminister Ägyptens, Pakistans, Saudi-Arabiens und der Türkei
+          (R4) sowie Frankreichs, Deutschlands, Italiens und des Vereinigten Königreichs
+          (E4) kamen heute in Berlin zum zweiten Mal seit ihrem Treffen in Istanbul
+          am 23. Oktober 2026 zusammen
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

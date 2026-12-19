@@ -66,6 +66,9 @@ extracted:
         score: 0
         evidence: den kriegerischen Auseinandersetzungen im Iran und im Nahen und
           Mittleren Osten
+      defence:
+        score: 1
+        evidence: das Transatlantische stärken, die NATO weiter kräftigen
 enriched_by:
   model_id: gemma4:latest
   prompt_version: '9'
