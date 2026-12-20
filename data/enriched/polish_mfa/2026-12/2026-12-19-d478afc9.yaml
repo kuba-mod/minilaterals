@@ -1,0 +1,39 @@
+actors:
+- PL
+issue_areas:
+- ukraine
+- defence
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: true
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants: []
+  topics:
+  - ukraine
+  - defence
+  location: null
+  position: Poland condemns Russian attacks on merchant ships in the Black Sea and
+    reaffirms its support for Ukraine and Romania.
+  positions:
+    ukraine: Poland continues to support Ukraine's freedom, sovereignty, and territorial
+      integrity, calling for Russia to end its aggression.
+    defence: Poland supports Romania in protecting its territory and the safety of
+      navigation against Russian destabilization in the Black Sea.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: Polska będzie nadal wspierać Ukrainę w obronie jej wolności, suwerenności
+          i integralności terytorialnej
+    visegrad:
+      defence:
+        score: 1
+        evidence: W pełni wspieramy naszego rumuńskiego sojusznika w działaniach na
+          rzecz ochrony jego terytorium i bezpieczeństwa żeglugi
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

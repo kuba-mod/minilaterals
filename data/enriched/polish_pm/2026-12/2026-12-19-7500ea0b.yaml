@@ -1,0 +1,25 @@
+actors:
+- PL
+issue_areas: []
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: speech
+  participants:
+  - Donald Tusk
+  - Jakub Kulik
+  - Artur Morański
+  topics: []
+  location: Kraków, Poland
+  position: Prime Minister Donald Tusk honored the bravery of emergency services and
+    the social work of the SIEMACHA Association, emphasizing the victory of good over
+    evil and the importance of solidarity.
+  positions: {}
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

@@ -41,7 +41,7 @@ extracted:
       defence:
         score: 1
         evidence: Polska będzie nadal współpracować z sojusznikami z NATO i partnerami
-          międzynarodowymi w celu ujawniania i neutralizowania wspólnych zagrożeń.
+          międzynarodowymi w celu ujawniania i neutralizowania wspólnych zagrożeń
 enriched_by:
   model_id: gemma4:latest
   prompt_version: '9'
