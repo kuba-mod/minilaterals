@@ -1,0 +1,33 @@
+actors:
+- EE
+issue_areas:
+- hybrid
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: true
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Margus Tsahkna
+  - King of Jordan
+  - Crown Prince of Jordan
+  - Foreign Minister of Jordan
+  topics:
+  - hybrid
+  location: Amman, Jordan
+  position: Estonia is strengthening its partnership with Jordan through a new memorandum
+    on cyber cooperation and agreements on economic ties.
+  positions:
+    hybrid: Estonia and Jordan signed a memorandum of understanding on bilateral cyber
+      cooperation.
+  stances:
+    baltic:
+      hybrid:
+        score: 2
+        evidence: allkirjastasid välisministrid kahepoolse küberkoostöö memorandumi
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions
