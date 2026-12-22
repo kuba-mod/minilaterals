@@ -1,0 +1,36 @@
+actors:
+- PL
+issue_areas:
+- hybrid
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Robert Kupiecki, Undersecretary of State at the Ministry of Foreign Affairs
+  - Tomasz Chłoń, Chairman of the Resilience Council
+  - Members of the Resilience Council
+  topics:
+  - hybrid
+  location: Poland
+  position: Poland is strengthening its national resilience against international
+    disinformation through a collaborative framework between government administration
+    and civil society experts.
+  positions:
+    hybrid: Poland is operationalizing a Center for Combating Disinformation, creating
+      a legal definition of disinformation, and intensifying strategic communication
+      to counter information threats.
+  stances:
+    weimar:
+      hybrid:
+        score: 2
+        evidence: operacjonalizacji Centrum Walki z Dezinformacją (Ministerstwo Cyfryzacji),
+          stworzenia prawnej definicji dezinformacji (Ministerstwo Sprawiedliwości)
+          i intensyfikacji komunikacji strategicznej (MSZ)
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

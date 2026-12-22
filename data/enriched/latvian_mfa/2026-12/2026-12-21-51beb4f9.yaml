@@ -1,0 +1,22 @@
+actors:
+- LV
+issue_areas: []
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Deputy State Secretary for Economic Affairs of the Ministry of Foreign Affairs
+  topics: []
+  location: null
+  position: Latvia convened a meeting of the Consultative Council on Development Cooperation
+    Policy to discuss achievements and future planning for 2026.
+  positions: {}
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

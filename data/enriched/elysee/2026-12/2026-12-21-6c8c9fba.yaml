@@ -1,0 +1,49 @@
+actors:
+- FR
+issue_areas:
+- defence
+- iran
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: speech
+  participants:
+  - President of the French Republic
+  - Joseph Aoun
+  - Nawaf Salam
+  - Minister
+  - Ambassador
+  - President of the National Defense and Armed Forces Commission
+  - Chief of the Defense Staff
+  topics:
+  - defence
+  - iran
+  location: Lebanon
+  position: France supports the sovereignty of Lebanon, the implementation of Resolution
+    1701, and the orderly transition of security responsibilities from UNIFIL to the
+    Lebanese Armed Forces.
+  positions:
+    defence: France is ensuring an orderly withdrawal of UNIFIL through Resolution
+      2844 and supporting the Lebanese Armed Forces via bilateral cooperation and
+      a new EU security and defense mission.
+    iran: France seeks to avoid the regional conflict involving Iran, protecting its
+      interests and allies while working toward a durable regional stability.
+  stances:
+    weimar:
+      defence:
+        score: 0
+        evidence: Nous soutenons également la création d'une nouvelle mission européenne
+          de politique de sécurité et de défense commune pour la formation et le renforcement
+          des capacités des forces armées et des forces de sécurité intérieure libanaises
+    e3:
+      iran:
+        score: 0
+        evidence: Depuis le début du conflit qui oppose les États-Unis et Israël à
+          l'Iran, conflit que nous n'avons pas souhaité, nous avons tenu le même cap.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

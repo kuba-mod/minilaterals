@@ -1,0 +1,25 @@
+actors:
+- EE
+issue_areas: []
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Margus Tsahkna
+  - President of Syria
+  - Foreign Minister of Syria
+  - Minister of Communication of Syria
+  topics: []
+  location: Damascus, Syria
+  position: Estonia seeks to develop bilateral relations with Syria and has opened
+    an honorary consulate in Damascus.
+  positions: {}
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

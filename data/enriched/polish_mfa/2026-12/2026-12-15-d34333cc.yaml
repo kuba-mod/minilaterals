@@ -1,0 +1,51 @@
+actors:
+- PL
+- UK
+issue_areas:
+- defence
+- enlargement
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: true
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Ignacy Niemczycki
+  topics:
+  - defence
+  - enlargement
+  location: null
+  position: Poland supports the simplification of EU regulations, the 2027 legislative
+    priorities, and a merit-based approach to EU enlargement.
+  positions:
+    defence: Poland views strengthening security and defense as a priority and supports
+      the EU's legislative priorities in this area.
+    enlargement: Poland supports the acceleration of the accession process for Montenegro,
+      Albania, Ukraine, and Moldova, provided that the pace depends on meeting membership
+      criteria.
+  stances:
+    weimar:
+      defence:
+        score: 1
+        evidence: priorytetem dla Polski pozostaje współpraca w dziedzinie szeroko
+          rozumianego bezpieczeństwa
+      enlargement:
+        score: 1
+        evidence: 'wiceminister Niemczycki odnotował znaczne przyspieszenie tego procesu,
+          doceniając postępy czterech liderów negocjacji akcesyjnych: Czarnogóry,
+          Albanii, Ukrainy oraz Mołdawii'
+    visegrad:
+      defence:
+        score: 1
+        evidence: priorytetem dla Polski pozostaje współpraca w dziedzinie szeroko
+          rozumianego bezpieczeństwa
+      enlargement:
+        score: 1
+        evidence: 'doceniając postępy czterech liderów negocjacji akcesyjnych: Czarnogóry,
+          Albanii, Ukrainy oraz Mołdawii'
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions
