@@ -1,0 +1,43 @@
+actors:
+- DE
+- US
+issue_areas:
+- defence
+- hybrid
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Meyer (Deputy Government Spokesperson)
+  - Bowinkelmann
+  - Jenning
+  - Giese
+  - Feldhoff
+  topics:
+  - defence
+  - hybrid
+  location: Berlin, Germany
+  position: The German government is coordinating internal and inter-state responses
+    to domestic extremism and enhancing its capabilities to counter hybrid threats
+    and sabotage.
+  positions:
+    defence: Germany confirms a contractual relationship with a company for the qualification
+      of the Anthem cruise missile system to meet Bundeswehr requirements.
+    hybrid: Germany has established the Joint Center for Countering Hybrid Threats
+      and is reviewing structures to better protect critical infrastructure against
+      sabotage.
+  stances:
+    weimar:
+      hybrid:
+        score: 1
+        evidence: Auch auf europäischer Ebene ist es natürlich wichtig, solche Reaktionszentren
+          und Räume zu schaffen. Auch dafür, dass es auch auf der europäischen Ebene
+          weiterhin verbessert wird, setzen wir uns natürlich ein.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

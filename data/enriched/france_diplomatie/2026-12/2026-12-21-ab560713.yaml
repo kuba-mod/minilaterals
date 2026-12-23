@@ -1,0 +1,34 @@
+actors:
+- FR
+- US
+issue_areas:
+- iran
+weimar_relevant: false
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: speech
+  participants:
+  - Jean-Noël Barrot
+  - Yair
+  topics:
+  - iran
+  location: Jerusalem, Israel
+  position: France reaffirms its unwavering commitment to Israel's security and existence
+    while calling for a two-state solution and the immediate implementation of a ceasefire
+    in Gaza.
+  positions:
+    iran: France opposes Iran's nuclear program and destabilizing activities, supporting
+      sanctions and a joint task force with Israel to address the threat.
+  stances:
+    e3:
+      iran:
+        score: 2
+        evidence: France will oppose any lifting of sanctions until Iran desists,
+          under a robust and legally binding agreement, from acquiring nuclear weapons
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

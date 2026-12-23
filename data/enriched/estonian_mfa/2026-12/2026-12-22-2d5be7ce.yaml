@@ -1,0 +1,28 @@
+actors:
+- EE
+issue_areas:
+- ukraine
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Margus Tsahkna
+  topics:
+  - ukraine
+  location: null
+  position: Estonia asserts that lasting peace in Europe requires pressuring Russia
+    to end its aggression against Ukraine and providing Ukraine with credible security
+    guarantees.
+  positions:
+    ukraine: Estonia maintains that peace is only possible if Russia is pressured
+      to stop its aggression and Ukraine receives security guarantees to prevent future
+      attacks.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

@@ -1,0 +1,47 @@
+actors:
+- PL
+issue_areas:
+- defence
+- ukraine
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: true
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Radosław Sikorski
+  - Head of Jordanian Diplomacy
+  topics:
+  - defence
+  - ukraine
+  location: Amman, Jordan
+  position: Poland views Jordan as a key partner for regional stability and is strengthening
+    military cooperation and diplomatic presence in the Middle East.
+  positions:
+    defence: Poland is enhancing military cooperation with Jordan and maintaining
+      a military presence to support NATO Mission Iraq and Operation Inherent Resolve.
+    ukraine: Poland links the security of Europe and the Middle East, noting that
+      both Ukraine and Syria have suffered from Russian imperialist policies.
+  stances:
+    weimar:
+      defence:
+        score: 1
+        evidence: Obecność polskich żołnierzy w Jordanii jest wyrazem zaangażowania
+          naszego kraju w realizację zobowiązań sojuszniczych i budowanie bezpieczeństwa
+          międzynarodowego.
+      ukraine:
+        score: 1
+        evidence: Zarówno na Ukrainie, jak i w Syrii byliśmy świadkami konsekwencji
+          imperialistycznej polityki Rosji.
+    visegrad:
+      defence:
+        score: 1
+        evidence: Obecność polskich żołnierzy w Jordanii jest wyrazem zaangażowania
+          naszego kraju w realizację zobowiązań sojuszniczych i budowanie bezpieczeństwa
+          międzynarodowego.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

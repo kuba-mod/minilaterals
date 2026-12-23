@@ -1,0 +1,52 @@
+actors:
+- PL
+issue_areas:
+- ukraine
+- defence
+- iran
+- migration
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: true
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Radosław Sikorski
+  - President of Syria
+  - Minister of Foreign Affairs of Syria
+  - Paweł Zalewski
+  topics:
+  - ukraine
+  - defence
+  - iran
+  - migration
+  location: Damascus, Syria
+  position: Poland has reopened its embassy in Damascus to actively participate in
+    Syria's stabilization and reconstruction while strengthening regional security.
+  positions:
+    ukraine: Poland views Middle Eastern tensions and Russian aggression in Ukraine
+      as interconnected, noting that Moscow uses regional instability to distract
+      the West from the war in Ukraine.
+    defence: Poland aims to support the strengthening of the Syrian state's capabilities
+      and the reform of its security sector.
+    iran: Poland identifies the growth of Iranian influence in Syria as a factor that
+      has negatively impacted European security.
+    migration: Poland asserts that the destabilization of Syria has directly affected
+      European security through the migration crisis.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: Moskwa celowo wykorzystuje napięcia na Bliskim Wschodzie, by odwracać
+          uwagę Zachodu od wojny przeciwko Ukrainie i rozpraszać jego zasoby
+    visegrad:
+      migration:
+        score: 1
+        evidence: W interesie Polski jest, aby Syryjczycy mogli bezpiecznie żyć we
+          własnym kraju, a ci, którzy musieli z niego uciekać, mieli do czego wracać
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

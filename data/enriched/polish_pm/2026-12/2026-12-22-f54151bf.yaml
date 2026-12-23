@@ -1,0 +1,43 @@
+actors:
+- PL
+issue_areas:
+- hybrid
+- rule_of_law
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Donald Tusk
+  - Karol Nawrocki
+  topics:
+  - hybrid
+  - rule_of_law
+  location: null
+  position: The Polish government condemns the President's vetoes of laws aimed at
+    strengthening national security against Russian influence and updating the electoral
+    code.
+  positions:
+    hybrid: Poland is actively combating Russian diversionary activities, including
+      the prevention of arson attacks on military supplies for Ukraine, and seeks
+      stronger legal tools to sanction Russian disinformation.
+    rule_of_law: The government advocates for the systematic update of the electoral
+      code to reflect demographic changes and ensure fair elections.
+  stances:
+    weimar:
+      hybrid:
+        score: 1
+        evidence: Premier Donald Tusk podziękował Agencji Bezpieczeństwa Wewnętrznego
+          za udaremnienie zleconego przez rosyjski wywiad wojskowy podpalenia magazynu
+          w Gdańsku
+      rule_of_law:
+        score: 1
+        evidence: Bezpieczeństwo państwa i uczciwość wyborów powinny pozostawać ponad
+          sporami politycznymi
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

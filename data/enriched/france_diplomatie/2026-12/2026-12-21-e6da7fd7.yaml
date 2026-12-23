@@ -1,0 +1,25 @@
+actors:
+- FR
+issue_areas: []
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Gaël Veyssière, Director of the Ministry for Europe and Foreign Affairs’ Crisis
+    and Support Centre
+  - Tanya Saadé Zeenny, President of the CMA CGM Foundation
+  - Antoine Renard, Director of the WFP’s Public Partnerships Division
+  topics: []
+  location: Le Havre, France
+  position: France is providing funding and logistical support to deliver 700 tonnes
+    of nutritional supplements to treat acute malnutrition among children in Sudan.
+  positions: {}
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

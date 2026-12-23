@@ -1,0 +1,35 @@
+actors:
+- FR
+issue_areas:
+- ukraine
+- energy
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants: []
+  topics:
+  - ukraine
+  - energy
+  location: null
+  position: France expresses deep concern over the OSCE report documenting Russian
+    violations of international law in Ukraine and commits to combating impunity for
+    the perpetrators.
+  positions:
+    ukraine: France condemns the Russian armed forces' responsibility for civilian
+      casualties, systematic torture, and sexual violence in Ukraine.
+    energy: France notes the resumption of large-scale, coordinated Russian strikes
+      against Ukrainian energy infrastructure.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: France remains committed to working alongside Ukraine, its international
+          partners and the international courts to combat impunity
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

@@ -1,0 +1,27 @@
+actors:
+- LV
+- LT
+issue_areas:
+- defence
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: true
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Ģirts Jaunzems
+  - Gitanas Nausėda
+  topics:
+  - defence
+  location: Lithuania
+  position: Latvia discussed regional security and cooperation regarding the upcoming
+    Lithuanian EU presidency.
+  positions:
+    defence: Latvia discussed regional security and cooperation with Lithuania.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

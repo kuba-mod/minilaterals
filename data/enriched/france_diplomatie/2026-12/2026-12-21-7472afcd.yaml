@@ -1,0 +1,33 @@
+actors:
+- DE
+- FR
+- UK
+issue_areas:
+- ukraine
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Jean-Noël Barrot
+  - Johann Wadephul
+  topics:
+  - ukraine
+  location: Berlin, Germany
+  position: France seeks to strengthen European coordination with regional partners
+    and deepen bilateral cooperation with Germany on security and competitiveness.
+  positions:
+    ukraine: France reaffirms its unfailing support for Ukraine as it faces its fifth
+      winter of war.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: reaffirmed Europe’s unfailing support for Ukraine
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

@@ -1,0 +1,41 @@
+actors:
+- DE
+issue_areas:
+- energy
+- green_transition
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Bundesregierung
+  - Bundestag
+  - Bundesrat
+  topics:
+  - energy
+  - green_transition
+  location: null
+  position: Germany has enacted an amendment to the Federal Requirements Plan Act
+    to accelerate and reduce the cost of power grid expansion by prioritizing overhead
+    lines over underground cables.
+  positions:
+    energy: Germany is expanding its high-voltage transmission networks and adding
+      65 new projects to the Federal Requirements Plan to resolve grid bottlenecks
+      and lower energy costs for consumers.
+    green_transition: Germany is advancing the energy transition by improving the
+      transport of electricity from renewable energy sources in the north and east
+      to consumption centers in the south and west.
+  stances:
+    weimar:
+      green_transition:
+        score: 2
+        evidence: Mit der Novelle des Bundesbedarfsplangesetzes ermöglicht die Bundesregierung
+          einen schnelleren, bedarfsgerechten und günstigeren Ausbau der sogenannten
+          Stromautobahnen.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

@@ -1,0 +1,45 @@
+actors:
+- DE
+issue_areas:
+- green_transition
+- energy
+- hybrid
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants: []
+  topics:
+  - green_transition
+  - energy
+  - hybrid
+  location: null
+  position: Germany announces a comprehensive set of legislative updates for 2027
+    focusing on social welfare, digitalization, energy efficiency, and national security.
+  positions:
+    green_transition: Germany is implementing stricter environmental regulations,
+      including the EU Deforestation Regulation and increased greenhouse gas reduction
+      quotas for mineral oil companies.
+    energy: The government is reducing electricity costs through tax cuts and subsidies
+      for grid fees while promoting energy efficiency and the expansion of renewable
+      energy.
+    hybrid: Germany is strengthening the powers of its intelligence services and cybersecurity
+      agencies to better counter espionage, sabotage, and hybrid attacks.
+  stances:
+    weimar:
+      green_transition:
+        score: 2
+        evidence: An den Ausbauzielen und Klimazielen (bis 2030 80 Prozent Strom aus
+          erneuerbaren Energien) wird festgehalten.
+      hybrid:
+        score: 2
+        evidence: Das Gesetz zur Stärkung der Cybersicherheit sieht mehr Befugnisse
+          für das Bundesamt für Sicherheit in der Informationstechnik, das Bundeskriminalamt
+          sowie die Bundespolizei vor
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

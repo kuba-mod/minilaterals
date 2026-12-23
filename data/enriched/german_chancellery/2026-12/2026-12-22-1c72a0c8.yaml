@@ -1,0 +1,28 @@
+actors:
+- DE
+issue_areas:
+- energy
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Stefanie Hubig
+  topics:
+  - energy
+  location: null
+  position: The German government is implementing various domestic reforms to reduce
+    bureaucracy, stabilize health insurance contributions, and provide energy-saving
+    support for low-income households.
+  positions:
+    energy: Germany is expanding the 'Stromspar-Check' program to provide free energy-saving
+      consultations to an additional 100,000 low-income households over the next three
+      years.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions
