@@ -751,8 +751,11 @@ def _extract(provider, raw_path: Path) -> bool:
             topics = _stance_topics(key, llm_topics)
             if topics:
                 rated = _rate_stances(provider, source_label, data.get("title", ""), data.get("text", ""), key, topics)
+                if rated is None:
+                    continue  # unusable output, not an answer: left for --stances-only to retry
                 if rated:
                     extracted["stances"][key] = rated
+                _record_declined(enriched_data, key, [t for t in topics if t not in rated])
 
         EnrichedEventSchema.model_validate(enriched_data)
 
@@ -791,9 +794,8 @@ def _find_stale_extractions(limit: int | None = None) -> list[Path]:
 def _find_stance_pending_raw(limit: int | None = None) -> list[Path]:
     """Raw events behind the sidecars `--stances-only` can never finish.
 
-    A sidecar carrying a topic the model won't rate is selected by
-    `_find_stance_pending()` on every backfill run, asked again, and declines
-    again — nothing is written, so it is selected again tomorrow. Usually the
+    A topic the model declined to rate is not asked about again under the same
+    prompt (see `_record_declined`), so the backfill leaves it unrated. Usually the
     topic itself is the error (the pre-`"9"` checklist artefact), which no amount
     of re-rating can fix, because the fix is to re-decide what the event is
     about. Re-extracting exactly this set repairs it without touching the rest of
@@ -802,7 +804,7 @@ def _find_stance_pending_raw(limit: int | None = None) -> list[Path]:
     Selection is by data shape — a topic with no rating — never by reading the
     press release or the extracted text.
     """
-    return _stale_from(_find_stance_pending(), limit, require_stale=False)
+    return _stale_from(_find_stance_pending(include_declined=True), limit, require_stale=False)
 
 
 def _stale_from(sidecars: list[Path], limit: int | None, require_stale: bool = True) -> list[Path]:
@@ -826,23 +828,58 @@ def _stale_from(sidecars: list[Path], limit: int | None, require_stale: bool = T
     return stale
 
 
-def _find_stance_pending(limit: int | None = None) -> list[Path]:
-    """Enriched files that have positions but no stance ratings yet, newest first
-    (recent events drive the visible clusters and timeline)."""
+def _declined_topics(sidecar: dict) -> dict[str, list[str]]:
+    """{grouping: topics} the current prompt has already declined to rate.
+
+    A refusal recorded under an older prompt doesn't count: a new prompt gets one
+    fresh chance at each topic.
+    """
+    record = sidecar.get("stances_declined") or {}
+    return (record.get("topics") or {}) if record.get("prompt_version") == PROMPT_VERSION else {}
+
+
+def _record_declined(sidecar: dict, grouping: str, topics: list[str]) -> None:
+    """Remember topics the model answered about but found no quotable stance on.
+
+    Omitting a topic is a legitimate answer (prompt "8"), and at temperature 0 the
+    same prompt gives much the same answer tomorrow. Without this record the daily
+    backfill re-asked every such event forever, which came to dwarf the cost of
+    labelling new ones. It carries its own prompt_version because a run that rates
+    nothing doesn't take over `enriched_by`.
+    """
+    if not topics:
+        return
+    declined = {k: list(v) for k, v in _declined_topics(sidecar).items()}
+    declined[grouping] = list(dict.fromkeys([*declined.get(grouping, []), *topics]))
+    sidecar["stances_declined"] = {"prompt_version": PROMPT_VERSION, "topics": declined}
+
+
+def _unrated_topics(sidecar: dict, include_declined: bool = False) -> dict[str, list[str]]:
+    """{grouping: topics} that a sidecar's relevant groupings track but have no rating for."""
+    extracted = sidecar.get("extracted") or {}
+    topics = [t for t in (extracted.get("topics") or []) if t != "other"]
+    stances = extracted.get("stances") or {}
+    declined = {} if include_declined else _declined_topics(sidecar)
+    unrated = {}
+    for key in _relevant_groupings(sidecar):
+        settled = {*(stances.get(key) or {}), *declined.get(key, [])}
+        missing = [t for t in _stance_topics(key, topics) if t not in settled]
+        if missing:
+            unrated[key] = missing
+    return unrated
+
+
+def _find_stance_pending(limit: int | None = None, include_declined: bool = False) -> list[Path]:
+    """Enriched files with a topic the model hasn't yet been asked to rate, newest
+    first (recent events drive the visible clusters and timeline).
+    `include_declined` adds those it was asked about and declined."""
     pending = []
     for f in sorted(ENRICHED_DIR.glob("**/*.yaml"), key=lambda p: p.name, reverse=True):
         try:
             d = yaml.safe_load(f.read_text(encoding="utf-8"))
         except Exception:
             continue
-        extracted = (d or {}).get("extracted") or {}
-        topics = [t for t in (extracted.get("topics") or []) if t != "other"]
-        stances = extracted.get("stances") or {}
-        wanted = {key: _stance_topics(key, topics) for key in _relevant_groupings(d or {})}
-        wanted = {k: v for k, v in wanted.items() if v}
-        if not wanted:
-            continue
-        if all(all(t in (stances.get(k) or {}) for t in ts) for k, ts in wanted.items()):
+        if not _unrated_topics(d or {}, include_declined):
             continue
         pending.append(f)
         if limit and len(pending) >= limit:
@@ -850,10 +887,11 @@ def _find_stance_pending(limit: int | None = None) -> list[Path]:
     return pending
 
 
-def _rate_stances(provider, source_label: str, title: str, text: str, grouping: str, topics: list[str]) -> dict:
+def _rate_stances(provider, source_label: str, title: str, text: str, grouping: str, topics: list[str]) -> dict | None:
     """Rate one grouping's topics against that grouping's own goals.
 
-    Returns {topic: {score, evidence}}. Separate from extraction because the goal
+    Returns {topic: {score, evidence}}, leaving out topics the model declined to
+    rate, or None if its output was unusable after the retry. Separate from extraction because the goal
     a stance is measured against only becomes unambiguous once relevance is
     known: an event relevant to both weimar and e3 gets one call per grouping,
     since "defence" asks a different question of each.
@@ -879,10 +917,13 @@ def _rate_stances(provider, source_label: str, title: str, text: str, grouping: 
                 print(f"  ~ retry stances [{grouping}]: {exc}")
             else:
                 print(f"  ! JSON error rating [{grouping}]: {exc} — raw: {raw[:120]}")
-                return {}
+                return None
+    if not isinstance(ratings, dict):
+        print(f"  ! stance output for [{grouping}] is not a JSON object: {raw[:120]}")
+        return None
     out = {}
     for topic in topics:
-        entry = ratings.get(topic) if isinstance(ratings, dict) else None
+        entry = ratings.get(topic)
         if not isinstance(entry, dict):
             continue
         score = _clean_stance(entry.get("stance"))
@@ -894,7 +935,7 @@ def _rate_stances(provider, source_label: str, title: str, text: str, grouping: 
         # topic instead, and this is the net for when it doesn't. Storing it
         # would drag the cluster mean toward Noncommittal on the strength of an
         # absence, and render an unauditable "+0 neutral" badge. Dropping the
-        # topic leaves it unrated, which `--stances-only` will retry.
+        # topic leaves it unrated.
         # A *nonzero* score with empty evidence is a different case — a real
         # claim with lost provenance — so it is kept.
         if score == 0 and not evidence:
@@ -917,14 +958,15 @@ def _backfill_stances(provider, enriched_path: Path) -> str:
 
     Returns one of three outcomes, deliberately distinct: `"ok"` (ratings
     written), `"empty"` (the model found nothing quotable to rate — the normal
-    outcome since prompt version "8", not a failure), or `"error"` (the raw
-    event is missing, or the call/validation/write blew up). Only `"error"`
+    outcome since prompt version "8", not a failure; recorded so it isn't asked
+    again), or `"error"` (the raw event is missing, the output was unusable, or
+    the call/validation/write blew up). Only unrated topics are asked about, so
+    ratings already published are never re-rolled. Only `"error"`
     should reach the exit code: a run that trips the healthcheck every day
     because some events genuinely carry no stance is an alert that means
     nothing."""
     enriched = yaml.safe_load(enriched_path.read_text(encoding="utf-8"))
     extracted = enriched.get("extracted") or {}
-    topics = [t for t in (extracted.get("topics") or []) if t != "other"]
 
     raw_path = EVENTS_DIR / enriched_path.relative_to(ENRICHED_DIR)
     if not raw_path.exists():
@@ -935,30 +977,38 @@ def _backfill_stances(provider, enriched_path: Path) -> str:
 
     stances = extracted.get("stances") or {}
     try:
-        for key in _relevant_groupings(enriched):
-            wanted = _stance_topics(key, topics)
-            if not wanted or all(t in (stances.get(key) or {}) for t in wanted):
-                continue
+        added = False
+        failed = False
+        for key, wanted in _unrated_topics(enriched).items():
             rated = _rate_stances(provider, source_label, data.get("title", ""), data.get("text", ""), key, wanted)
+            if rated is None:
+                failed = True
+                continue
             if rated:
                 stances[key] = {**(stances.get(key) or {}), **rated}
-        if not stances:
-            print(f"  - No quotable stance in {enriched_path.name}")
-            return "empty"
+                added = True
+            _record_declined(enriched, key, [t for t in wanted if t not in rated])
 
         extracted["stances"] = stances
         enriched["extracted"] = extracted
-        # This run re-produced the stance ratings, so it owns the provenance.
-        enriched["enriched_by"] = {
-            "model_id": provider.model,
-            "prompt_version": PROMPT_VERSION,
-            "environment": _environment(),
-        }
+        if added:
+            # This run produced stance ratings, so it owns the provenance.
+            enriched["enriched_by"] = {
+                "model_id": provider.model,
+                "prompt_version": PROMPT_VERSION,
+                "environment": _environment(),
+            }
         EnrichedEventSchema.model_validate(enriched)
         enriched_path.write_text(
             dump_yaml(enriched),
             encoding="utf-8",
         )
+        if failed:
+            print(f"  ! Unusable stance output for {enriched_path.name}")
+            return "error"
+        if not added:
+            print(f"  - No quotable stance in {enriched_path.name}")
+            return "empty"
         summary = "  ".join(f"{k}/{t}:{v['score']:+d}" for k, topics_ in stances.items() for t, v in topics_.items())
         print(f"  + [{data.get('source_name')}] {data.get('date')} {summary}")
         return "ok"
@@ -1037,9 +1087,8 @@ def main() -> None:
             f"\nStance backfill complete: {counts['ok']} ok, {counts['empty']} nothing to rate, {counts['error']} failed"
         )
         # Only real failures are failures. An event the model finds no quotable
-        # stance in is the documented outcome of prompt version "8", and it stays
-        # pending forever, so counting it here would trip the daily healthcheck
-        # every run from now on.
+        # stance in is the documented outcome of prompt version "8", so it must
+        # not trip the daily healthcheck.
         if counts["error"]:
             sys.exit(1)
         return
