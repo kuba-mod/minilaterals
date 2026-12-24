@@ -1,0 +1,26 @@
+actors:
+- LV
+issue_areas:
+- defence
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: true
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Latvian Embassy in Japan
+  - Investment and Development Agency of Latvia (LIAA) representation in Japan
+  topics:
+  - defence
+  location: Tokyo, Japan
+  position: Latvia is promoting its drone and new technology sector to Japanese partners.
+  positions:
+    defence: Latvia is showcasing its drone technology and innovation sector to foster
+      cooperation with Japan.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

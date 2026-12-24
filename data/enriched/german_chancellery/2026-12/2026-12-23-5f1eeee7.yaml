@@ -1,0 +1,40 @@
+actors:
+- DE
+issue_areas:
+- energy
+- green_transition
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Bundesregierung
+  - Bundestag
+  - Bundesrat
+  topics:
+  - energy
+  - green_transition
+  location: null
+  position: Germany is implementing a legislative package to modernize its energy
+    policy, focusing on market-based investment frameworks and optimized grid connection
+    to ensure security of supply and lower costs.
+  positions:
+    energy: Germany is reforming grid connection procedures from 'first come, first
+      served' to 'first ready, first served' and introducing spatial steering to reduce
+      redispatch costs and stabilize the network.
+    green_transition: Germany aims to generate 80 percent of its electricity from
+      renewable sources by 2030, shifting the EEG towards a market-based investment
+      framework with a stronger emphasis on cost-effective open-space solar plants.
+  stances:
+    weimar:
+      green_transition:
+        score: 2
+        evidence: So sollen bis zum Jahr 2030 80 Prozent des verbrauchten Stroms aus
+          erneuerbaren Energien gewonnen werden.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

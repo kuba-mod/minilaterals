@@ -49,7 +49,7 @@ extracted:
       iran:
         score: 1
         evidence: Dieser Konflikt lässt sich nicht militärisch lösen. Er muss diplomatisch
-          gelöst werden, er muss durch Gespräche gelöst werden
+          gelöst werden, er muss durch Gespräche gelöst werden.
 enriched_by:
   model_id: gemma4:latest
   prompt_version: '9'

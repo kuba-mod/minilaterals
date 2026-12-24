@@ -1,0 +1,28 @@
+actors:
+- UK
+issue_areas:
+- rule_of_law
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Ambassador Kate Foster
+  - UK Deputy Permanent Representative to the UN
+  topics:
+  - rule_of_law
+  location: New York, USA
+  position: The United Kingdom supports the continuation of the International Residual
+    Mechanism for Criminal Tribunals to maintain its legacy as a cornerstone of international
+    justice.
+  positions:
+    rule_of_law: The United Kingdom advocates for the maintenance of the IRMCT to
+      ensure international justice and the rule of law are upheld.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

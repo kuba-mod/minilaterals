@@ -1,0 +1,36 @@
+actors:
+- FR
+- US
+issue_areas:
+- ukraine
+- energy
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants: []
+  topics:
+  - ukraine
+  - energy
+  location: null
+  position: France strongly condemns Russian missile and drone strikes on Ukraine
+    and reaffirms its resolute support for Ukraine until a just and lasting peace
+    is established.
+  positions:
+    ukraine: France condemns Russia's deliberate targeting of civilians and its lack
+      of good faith in negotiations, pledging continued support for Ukraine.
+    energy: France condemns Russian strikes on energy infrastructure that caused power
+      and water disruptions for the civilian population during winter.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: stands resolutely by Ukraine’s side and remains determined to support
+          it, with all its partners, until the establishment of a just, lasting peace
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

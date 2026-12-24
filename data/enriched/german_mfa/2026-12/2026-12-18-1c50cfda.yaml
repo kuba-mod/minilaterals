@@ -44,8 +44,8 @@ extracted:
     weimar:
       ukraine:
         score: 1
-        evidence: bekräftigten, wie wichtig die Herbeiführung eines gerechten und
-          dauerhaften Friedens in der Ukraine ist
+        evidence: Die Minister bekräftigten, wie wichtig die Herbeiführung eines gerechten
+          und dauerhaften Friedens in der Ukraine ist
     e3:
       defence:
         score: 1
@@ -53,6 +53,10 @@ extracted:
           (R4) sowie Frankreichs, Deutschlands, Italiens und des Vereinigten Königreichs
           (E4) kamen heute in Berlin zum zweiten Mal seit ihrem Treffen in Istanbul
           am 23. Oktober 2026 zusammen
+      iran:
+        score: 0
+        evidence: bekräftigten ihre Unterstützung der laufenden diplomatischen Bemühungen
+          um die Verhinderung einer weiteren Eskalation in der Golfregion
 enriched_by:
   model_id: gemma4:latest
   prompt_version: '9'

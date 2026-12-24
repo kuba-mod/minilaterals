@@ -32,8 +32,14 @@ extracted:
     weimar:
       ukraine:
         score: 1
-        evidence: die Gespräche im Schwerpunkt das Thema der Sicherheit der Ukraine
-          und auch des Kriegsendes behandelt haben
+        evidence: Die Gespräche im Schwerpunkt das Thema der Sicherheit der Ukraine
+          und auch des Kriegsendes behandelt haben.
+      defence:
+        score: 1
+        evidence: Im Jahr 2025 haben sich 134 Polizistinnen und Polizisten in Missionen
+          der Europäischen Union und der Vereinten Nationen in Armenien, Georgien,
+          Irak, Kosovo, Moldau, den palästinensischen Gebieten, Somalia, Südsudan,
+          der Ukraine und Zypern engagiert.
     e3:
       defence:
         score: 0

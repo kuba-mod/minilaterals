@@ -1,0 +1,34 @@
+actors:
+- DE
+issue_areas:
+- green_transition
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Bundeskabinett
+  - Deutscher Bundestag
+  - Bundesrat
+  - Bundesregierung
+  topics:
+  - green_transition
+  location: null
+  position: Germany is implementing a law to replace paper receipts with digital ones
+    to reduce bureaucracy, protect the environment, and combat tax evasion.
+  positions:
+    green_transition: Germany aims to protect the environment by phasing out printed
+      receipts in favor of digital alternatives.
+  stances:
+    weimar:
+      green_transition:
+        score: 1
+        evidence: Der Verzicht auf unzählige gedruckter Belege dient auch dem Schutz
+          der Umwelt.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions
