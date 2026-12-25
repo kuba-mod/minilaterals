@@ -1,0 +1,42 @@
+actors:
+- DE
+- FR
+- PL
+- UK
+- US
+issue_areas:
+- ukraine
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: joint_statement
+  participants:
+  - President of the French Republic
+  - Federal Chancellor of Germany
+  - President of the Council of Ministers of the Italian Republic
+  - Prime Minister of Poland
+  - Prime Minister of the United Kingdom
+  - President of the European Council
+  - President of the European Commission
+  topics:
+  - ukraine
+  location: null
+  position: France, alongside other European leaders, supports the proposed holiday
+    ceasefires in Ukraine and calls for a total, continuous ceasefire from December
+    24 to January 8 to move toward a just and lasting peace.
+  positions:
+    ukraine: France calls for a total and continuous ceasefire across land, air, and
+      sea from December 24 to January 8 and expresses readiness to negotiate with
+      the US, Ukraine, and Russia to establish a durable peace.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: Nous réaffirmons notre solidarité et notre soutien au peuple ukrainien.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

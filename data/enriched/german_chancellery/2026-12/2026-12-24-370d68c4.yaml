@@ -1,0 +1,43 @@
+actors:
+- DE
+- FR
+- PL
+- UK
+- US
+issue_areas:
+- ukraine
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: joint_statement
+  participants:
+  - President of the French Republic
+  - Federal Chancellor of Germany
+  - President of the Council of Ministers of the Italian Republic
+  - Prime Minister of Poland
+  - Prime Minister of the United Kingdom
+  - President of the European Council
+  - President of the European Commission
+  topics:
+  - ukraine
+  location: null
+  position: Germany, as part of a joint group, welcomes the proposed holiday ceasefires
+    in Ukraine and calls for a full, continuous ceasefire from December 24th to January
+    8th to pave the way for a lasting peace.
+  positions:
+    ukraine: Germany supports the establishment of a comprehensive ceasefire across
+      land, air, and sea, emphasizes the need for monitoring mechanisms, and expresses
+      readiness to participate in negotiations with the US, Ukraine, and Russia.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: Wir bekräftigen unsere Solidarität und unsere Unterstützung für
+          das ukrainische Volk.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

@@ -46,11 +46,9 @@ extracted:
   stances:
     weimar:
       ukraine:
-        score: 2
-        evidence: Discussions focused on strengthening financial and military support
-          to Ukraine, particularly in terms of air defense; energy resilience, to
-          help it get through the coming winter; stepping up the pressure on Russia’s
-          war economy
+        score: 1
+        evidence: reaffirm their unwavering support to Ukraine, its sovereignty and
+          territorial integrity
     e3:
       defence:
         score: 2
