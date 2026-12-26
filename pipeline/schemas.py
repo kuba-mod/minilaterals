@@ -73,6 +73,17 @@ class EnrichedBySchema(BaseModel):
     environment: str  # "local" | "github_actions"
 
 
+class StancesDeclinedSchema(BaseModel):
+    """Topics the model was asked to rate and found no quotable stance on, per
+    grouping. Not a neutral rating: it only stops the backfill asking again until
+    the prompt changes."""
+
+    model_config = ConfigDict(extra="forbid")
+
+    prompt_version: str
+    topics: dict[str, list[str]]
+
+
 class EnrichedEventSchema(BaseModel):
     """data/enriched/{source}/{YYYY-MM}/{date}-{hash8}.yaml — written by Event.save_enriched().
 
@@ -93,6 +104,7 @@ class EnrichedEventSchema(BaseModel):
     baltic_relevant: bool = False
     aukus_relevant: bool = False
     extracted: ExtractedSchema | None = None
+    stances_declined: StancesDeclinedSchema | None = None
     # Optional so sidecars written before provenance tracking still validate;
     # new/backfilled sidecars always carry it.
     enriched_by: EnrichedBySchema | None = None

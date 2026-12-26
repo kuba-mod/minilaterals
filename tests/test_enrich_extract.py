@@ -262,3 +262,81 @@ def test_backfill_stances_reports_missing_raw_event_as_error(data_tree):
     )
 
     assert enrich._backfill_stances(FakeProvider([]), enriched_path) == "error"
+
+
+def _write_sidecar(enriched_dir, events_dir, raw, topics, stances=None, **extra):
+    path = enriched_dir / raw.relative_to(events_dir)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    sidecar = {
+        "actors": ["DE"],
+        "issue_areas": topics,
+        "weimar_relevant": True,
+        "extracted": {
+            "topics": topics,
+            "position": "x",
+            "positions": {t: "x" for t in topics},
+            "stances": stances or {},
+        },
+        **extra,
+    }
+    path.write_text(yaml.dump(sidecar, allow_unicode=True, sort_keys=False), encoding="utf-8")
+    return path
+
+
+def test_declined_topic_is_not_asked_again_until_the_prompt_changes(data_tree, monkeypatch):
+    """The daily backfill re-asked every declined event forever, which cost ten
+    times what labelling the day's new events did."""
+    events_dir, enriched_dir = data_tree
+    raw = _write_raw(events_dir)
+    path = _write_sidecar(enriched_dir, events_dir, raw, ["ukraine"])
+    assert enrich._find_stance_pending() == [path]
+
+    assert enrich._backfill_stances(FakeProvider(["{}"]), path) == "empty"
+    assert enrich._find_stance_pending() == []
+    # Unrated, not neutral: the refusal is never stored as a rating.
+    assert yaml.safe_load(path.read_text(encoding="utf-8"))["extracted"]["stances"] == {}
+    # Still reachable by the targeted --reextract --stance-pending repair.
+    assert enrich._find_stance_pending_raw() == [raw]
+
+    monkeypatch.setattr(enrich, "PROMPT_VERSION", "next")
+    assert enrich._find_stance_pending() == [path]
+
+
+def test_extract_records_declined_topics_so_backfill_skips_them(data_tree):
+    events_dir, _ = data_tree
+    raw = _write_raw(events_dir)
+    extraction = json.dumps(
+        {
+            "event_type": "statement",
+            "actors": ["DE"],
+            "topics": ["ukraine"],
+            "position": "x",
+            "positions_by_topic": {"ukraine": {"position": "x"}},
+        }
+    )
+    assert enrich._extract(FakeProvider([extraction, "{}"]), raw) is True
+    assert enrich._find_stance_pending() == []
+
+
+def test_unusable_stance_output_stays_pending(data_tree):
+    events_dir, enriched_dir = data_tree
+    raw = _write_raw(events_dir)
+    path = _write_sidecar(enriched_dir, events_dir, raw, ["ukraine"])
+    assert enrich._backfill_stances(FakeProvider(["not json", "not json"]), path) == "error"
+    assert enrich._find_stance_pending() == [path]
+
+
+def test_backfill_asks_only_about_unrated_topics(data_tree):
+    """A published rating must not be re-rolled because a sibling topic is unrated."""
+    events_dir, enriched_dir = data_tree
+    raw = _write_raw(events_dir)
+    rated = {"weimar": {"ukraine": {"score": 2, "evidence": "original"}}}
+    by = {"model_id": "old-model", "prompt_version": "4", "environment": "local"}
+    path = _write_sidecar(enriched_dir, events_dir, raw, ["ukraine", "defence"], rated, enriched_by=by)
+    # The model volunteers a different ukraine score; it was not asked for one.
+    response = json.dumps({"ukraine": {"stance": -1, "evidence": "changed"}})
+    assert enrich._backfill_stances(FakeProvider([response]), path) == "empty"
+    updated = yaml.safe_load(path.read_text(encoding="utf-8"))
+    assert updated["extracted"]["stances"] == rated
+    assert updated["enriched_by"] == by
+    assert updated["stances_declined"]["topics"] == {"weimar": ["defence"]}
