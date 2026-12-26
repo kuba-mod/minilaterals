@@ -48,8 +48,8 @@ extracted:
     e3:
       iran:
         score: 1
-        evidence: Dieser Konflikt muss diplomatisch gelöst werden, er muss durch Gespräche
-          gelöst werden.
+        evidence: Dieser Konflikt lässt sich nicht militärisch lösen. Er muss diplomatisch
+          gelöst werden, er muss durch Gespräche gelöst werden.
 enriched_by:
   model_id: gemma4:latest
   prompt_version: '9'

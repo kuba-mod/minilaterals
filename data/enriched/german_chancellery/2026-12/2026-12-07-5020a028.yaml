@@ -43,11 +43,13 @@ extracted:
     weimar:
       ukraine:
         score: 1
-        evidence: Deutschland ist Unterstützer der Ukraine, Partner der Ukraine.
+        evidence: Alle Seiten teilen das Ziel, einen gerechten und dauerhaften Frieden
+          für die Ukraine herzustellen.
       hybrid:
         score: 1
-        evidence: Die hybride Bedrohung, die von Russland ausgeht, unter anderem als
-          Schattenfront bezeichnet.
+        evidence: Die Sicherheitsbehörden hier immer mehr Aktivitäten sehen. Wir haben
+          den versuchten Drohnenangriff in Leipzig. Wir haben unterschiedliche Versuche,
+          die Gesellschaft hier in Deutschland zu spalten.
     e3:
       defence:
         score: 2

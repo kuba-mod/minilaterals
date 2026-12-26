@@ -37,6 +37,12 @@ extracted:
         evidence: Auch auf europäischer Ebene ist es natürlich wichtig, solche Reaktionszentren
           und Räume zu schaffen. Auch dafür, dass es auch auf der europäischen Ebene
           weiterhin verbessert wird, setzen wir uns natürlich ein.
+    e3:
+      defence:
+        score: 0
+        evidence: Wir haben ja auch im Rahmen der Attribuierung des versuchten Anschlags
+          am Leipziger Flughafen auf das weitere Feld der hybriden Attacken in diesem
+          Zusammenhang hingewiesen
 enriched_by:
   model_id: gemma4:latest
   prompt_version: '9'
