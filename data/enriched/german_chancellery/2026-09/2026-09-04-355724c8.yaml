@@ -36,9 +36,9 @@ extracted:
   stances:
     weimar:
       hybrid:
-        score: 1
-        evidence: Sie erschwere so, „weitere hybride Maßnahmen in Deutschland und
-          Europa durchzuführen“
+        score: 2
+        evidence: kündigten sie Maßnahmen an, mit denen die Bundesregierung auf den
+          Angriff reagiert
       ukraine:
         score: 1
         evidence: die Bundesregierung setze die Stärkung der deutschen Verteidigungsfähigkeit
