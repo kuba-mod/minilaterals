@@ -1,0 +1,44 @@
+actors:
+- PL
+issue_areas:
+- ukraine
+- defence
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: true
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants: []
+  topics:
+  - ukraine
+  - defence
+  location: null
+  position: Poland condemns Russian aggression and calls for the strengthening of
+    NATO's eastern flank and continued support for Ukraine.
+  positions:
+    ukraine: Poland will continue to support Ukraine in defending its freedom, sovereignty,
+      and territorial integrity.
+    defence: Poland emphasizes the importance of strengthening the defense of NATO's
+      eastern flank through initiatives such as the Eastern Flank Deterrence Initiative
+      and Eastern Flank Watch.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: Polska będzie nadal wspierać Ukrainę w obronie jej wolności, suwerenności
+          i integralności terytorialnej
+      defence:
+        score: 1
+        evidence: Tym ważniejsze jest dalsze wzmacnianie obrony państw wschodniej
+          flanki NATO
+    visegrad:
+      defence:
+        score: 1
+        evidence: Tym ważniejsze jest dalsze wzmacnianie obrony państw wschodniej
+          flanki NATO
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

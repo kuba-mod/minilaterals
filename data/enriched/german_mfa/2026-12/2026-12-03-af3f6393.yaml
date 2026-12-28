@@ -29,7 +29,7 @@ extracted:
       ukraine:
         score: 1
         evidence: Unsere Unterstützung für die Ukraine ist und bleibt ungebrochen
-          — politisch, finanziell und militärisch.
+          – politisch, finanziell und militärisch.
 enriched_by:
   model_id: gemma4:latest
   prompt_version: '9'

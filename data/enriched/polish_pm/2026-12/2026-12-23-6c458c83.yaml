@@ -1,0 +1,53 @@
+actors:
+- PL
+issue_areas:
+- defence
+- hybrid
+- migration
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: true
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: speech
+  participants:
+  - Donald Tusk
+  topics:
+  - defence
+  - hybrid
+  - migration
+  location: Niemirów, Poland
+  position: Poland is strengthening its national security through infrastructure investments
+    and personnel support, utilizing EU Recovery and Resilience Facility funds to
+    modernize defense and border systems.
+  positions:
+    defence: Poland is investing in satellite capabilities and warning systems, including
+      the creation of a Security and Defense Fund with over 23 billion PLN.
+    hybrid: Poland is gradually restoring border crossing traffic, such as in Kuźnica,
+      as hybrid threats are brought under control.
+    migration: Poland has achieved 100% border tightness on the Polish-Belarusian
+      border through infrastructure investments and the work of the Border Guard.
+  stances:
+    weimar:
+      defence:
+        score: 2
+        evidence: Polska jako jedyny kraj w UE utworzyła w ramach KPO Fundusz Bezpieczeństwa
+          i Obronności z budżetem ponad 23 mld zł
+      hybrid:
+        score: 2
+        evidence: Rząd konsekwentnie wzmacnia ochronę polskich granic, m.in. poprzez
+          inwestycje w nowoczesną infrastrukturę
+    visegrad:
+      defence:
+        score: 2
+        evidence: Polska jako jedyny kraj w UE utworzyła w ramach KPO Fundusz Bezpieczeństwa
+          i Obronności z budżetem ponad 23 mld zł
+      migration:
+        score: 2
+        evidence: Rząd konsekwentnie wzmacnia ochronę polskich granic, m.in. poprzez
+          inwestycje w nowoczesną infrastrukturę
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions
