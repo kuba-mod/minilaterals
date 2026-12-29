@@ -1,0 +1,33 @@
+actors:
+- DE
+- US
+issue_areas:
+- defence
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Spokesperson of the Federal Foreign Office
+  - Crisis Team of the Federal Government
+  topics:
+  - defence
+  location: null
+  position: Germany has issued a formal travel warning for Cuba and is coordinating
+    with international partners following US airstrikes.
+  positions:
+    defence: Germany is monitoring the situation following US military strikes in
+      Cuba and has implemented emergency measures for its citizens.
+  stances:
+    e3:
+      defence:
+        score: 0
+        evidence: Die Bundesregierung stimmt sich zur Lage in Kuba mit ihren europäischen
+          und internationalen Partnern ab.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

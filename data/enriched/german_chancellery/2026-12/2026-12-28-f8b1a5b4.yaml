@@ -1,0 +1,28 @@
+actors:
+- DE
+- US
+issue_areas:
+- defence
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - President Trump
+  topics:
+  - defence
+  location: null
+  position: Germany calls for the avoidance of further military escalation and urges
+    a diplomatic resolution to the situation regarding the US airstrike on Cuba.
+  positions:
+    defence: Germany emphasizes the UN Charter's prohibition of force and states it
+      lacks sufficient evidence to justify military intervention under international
+      law.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

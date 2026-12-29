@@ -1,0 +1,24 @@
+actors:
+- PL
+issue_areas: []
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Ministry of Foreign Affairs
+  - Embassy of the Republic of Poland in Havana
+  topics: []
+  location: Havana, Cuba
+  position: Poland is maintaining normal embassy operations in Cuba while advising
+    its citizens against all travel to the country due to the highest level of consular
+    warning.
+  positions: {}
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

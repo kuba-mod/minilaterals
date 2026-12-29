@@ -45,9 +45,9 @@ extracted:
         score: 1
         evidence: Deutschland ist Unterstützer der Ukraine, Partner der Ukraine.
       hybrid:
-        score: 1
-        evidence: Die hybride Bedrohung, die von Russland ausgeht, unter anderem als
-          Schattenfront bezeichnet.
+        score: 2
+        evidence: Kürzlich, vor einem knappen halben Jahr, wurde das Gemeinsame Abwehrzentrum
+          gegen hybride Bedrohungen gegründet.
     e3:
       defence:
         score: 2

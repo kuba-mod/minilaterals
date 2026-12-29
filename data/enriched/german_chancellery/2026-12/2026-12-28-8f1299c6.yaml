@@ -1,0 +1,36 @@
+actors:
+- DE
+issue_areas:
+- hybrid
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Prof. Dr. Peter Heßelmann
+  - Kulturstaatsminister Weimer
+  topics:
+  - hybrid
+  location: null
+  position: Germany has launched a new annual award for the 'Literary Word of the
+    Year' to strengthen the perception of literature and provide intellectual stimuli
+    for contemporary debates, starting with the 17th-century term 'Gauckeltasche'.
+  positions:
+    hybrid: Germany uses the literary term 'Gauckeltasche' to highlight the timeless
+      nature of deception and the need for critical thinking in the modern era of
+      fake news, deepfakes, and troll factories.
+  stances:
+    weimar:
+      hybrid:
+        score: 1
+        evidence: Die Wahl der Jury der Grimmelshausen-Gesellschaft fiel auf ein Wort
+          aus dem 17. Jahrhundert, das von Täuschung und Blendwerk erzählt und daher
+          für die heutige Zeit der Fake News, Deepfakes und Troll-Fabriken große Aktualität
+          entwickelt.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

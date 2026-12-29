@@ -1,0 +1,34 @@
+actors:
+- FR
+- US
+issue_areas:
+- iran
+weimar_relevant: false
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Jean-Noël Barrot, Minister for Europe and Foreign Affairs
+  - Ishaq Dar, Deputy Prime Minister and Minister for Foreign Affairs of Pakistan
+  topics:
+  - iran
+  location: Berlin, Germany
+  position: France reaffirmed its commitment to combating terrorism and advocated
+    for a diplomatic resolution to threats emanating from Iran.
+  positions:
+    iran: France emphasized the need for a diplomatic solution to resolve Iran's nuclear,
+      ballistic, and regional threats.
+  stances:
+    e3:
+      iran:
+        score: 1
+        evidence: recalled the need to guarantee a diplomatic solution that allows
+          a lasting resolution to the threats emanating from Iran on the nuclear,
+          ballistic and regional fronts
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

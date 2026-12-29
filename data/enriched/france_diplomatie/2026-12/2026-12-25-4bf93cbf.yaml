@@ -1,0 +1,41 @@
+actors:
+- FR
+issue_areas:
+- ukraine
+- defence
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants: []
+  topics:
+  - ukraine
+  - defence
+  location: null
+  position: France condemns the violation of Finnish airspace and reaffirms its commitment
+    to European security and support for Ukraine.
+  positions:
+    ukraine: France will increase its support for Ukrainian independence and sovereignty
+      and pressure Russia to end its war effort.
+    defence: France reaffirms its full commitment to European security and collective
+      defense within the NATO framework.
+  stances:
+    weimar:
+      ukraine:
+        score: 1
+        evidence: France will continue to increase its support for Ukraine
+      defence:
+        score: 1
+        evidence: reaffirming its full commitment and contribution to European security
+    e3:
+      defence:
+        score: 1
+        evidence: France stands with its partners in reaffirming its full commitment
+          and contribution to European security
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions
