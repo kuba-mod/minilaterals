@@ -1,0 +1,36 @@
+actors:
+- DE
+issue_areas:
+- green_transition
+- energy
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants: []
+  topics:
+  - green_transition
+  - energy
+  location: null
+  position: Germany has fully utilized 30.3 billion euros in non-repayable grants
+    from the NextGenerationEU fund to strengthen economic resilience and advance digital
+    and ecological transformation.
+  positions:
+    green_transition: Germany is investing NextGenerationEU funds into climate protection,
+      energy-efficient building renovation, and the ecological transition.
+    energy: Germany is utilizing EU recovery funds to invest in innovative energy
+      technologies such as hydrogen.
+  stances:
+    weimar:
+      green_transition:
+        score: 2
+        evidence: Die Gelder fließen insbesondere in [...] den Klimaschutz, die energetische
+          Gebäudesanierung sowie in Bildung, Forschung und innovative Technologien
+          wie Wasserstoff und Mikroelektronik.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

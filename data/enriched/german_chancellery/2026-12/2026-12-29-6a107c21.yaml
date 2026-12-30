@@ -1,0 +1,39 @@
+actors:
+- DE
+issue_areas:
+- enlargement
+- rule_of_law
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants: []
+  topics:
+  - enlargement
+  - rule_of_law
+  location: null
+  position: Germany celebrates the 20th anniversary of Bulgaria and Romania's EU membership,
+    highlighting their successful integration and the ongoing process of Eastern enlargement.
+  positions:
+    enlargement: Germany views the integration of Bulgaria and Romania as a success
+      for European unity and supports the continued enlargement process for current
+      candidate states.
+    rule_of_law: Germany acknowledges the comprehensive judicial reforms undertaken
+      by Romania to meet European standards.
+  stances:
+    weimar:
+      enlargement:
+        score: 1
+        evidence: Aktuell gibt es neun Beitrittskandidaten der EU (Albanien, Bosnien-Herzegowina,
+          Georgien, Republik Moldau, Montenegro, Nordmazedonien, Serbien, Türkei und
+          die Ukraine)
+      rule_of_law:
+        score: 1
+        evidence: Rumänien hat umfassende Justizreformen begonnen
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

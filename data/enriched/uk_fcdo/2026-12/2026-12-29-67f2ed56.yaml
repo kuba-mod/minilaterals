@@ -1,0 +1,25 @@
+actors:
+- UK
+issue_areas:
+- rule_of_law
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Ambassador Sarah MacIntosh
+  topics:
+  - rule_of_law
+  location: null
+  position: The United Kingdom expresses concern regarding developments in Cuba.
+  positions:
+    rule_of_law: The United Kingdom is concerned by developments in Cuba, specifically
+      regarding the rule of law.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

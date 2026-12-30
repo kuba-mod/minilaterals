@@ -1,0 +1,36 @@
+actors:
+- DE
+issue_areas:
+- green_transition
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Federal Government
+  - Cabinet
+  - Bundestag
+  - Bundesrat
+  topics:
+  - green_transition
+  location: null
+  position: Germany has enacted an amendment to the Electric Mobility Act to expand
+    and extend incentives for electric vehicles, including buses and heavy commercial
+    vehicles, to support the transition to climate-friendly mobility.
+  positions:
+    green_transition: Germany is expanding the legal framework for local authorities
+      to grant benefits to electric vehicle users, such as free resident parking and
+      bus lane access, to achieve climate goals and improve air quality.
+  stances:
+    weimar:
+      green_transition:
+        score: 2
+        evidence: Die Bundesregierung will die Nutzung von E -Fahrzeugen nun noch
+          attraktiver machen und so den Umstieg auf klimafreundliche Mobilität unterstützen.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

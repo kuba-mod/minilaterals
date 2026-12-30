@@ -1,0 +1,27 @@
+actors:
+- EE
+issue_areas:
+- ukraine
+weimar_relevant: false
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: meeting
+  participants:
+  - Margus Tsahkna
+  - Andrii Sybiha
+  topics:
+  - ukraine
+  location: null
+  position: Estonia discussed ongoing Russian attacks, a holiday ceasefire, and preparations
+    for the Ukraine recovery conference in Tallinn with Ukraine.
+  positions:
+    ukraine: Estonia supports Ukraine and is preparing to host the Ukraine recovery
+      conference in Tallinn.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

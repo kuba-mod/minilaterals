@@ -33,15 +33,14 @@ extracted:
   stances:
     weimar:
       hybrid:
-        score: 1
+        score: 2
         evidence: Będziemy wzmacniać własną odporność, rozwijać współpracę z sojusznikami
           i konsekwentnie działać na rzecz tego, aby wrogie działania w cyberprzestrzeni
           spotykały się ze zdecydowaną odpowiedzią społeczności międzynarodowej.
     visegrad:
       defence:
         score: 1
-        evidence: Polska będzie nadal współpracować z sojusznikami z NATO i partnerami
-          międzynarodowymi w celu ujawniania i neutralizowania wspólnych zagrożeń.
+        evidence: Będziemy wzmacniać własną odporność, rozwijać współpracę z sojusznikami
 enriched_by:
   model_id: gemma4:latest
   prompt_version: '9'

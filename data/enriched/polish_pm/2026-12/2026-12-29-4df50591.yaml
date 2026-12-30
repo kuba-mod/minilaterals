@@ -1,0 +1,49 @@
+actors:
+- PL
+- US
+issue_areas:
+- defence
+- hybrid
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: true
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - President of Poland
+  - President Stubb
+  - Vladimir Putin
+  - Donald Trump
+  topics:
+  - defence
+  - hybrid
+  location: null
+  position: Poland asserts that a Russian combat drone crashed on its territory and
+    emphasizes the need for a permanent US military base to ensure regional security
+    against Russian aggression.
+  positions:
+    defence: Poland seeks the establishment of a permanent US military base and is
+      modernizing its own armed forces to protect the region from Russian aggression.
+    hybrid: Poland confirms that a Russian Geran-5K Pelargonia combat drone crashed
+      in Miętkie-Kolonia and views Russia's denial as an attempt to weaken NATO unity.
+  stances:
+    weimar:
+      defence:
+        score: 1
+        evidence: współpracę z państwami Unii Europejskiej i pozostałymi sojusznikami
+          NATO
+      hybrid:
+        score: 1
+        evidence: Odmienne traktowanie Polski i Finlandii przez Rosję może być elementem
+          szerszych działań Kremla, których celem jest osłabienie solidarności europejskiej
+          i jedności NATO
+    visegrad:
+      defence:
+        score: 2
+        evidence: Polska zabiega o utworzenie stałej bazy wojsk amerykańskich.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions
