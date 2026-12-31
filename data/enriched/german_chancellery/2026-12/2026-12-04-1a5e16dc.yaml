@@ -59,6 +59,11 @@ extracted:
         evidence: Das Land hat im Irankonflikt eine Vermittlerrolle eingenommen und
           engagiert sich gemeinsam mit Deutschland im sogenannten E4-R4-Format für
           die Freiheit der Seewege.
+      defence:
+        score: 0
+        evidence: Darüber hinaus werden sich Bund und Länder über Fragen der Energiepolitik,
+          über die Ergebnisse des Europäischen Rates sowie über die Stärkung der Verteidigungsfähigkeit
+          austauschen.
 enriched_by:
   model_id: gemma4:latest
   prompt_version: '9'

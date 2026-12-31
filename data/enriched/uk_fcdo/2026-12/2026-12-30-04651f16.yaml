@@ -1,0 +1,26 @@
+actors:
+- UK
+issue_areas:
+- defence
+weimar_relevant: false
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: true
+extracted:
+  event_type: statement
+  participants:
+  - Ed Miliband
+  topics:
+  - defence
+  location: null
+  position: The United Kingdom expresses concern regarding the Rapid Support Forces'
+    offensive into Sudan's Gedaref State from Ethiopian territory.
+  positions:
+    defence: The United Kingdom is concerned by the military offensive conducted by
+      the Rapid Support Forces from Ethiopian territory into Sudan.
+  stances: {}
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

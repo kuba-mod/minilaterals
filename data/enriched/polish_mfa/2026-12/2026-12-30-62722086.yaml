@@ -1,0 +1,102 @@
+actors:
+- DE
+- FR
+- PL
+- UK
+- US
+issue_areas:
+- ukraine
+- defence
+- hybrid
+- energy
+- indo_pacific
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: true
+baltic_relevant: false
+aukus_relevant: true
+extracted:
+  event_type: statement
+  participants:
+  - Radosław Sikorski
+  - Donald Tusk
+  - Emmanuel Macron
+  - Jean-Noël Barrotem
+  - Robert Kupiecki
+  - Ignacy Niemczycki
+  - Benjamin Haddadem
+  - Günther Krichbaum
+  - Karol Nawrocki
+  - Władysław Kosiniak-Kamysz
+  - Jakub Chmielewski
+  topics:
+  - ukraine
+  - defence
+  - hybrid
+  - energy
+  - indo_pacific
+  location: null
+  position: Poland is actively strengthening its international position through new
+    strategic planning, increased participation in global forums like the G20, and
+    deepening security treaties with European partners.
+  positions:
+    ukraine: Poland advocates for a peace agreement that respects Ukraine's sovereignty
+      and the security of NATO's eastern flank, while continuing to mobilize international
+      support.
+    defence: Poland is enhancing its security through the Treaty of Nancy with France,
+      the Treaty of Northolt with the UK, and joining the Integrated Anti-Ballistic
+      Missile Coalition.
+    hybrid: Poland joined the G7 Rapid Response Mechanism and signed a roadmap with
+      the UK to counter foreign information manipulation and interference.
+    energy: Poland is integrating energy cooperation into its strategic partnership
+      with France via the Treaty of Nancy.
+    indo_pacific: Poland is expanding its strategic partnership with India to address
+      security challenges in both Europe and the Indo-Pacific.
+  stances:
+    weimar:
+      ukraine:
+        score: 2
+        evidence: Polska uzyskała poparcie europejskich przywódców dla udziału w rozmowach
+          dotyczących zakończenia wojny w Ukrainie w ramach formatu E5, skupiającego
+          Polskę, Francję, Niemcy, Wielką Brytanię i Włochy
+      defence:
+        score: 2
+        evidence: Polska oficjalnie przystąpiła do europejskiej Koalicji Antybalistycznej
+          (Integrated Anti-Ballistic Missile Coalition – IABMC)
+      hybrid:
+        score: 2
+        evidence: Polska dołączyła do Mechanizmu Szybkiego Reagowania G7 (G7 Rapid
+          Response Mechanism – RRM), którego celem jest koordynacja działań państw
+          uczestniczących w identyfikowaniu i przeciwdziałaniu zagranicznym zagrożeniom
+          dla demokracji, w tym dezinformacji, manipulacjom informacyjnymi i innym
+          formom zagranicznej ingerencji
+    e3:
+      defence:
+        score: 2
+        evidence: premierzy Polski i Wielkiej Brytanii podpisali Traktat z Northolt,
+          otwierając nowy etap współpracy w dziedzinie bezpieczeństwa i obronności
+    visegrad:
+      defence:
+        score: 2
+        evidence: Traktat przewiduje m.in. zwiększenie interoperacyjności sił zbrojnych,
+          wspieranie przemysłów obronnych obu państw oraz rozwój wspólnych projektów
+          badawczych i technologicznych
+      energy:
+        score: 1
+        evidence: Ważnymi tematami rozmów były rozwój współpracy gospodarczej, bezpieczeństwo
+          energetyczne, dostęp do surowców krytycznych
+    aukus:
+      defence:
+        score: 1
+        evidence: Pogłębiona współpraca obronna obejmuje również cyberbezpieczeństwo,
+          technologie podwójnego zastosowania, sztuczną inteligencję i technologie
+          kosmiczne
+      indo_pacific:
+        score: 1
+        evidence: rozmawiał o realizacji polsko-indyjskiego partnerstwa strategicznego,
+          współpracy handlowej, inwestycyjnej, technologicznej i obronnej oraz bezpieczeństwie
+          Europy i Indo-Pacyfiku
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

@@ -1,0 +1,33 @@
+actors:
+- DE
+issue_areas:
+- green_transition
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants: []
+  topics:
+  - green_transition
+  location: null
+  position: Germany is implementing the EU Deforestation Regulation (EUDR) to ensure
+    that only deforestation-free and legally produced agricultural commodities are
+    sold or exported within the EU.
+  positions:
+    green_transition: Germany is enforcing corporate due diligence for seven specific
+      raw materials to combat global deforestation and has pushed for bureaucratic
+      simplifications to reduce the burden on the economy.
+  stances:
+    weimar:
+      green_transition:
+        score: 2
+        evidence: Mit der Verordnung soll erreicht werden, dass nur noch „entwaldungsfrei“
+          hergestellte Waren in die EU gelangen und auch nur solche aus der EU exportiert
+          werden dürfen.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions
