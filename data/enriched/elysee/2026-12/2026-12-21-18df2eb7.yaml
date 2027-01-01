@@ -1,0 +1,48 @@
+actors:
+- FR
+- US
+issue_areas:
+- defence
+- iran
+weimar_relevant: true
+e3_relevant: true
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: speech
+  participants:
+  - President of the French Republic
+  - Joseph Aoun
+  - Nawaf Salam
+  - Nabih Berri
+  - Jean-Noël Barrot
+  - Yaïr Lapid
+  topics:
+  - defence
+  - iran
+  location: South Lebanon, Lebanon
+  position: France supports the full sovereignty of Lebanon, the implementation of
+    Resolution 1701, and a coordinated transition from UNIFIL to the Lebanese Armed
+    Forces to ensure regional stability.
+  positions:
+    defence: France is committed to strengthening the Lebanese Armed Forces through
+      bilateral cooperation and a new EU security and defence mission to prevent a
+      security vacuum following UNIFIL's withdrawal.
+    iran: France seeks to avoid the regional impasse caused by the conflict between
+      Iran and the US/Israel by promoting stability and diplomatic negotiations.
+  stances:
+    weimar:
+      defence:
+        score: 0
+        evidence: par la place que vous occupez au sein de la réserve du commandement
+          de la force aux côtés de nos camarades finlandais
+    e3:
+      iran:
+        score: 0
+        evidence: Depuis le début du conflit qui oppose les États-Unis et Israël à
+          l'Iran, conflit que nous n'avons pas souhaité, nous avons tenu le même cap.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

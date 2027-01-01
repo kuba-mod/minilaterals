@@ -1,0 +1,39 @@
+actors:
+- DE
+issue_areas:
+- energy
+- green_transition
+weimar_relevant: true
+e3_relevant: false
+visegrad_relevant: false
+baltic_relevant: false
+aukus_relevant: false
+extracted:
+  event_type: statement
+  participants:
+  - Bundesregierung
+  - Bundestag
+  - Bundesrat
+  topics:
+  - energy
+  - green_transition
+  location: null
+  position: Germany has passed a law to implement the EU Energy Efficiency Directive
+    in a way that reduces bureaucracy for businesses while maintaining climate goals.
+  positions:
+    energy: Germany is reducing bureaucratic burdens for companies regarding energy
+      management and waste heat, and extending the deadline for data centers to use
+      100% renewable energy to 2030.
+    green_transition: Germany aims to increase overall energy efficiency and reach
+      climate goals by prioritizing energy efficiency in large investment decisions
+      and setting annual energy saving targets for public institutions.
+  stances:
+    weimar:
+      green_transition:
+        score: 1
+        evidence: Das Umsetzungsgesetz soll insgesamt die Energieeffizienz steigern
+          – und leistet damit einen wirksamen Beitrag zum Erreichen der Klimaschutzziele.
+enriched_by:
+  model_id: gemma4:latest
+  prompt_version: '9'
+  environment: github_actions

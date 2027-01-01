@@ -59,7 +59,9 @@ extracted:
           zagranicznej ingerencji i manipulacji informacją
       enlargement:
         score: 2
-        evidence: Jesteśmy wdzięczni za ofertę Polski dotyczącą podzielenia się know-how
+        evidence: poszerzenie sfery bezpieczeństwa, stabilności i dobrobytu poprzez
+          wspieranie krajów aspirujących do członkostwa w Unii Europejskiej, zarówno
+          z południowego, jak i wschodniego sąsiedztwa to geopolityczna konieczność
       rule_of_law:
         score: 1
         evidence: W zakresie praworządności, w walce z korupcją, w walce z przestępczością

@@ -39,13 +39,13 @@ extracted:
     weimar:
       green_transition:
         score: 1
-        evidence: détermination à atteindre pleinement les objectifs de l’Accord de
-          Paris
+        evidence: confirmé leur détermination à atteindre pleinement les objectifs
+          de l’Accord de Paris
       rule_of_law:
         score: 1
-        evidence: attachement commun aux principes de souveraineté et de défense des
-          valeurs que les deux pays ont en partage, dans un cadre respectueux des
-          droits de l’Homme et de l’État de droit
+        evidence: leur attachement commun aux principes de souveraineté et de défense
+          des valeurs que les deux pays ont en partage, dans un cadre respectueux
+          des droits de l’Homme et de l’État de droit
     e3:
       defence:
         score: 0

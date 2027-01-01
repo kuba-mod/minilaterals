@@ -60,9 +60,9 @@ extracted:
     baltic:
       hybrid:
         score: 1
-        evidence: les campagnes hybrides menées par la Russie et ses tentatives visant
-          à saper le soutien apporté à l’Ukraine ne feront que renforcer leur engagement
-          envers l’Ukraine et leur détermination
+        evidence: Ils soulignent que les campagnes hybrides menées par la Russie et
+          ses tentatives visant à saper le soutien apporté à l’Ukraine ne feront que
+          renforcer leur engagement envers l’Ukraine et leur détermination.
 enriched_by:
   model_id: gemma4:latest
   prompt_version: '9'
