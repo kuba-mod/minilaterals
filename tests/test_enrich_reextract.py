@@ -85,7 +85,7 @@ def test_nothing_stale_when_every_sidecar_is_current(tree, monkeypatch):
 def test_stance_pending_raw_maps_sidecars_to_raw_events(tree, monkeypatch):
     raw = tree("2026-05-01-aaaaaaaa", prompt_version="7")
     sidecar = enrich.ENRICHED_DIR / raw.relative_to(enrich.EVENTS_DIR)
-    monkeypatch.setattr(enrich, "_find_stance_pending", lambda: [sidecar])
+    monkeypatch.setattr(enrich, "_find_stance_pending", lambda **_: [sidecar])
     assert enrich._find_stance_pending_raw() == [raw]
 
 
@@ -95,19 +95,19 @@ def test_stance_pending_raw_ignores_prompt_version(tree, monkeypatch):
     monkeypatch.setattr(enrich, "PROMPT_VERSION", "9")
     raw = tree("2026-05-01-aaaaaaaa", prompt_version="9")
     sidecar = enrich.ENRICHED_DIR / raw.relative_to(enrich.EVENTS_DIR)
-    monkeypatch.setattr(enrich, "_find_stance_pending", lambda: [sidecar])
+    monkeypatch.setattr(enrich, "_find_stance_pending", lambda **_: [sidecar])
     assert enrich._find_stance_pending_raw() == [raw]
 
 
 def test_stance_pending_raw_skips_missing_raw_event(tree, monkeypatch):
     raw = tree("2026-05-01-aaaaaaaa", prompt_version="7", raw=False)
     sidecar = enrich.ENRICHED_DIR / raw.relative_to(enrich.EVENTS_DIR)
-    monkeypatch.setattr(enrich, "_find_stance_pending", lambda: [sidecar])
+    monkeypatch.setattr(enrich, "_find_stance_pending", lambda **_: [sidecar])
     assert enrich._find_stance_pending_raw() == []
 
 
 def test_stance_pending_raw_honours_limit(tree, monkeypatch):
     raws = [tree(f"2026-05-0{i}-aaaaaaa{i}", prompt_version="7") for i in (1, 2, 3)]
     sidecars = [enrich.ENRICHED_DIR / r.relative_to(enrich.EVENTS_DIR) for r in raws]
-    monkeypatch.setattr(enrich, "_find_stance_pending", lambda: sidecars)
+    monkeypatch.setattr(enrich, "_find_stance_pending", lambda **_: sidecars)
     assert enrich._find_stance_pending_raw(limit=2) == raws[:2]
