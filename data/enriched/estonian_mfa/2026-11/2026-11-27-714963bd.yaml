@@ -27,7 +27,8 @@ extracted:
     baltic:
       hybrid:
         score: 2
-        evidence: Eesti otsus sulgeda maismaapiir Venemaaga on vältimatu samm
+        evidence: Eesti otsus sulgeda maismaapiir Venemaaga on vältimatu samm kogu
+          Euroopa julgeoleku tugevdamisel
 enriched_by:
   model_id: gemma4:latest
   prompt_version: '9'
