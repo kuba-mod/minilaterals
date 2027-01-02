@@ -4,21 +4,20 @@
 
 {% block content %}
 
-<div class="section-head" style="margin-top:0">Methodology<span>How six official sources become a weekly read on whether Paris, Berlin and Warsaw are pulling in the same direction.</span></div>
+<div class="section-head" style="margin-top:0">Methodology<span>Where the statements come from, how they get scored, and where the scores can go wrong.</span></div>
 
 <p class="method-intro">
-  This tracker watches what the three governments <strong>actually say</strong> — not what
-  commentators say about them. Every week it reads the official statements of France, Germany
-  and Poland and checks, topic by topic, whether their positions line up. Here is how that works,
-  in five steps.
+  France, Germany and Poland often say they stand together. This site checks that against
+  <strong>what each government publishes</strong>. We collect their official statements, have a
+  language model rate each one, and put the results side by side every week. It takes five steps.
 </p>
 
 <div class="mdiagram">
   <div class="mstep">
     <div class="mnum">1</div>
     <div>
-      <div class="mt">Collect the source material</div>
-      <div class="md">Two official voices per country — the foreign ministry and the top executive office — read in German, French and Polish, straight from each institution's own newsroom rather than the thinner English pages.</div>
+      <div class="mt">Collect the statements</div>
+      <div class="md">We follow two offices in each country: the foreign ministry, and the office of the president, chancellor or prime minister. Statements come straight from their own websites, in French, German or Polish wherever we can get them.</div>
       <div class="mvis">
         <span class="mchip" style="color:{{ actor_colors.FR }};border-color:{{ actor_colors.FR }}44;background:{{ actor_colors.FR }}10"><span class="mdot" style="background:{{ actor_colors.FR }}"></span>France</span>
         <span class="mchip" style="color:{{ actor_colors.DE }};border-color:{{ actor_colors.DE }}44;background:{{ actor_colors.DE }}10"><span class="mdot" style="background:{{ actor_colors.DE }}"></span>Germany</span>
@@ -30,12 +29,12 @@
   <div class="mstep">
     <div class="mnum">2</div>
     <div>
-      <div class="mt">Read every item</div>
-      <div class="md">Each statement is read to work out whether it's relevant to the Weimar Triangle — which countries and which issues it touches, whether it explicitly invokes the three-way format — and, for relevant items, to draw out a one-sentence summary of the position it takes. Irrelevant items are set aside.</div>
+      <div class="mt">Sort out what matters</div>
+      <div class="md">A language model reads each statement and notes which countries and topics it covers, and whether it mentions the Weimar Triangle by name. It also sums up the government's position in one sentence. Anything unrelated to the topics we track is left out.</div>
       <div class="mvis">
         <span class="mchip" style="color:var(--ink-soft);border-color:var(--rule)">Countries involved</span>
         <span class="mchip" style="color:var(--ink-soft);border-color:var(--rule)">Issue areas</span>
-        <span class="mchip" style="color:var(--ink-soft);border-color:var(--rule)">Three-way signal</span>
+        <span class="mchip" style="color:var(--ink-soft);border-color:var(--rule)">Mentions the format</span>
         <span class="mchip" style="color:var(--ink-soft);border-color:var(--rule)">Position summary</span>
       </div>
     </div>
@@ -43,8 +42,8 @@
   <div class="mstep">
     <div class="mnum">3</div>
     <div>
-      <div class="mt">Score the stance</div>
-      <div class="md">Every relevant statement is rated from −2 to +2 against the goals the three governments jointly agreed in 2024 — the same way researchers hand-code party manifestos. Each score is backed by a direct quote.</div>
+      <div class="mt">Score the position</div>
+      <div class="md">For each topic we wrote down, in a sentence, what the three governments say they want to achieve together. The model rates how far a statement helps or hurts that goal, from −2 to +2, and has to quote the passage it based the score on.</div>
       <div class="mvis" style="gap:14px">
         <div class="mscale">
           <span style="background:var(--red)">−2</span>
@@ -53,15 +52,15 @@
           <span style="background:#6f8a4e">+1</span>
           <span style="background:var(--green)">+2</span>
         </div>
-        <span class="msnum">opposes ← → advances the goal</span>
+        <span class="msnum">opposes the goal ← → advances it</span>
       </div>
     </div>
   </div>
   <div class="mstep">
     <div class="mnum">4</div>
     <div>
-      <div class="mt">Compare &amp; label</div>
-      <div class="md">Statements on the same topic within a 7-day window are grouped, and the capitals' average scores are compared to see whether they converge or diverge.</div>
+      <div class="mt">Compare the capitals</div>
+      <div class="md">When at least two capitals speak on the same topic within a week of each other, we average the scores for each capital and see how far apart they are. That gap gives the topic its label.</div>
       <div class="mvis">
         <span class="mchip" style="color:var(--green);border-color:var(--green)55;background:var(--green-faint)"><span class="mdot" style="background:var(--green)"></span>Aligned</span>
         <span class="mchip" style="color:var(--amber);border-color:var(--amber)55;background:var(--amber-faint)"><span class="mdot" style="background:var(--amber)"></span>Mixed</span>
@@ -72,10 +71,10 @@
   <div class="mstep">
     <div class="mnum">5</div>
     <div>
-      <div class="mt">Explain it in plain English</div>
-      <div class="md">Each week, for clusters with enough positions to compare, the model writes a short note explaining what's actually driving the label — in the capitals' own policy terms, not just the score. It's commentary on the ratings above, not a separate source of evidence.</div>
+      <div class="mt">Add a short note</div>
+      <div class="md">With each weekly edition, the model also writes a sentence or two on what the capitals agree or disagree about. Read it as commentary. The statements and quotes underneath are the evidence.</div>
       <div class="mvis">
-        <span class="msnum">written once a week, not every day</span>
+        <span class="msnum">written once a week, with the new edition</span>
       </div>
     </div>
   </div>
@@ -83,129 +82,129 @@
 
 <div class="sources-prose" style="margin-top:8px">
 
-  <span class="label">What counts as relevant</span>
+  <span class="label">What gets included</span>
   <p>
-    Every source is a specific foreign ministry or executive office, so the source country always
-    counts — a Polish statement about Ukraine counts Poland even when the text never names it. On top
-    of that, each item is read to see which <em>other</em> Weimar Triangle countries it concerns, which tracked
-    issues it touches (Ukraine, defence, hybrid threats, enlargement, green transition, rule of law),
-    and whether it explicitly invokes the Weimar Triangle. An item is kept when it's from one of these
-    six ministries/offices and touches a tracked issue, when two or more of the three countries are
-    involved on a tracked issue, or when it names the trilateral format directly.
+    We track six topics: Ukraine, defence, hybrid threats, enlargement, green transition and rule
+    of law. If one of the six offices publishes something on any of them, it's in, even when it
+    doesn't mention the other two countries. A Polish statement on Ukraine tells you where Poland
+    stands whether or not it names Paris or Berlin. We also keep anything that mentions the Weimar
+    Triangle by name or involves all three countries, whatever the topic.
   </p>
 
-  <span class="label">Comparing positions</span>
+  <span class="label">Why we compare by week</span>
   <p>
-    The <a href="{{ base_path }}/">Recent</a> page groups relevant events into clusters where two or
-    more countries published on the same topic within the same week. This surfaces the moments where,
-    say, Germany and Poland both speak about Ukraine within days of each other — even without a joint
-    statement — so their positions can be compared side by side.
+    Joint statements are rare, and they are written to sound united. It's often more telling to see
+    what each capital says for itself. So the <a href="{{ base_path }}/">Recent</a> page looks for
+    topics where at least two of them spoke within a week of each other. If Berlin and Warsaw both
+    talk about Ukraine a few days apart, you can read the two positions next to each other.
   </p>
 
-  <span class="label">How the stance is scored</span>
+  <span class="label">How the scoring works</span>
   <p>
-    Statements are rated against the goals the three governments jointly agreed in the Weimar
-    declarations of February and May 2024, on a five-point scale:
+    The goals draw on the priorities the three foreign ministers set out together in 2024. The
+    one-sentence version of each goal is our own wording, and you can
+    <a href="https://github.com/kuba-mod/minilaterals/blob/main/data/groupings.yaml">read them all here</a>.
+    A statement can get one of five scores:
   </p>
   <ul>
-    <li><strong>+2</strong> — actively advances the goal: concrete commitments, resources, initiatives</li>
-    <li><strong>+1</strong> — supports the goal rhetorically, without new commitments</li>
-    <li><strong>0</strong> — neutral: mentions the topic without taking a stance</li>
-    <li><strong>−1</strong> — hedges: partial support with significant caveats</li>
-    <li><strong>−2</strong> — opposes or undermines the goal</li>
+    <li><strong>+2</strong>: does something for the goal, such as committing money, equipment or a new initiative</li>
+    <li><strong>+1</strong>: speaks up for the goal but promises nothing new</li>
+    <li><strong>0</strong>: takes a position that neither helps nor hurts the goal</li>
+    <li><strong>−1</strong>: backs the goal only in part, with serious reservations</li>
+    <li><strong>−2</strong>: opposes the goal or works against it</li>
   </ul>
   <p>
-    Each rating is stored with a verbatim quote from the statement that justifies it, so every score
-    on this site can be checked by reading the quote behind it. No hidden similarity math sits behind
-    the headline scores.
+    If a statement touches a topic without taking a position on the goal, the model is told to
+    leave it unscored. When it does give a score, it saves the quote behind it in the original
+    language, so you can read the passage and decide whether you agree.
   </p>
 
   <span class="label">What the labels mean</span>
-  <p>A cluster's label combines two things: how close the capitals' average scores are to each other, and whether that shared position actually backs the goal.</p>
+  <p>
+    The label depends on how close the capitals' average scores are. When they are close, it also
+    depends on whether they support the goal, because governments can agree with each other and
+    still be working against it.
+  </p>
   <div class="verdict-key">
     <div class="verdict-row">
       <span class="vk" style="color:var(--green)"><span class="mdot" style="background:var(--green)"></span>Aligned</span>
-      <span class="vv">Averages sit within half a point of each other, and the shared position supports the goal.</span>
+      <span class="vv">The averages are within half a point of each other, and together they support the goal.</span>
     </div>
     <div class="verdict-row">
       <span class="vk" style="color:var(--amber)"><span class="mdot" style="background:var(--amber)"></span>Mixed</span>
-      <span class="vv">Averages sit within about a point and a half — broad agreement with real differences of emphasis.</span>
+      <span class="vv">The averages are between half a point and a point and a half apart. The capitals differ, but not dramatically.</span>
     </div>
     <div class="verdict-row">
       <span class="vk" style="color:var(--red)"><span class="mdot" style="background:var(--red)"></span>Divergent</span>
-      <span class="vv">The capitals are pulling in visibly different directions on the topic.</span>
+      <span class="vv">The averages are more than a point and a half apart. On this topic the capitals are saying clearly different things.</span>
     </div>
     <div class="verdict-row">
       <span class="vk" style="color:var(--ink-soft)"><span class="mdot" style="background:var(--ink-soft)"></span>Aligned against goal</span>
-      <span class="vv">The three agree with each other, but their shared position works against Weimar's stated aims — agreement is not the same as alignment.</span>
+      <span class="vv">The capitals agree with each other, but what they agree on runs against the goal.</span>
     </div>
     <div class="verdict-row">
       <span class="vk" style="color:var(--muted)"><span class="mdot" style="background:var(--muted)"></span>Noncommittal</span>
-      <span class="vv">The shared average is too close to neutral to read as either support or opposition.</span>
+      <span class="vv">The capitals are close together, but their average is so near zero that we can't call it support or opposition.</span>
     </div>
   </div>
 
-  <span class="label">Corrections</span>
-  <p>
-    Scores are model-assigned and always quote-backed, but models make mistakes. If a rating looks
-    wrong, a quote reads out of context, or a statement was misclassified, please
-    <a href="mailto:hello@minilaterals.com?subject=Weimar%20Triangle%20correction">report it</a> —
-    corrections are reviewed and the underlying record is fixed, and that fix becomes part of the
-    public history too.
-  </p>
-
-  <span class="label">Caveats</span>
+  <span class="label">Where this can go wrong</span>
   <ul>
-    <li>Sources are read in their native language — the full output of each institution, not the thinner English sections where those even exist. Position summaries are written in English; the evidence quotes stay in the original language.</li>
-    <li>If a native-language feed goes down, collection falls back to an English section (where one exists) until it recovers, so a few items may carry English text.</li>
-    <li>Only the German foreign ministry and France Diplomatie offer clean feeds; the other four are read directly from their websites and can break if those sites change.</li>
-    <li>Historical meetings data (pre-pipeline) is hand-curated from public records.</li>
-    <li>The short commentary note under a cluster is written by the model, interpreting the scores and quotes above it — it doesn't have its own quote behind it the way the scores do, so treat it as a gloss, not primary evidence. It's written once a week when a new edition goes out, so it reflects that week's data rather than being redone daily.</li>
+    <li><strong>The model makes mistakes.</strong> On our small labelled test set it picks the exact score about two times in three, and is almost always within one step. A single +1 or −1 doesn't tell you much. Averages over several statements tell you more.</li>
+    <li><strong>It calls too many things neutral.</strong> It often gives a 0 where it should have left the statement unscored, which can make a capital look more lukewarm than it is.</li>
+    <li><strong>Some statements are translations.</strong> The French foreign ministry's items currently come from its English pages because its French feed isn't giving us anything. Some older German and Polish items are in English too.</li>
+    <li><strong>Websites change.</strong> Most of these offices don't offer a feed, so we read their news pages directly. When a page is redesigned, we can miss statements until we catch up.</li>
+    <li><strong>Some older scores have no quote.</strong> A small share of ratings on statements from July 2026 and earlier were saved without one.</li>
+    <li><strong>The weekly note is the model's own reading.</strong> It has no quote of its own behind it, so check it against the statements below it.</li>
   </ul>
+
+  <span class="label">Spotted a mistake?</span>
+  <p>
+    If a score looks wrong, a quote is out of context or a statement is filed under the wrong topic,
+    <a href="mailto:hello@minilaterals.com?subject=Weimar%20Triangle%20correction">please tell us</a>.
+    We'll look at it and fix the record. The data is kept in a public repository, so the correction
+    will be visible there too.
+  </p>
 </div>
 
 <details class="tech-details">
   <summary>
-    <span class="tlabel">For the technically minded<small>The model, the data format, pipeline status, and how provenance is tracked</small></span>
+    <span class="tlabel">For the technically minded<small>Which model we use, how the files are organised, and whether each source is working</small></span>
     <span class="ticon">▾</span>
   </summary>
   <div class="tech-body">
     <div class="sources-prose" style="margin:0">
       <span class="label">The language model</span>
       <p>
-        Relevance classification, position extraction, and stance rating are all done by Gemma&nbsp;4,
-        an open-weight language model, run through Ollama — locally during development and via Ollama
-        Cloud in the automated pipeline. For each item the model is asked which countries and issue
-        areas it concerns, a one-sentence position summary per topic, a stance rating, and the quote
-        that supports it. Its output is stored separately from the raw scraped text (under
-        <code>data/enriched/</code>), and both are committed to git. An item is flagged
-        <code>weimar_relevant</code> under the rules above, with a stronger <code>trilateral_signal</code>
-        flag when all three actors are present or the format is named explicitly.
+        One model does all the reading: Gemma&nbsp;4, an open-weight model that we run through
+        Ollama. The daily job uses Ollama Cloud, and development runs use a local copy. The model
+        first works out which countries and topics a statement covers and sums up the position on
+        each topic. A second request then scores those positions against the goals. There is no
+        keyword matching behind it. If the model hasn't read a statement yet, the statement waits
+        and doesn't appear on the site.
       </p>
 
-      <span class="label">Storage &amp; provenance</span>
+      <span class="label">How the data is stored</span>
       <p>
-        Each event is split across two YAML files committed to git, both keyed by the same relative
-        path <code>{source}/{YYYY-MM}/{date}-{hash}.yaml</code>: the raw scraped fields live under
-        <code>data/events/</code> (title, text, <code>source_url</code>,
-        <code>source_published_at</code>, <code>ingested_at</code>), and the computed classification
-        plus the model's <code>extracted</code> block live under <code>data/enriched/</code>. The
-        <code>{hash}</code> is the first eight hex characters of a SHA-256 hash of the source URL and
-        title, giving automatic deduplication. The full history is auditable via git log.
+        There is no database. Every statement is a pair of YAML files in a
+        <a href="https://github.com/kuba-mod/minilaterals">public git repository</a>. What we
+        collected (title, text, link and dates) goes in <code>data/events/</code>. What the model made
+        of it goes in <code>data/enriched/</code>, under the same path:
+        <code>{source}/{YYYY-MM}/{date}-{hash}.yaml</code>. The hash comes from the link and the
+        title, so the same item isn't saved twice. Git keeps every change, so you can see what was
+        added or corrected, and when.
       </p>
       <p>
-        Every file also records <em>how</em> it was produced, so a native-language item is never
-        mistaken for an English fallback. Each raw event carries <code>collection</code>
-        (<code>native</code> or <code>fallback</code>) and <code>collection_method</code>
-        (<code>rss</code>, <code>html</code>, <code>api</code> for a WordPress REST source, or a
-        Wayback backfill); each enriched sidecar carries
-        <code>enriched_by</code> — the <code>model_id</code>, the <code>prompt_version</code> that
-        produced its ratings, and whether it was enriched locally or in GitHub Actions. Values on data
-        collected before this tracking was added are reconstructed from git history.
+        The files also record how they were made. <code>collection_method</code> says how we got the
+        statement. For the foreign ministries, <code>collection</code> says whether it came from the
+        original-language site (<code>native</code>) or the English one (<code>fallback</code>).
+        <code>enriched_by</code> names the model and prompt version, and says whether it ran locally
+        or in GitHub Actions. For items collected before we started recording this, we worked it out
+        from the git history where we could.
       </p>
 
-      <span class="label">Sources &amp; pipeline status</span>
-      <p style="margin-bottom:10px">Six official sources, two per country — a foreign ministry and a top executive office. Last ingest run{% if run %} — <span class="mono" style="font-size:13px">{{ run.date }}</span>{% endif %}:</p>
+      <span class="label">The six sources and their status</span>
+      <p style="margin-bottom:10px">Language and method show how each source is meant to be read. If a foreign ministry's original-language page gives us nothing, we use its English one.{% if run %} Last collected on <span class="mono" style="font-size:13px">{{ run.date }}</span>.{% endif %}</p>
       <div class="table-wrap sources-table" style="margin-bottom:4px">
       <table>
         <thead>
@@ -245,20 +244,20 @@
   </div>
 </details>
 
-<div class="section-head">Coming next</div>
+<div class="section-head">What we'd like to add</div>
 <div class="sources-prose">
   <ul>
-    <li><strong>Alerts &amp; monitoring</strong> — get notified when a topic's alignment shifts, instead of checking back.</li>
-    <li><strong>Full-history Excel export</strong> — every rated statement, every quote, since the pipeline started.</li>
-    <li><strong>More minilateral formats</strong> — E3 (France–Germany–UK), Visegrád Four, Baltic Three, and other coordination formats tracked the same way.</li>
+    <li><strong>Alerts</strong>, so you hear about it when the capitals move closer together or further apart on a topic.</li>
+    <li><strong>An Excel download</strong> of every scored statement and its quote, going back to the start.</li>
+    <li><strong>More groups</strong>, such as the E3 (France, Germany and the UK), the Visegrád Group and the Baltic Three.</li>
   </ul>
   <p>
-    Suggestions are welcome — if there's a feature or format you'd find useful, email
+    Is there something else you'd use? Write to
     <a href="mailto:hello@minilaterals.com?subject=Weimar%20Triangle%20suggestion">hello@minilaterals.com</a>.
   </p>
   <p style="font-size:14px; color:var(--muted); font-family:'IBM Plex Sans',sans-serif; margin-top:20px">
-    Total events tracked: <span class="mono">{{ all_events_count }}</span> &nbsp;·&nbsp;
-    Weimar-relevant: <span class="mono">{{ weimar_events_count }}</span>
+    Statements collected, all countries: <span class="mono">{{ all_events_count }}</span> &nbsp;·&nbsp;
+    Relevant to the Weimar Triangle: <span class="mono">{{ weimar_events_count }}</span>
   </p>
 </div>
 

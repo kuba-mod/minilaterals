@@ -37,7 +37,7 @@
 {% if has_density %}
 <div class="section-head" style="margin-top:0">
   How strongly are they backing shared goals?
-  <span>One calendar week per column, one stance level per row — from −2 (opposes) to +2 (actively advances). Deeper colour means more statements landed at that stance: green backs the goal, amber is neutral, red opposes. Dashed cells had no statements that week. Pick a capital and a topic to isolate that debate.</span>
+  <span>Each column is a week and each row is a score, from +2 (actively advances the goal) down to −2 (opposes it). The deeper the colour, the more statements got that score. Green supports the goal, amber is neutral, and red hedges or opposes. A dashed cell means no statements. Pick a capital or a topic to narrow it down.</span>
 </div>
 
 <div style="display:flex; flex-wrap:wrap; align-items:center; gap:14px 36px; margin-bottom:20px">
@@ -220,13 +220,13 @@
 {% endif %}
 
 {# ── Convergence view ── #}
-<div class="section-head" style="margin-top:0">Where they line up — and where they don't</div>
+<div class="section-head" style="margin-top:0">Where they agree, and where they don't</div>
 
 {% if clusters %}
   <p style="font-size:14px; color:var(--muted); margin-bottom:18px; font-family:'IBM Plex Sans',sans-serif;">
-    When two or more capitals spoke on the same topic within 14 days, we placed their statements side by side.
-    Each statement is rated −2 (opposes) to +2 (actively advances) against the agreed Weimar goal for that topic,
-    with the quote that justifies the rating.
+    These are the topics where at least two capitals spoke within a week of each other. Each statement is
+    scored from −2 (opposes) to +2 (actively advances) against the shared Weimar Triangle goal for that topic,
+    with the quote the score is based on.
   </p>
 
   <div id="clusters-container">
@@ -322,10 +322,10 @@
   <div class="continue-eyebrow">That's this week</div>
   <h2 class="continue-title">{{ coverage_from }}–{{ coverage_to }}: the weekly diary</h2>
   <p class="continue-body">
-    You've seen the highlights. Come back <strong>{{ next_tuesday_str }}</strong> for the next weekly update.
+    That's everything for this edition. The next one comes out on <strong>{{ next_tuesday_str }}</strong>.
   </p>
   <div class="continue-actions">
-    <a href="{{ base_path }}/sources/" class="cta-primary">How we track this <span>→</span></a>
+    <a href="{{ base_path }}/sources/" class="cta-primary">How this works <span>→</span></a>
   </div>
 </div>
 
@@ -333,9 +333,9 @@
 <div class="about-tracker">
   <h3>About this tracker</h3>
   <div class="about-stats">
-    <div><strong>{{ total_all }}</strong> total events ingested from {{ source_count }} official feeds — each country's foreign ministry and executive office.</div>
-    <div><strong>{{ clusters|length }}</strong> active topic clusters in the current 7-day window.</div>
-    <div><strong>{{ meetings_count }}</strong> trilateral meetings since 1991, tracked in our records.</div>
+    <div><strong>{{ total_events }}</strong> statements on Weimar Triangle topics collected so far. For each country we follow the foreign ministry and the office of its president, chancellor or prime minister.</div>
+    <div><strong>{{ clusters|length }}</strong> topic{{ '' if clusters|length == 1 else 's' }} on this page where at least two capitals spoke within a week of each other.</div>
+    <div><strong>{{ meetings_count }}</strong> meetings of the three governments since 1991 in our records.</div>
   </div>
 </div>
 
